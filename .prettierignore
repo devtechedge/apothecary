@@ -1,0 +1,10 @@
+node_modules
+.next
+data
+docs/screenshots
+package-lock.json
+public/favicon.svg
+app/icon.svg
+.next
+test-results
+playwright-report

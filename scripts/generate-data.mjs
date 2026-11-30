@@ -51,9 +51,6 @@ if (!Array.isArray(raw)) throw new Error('source must be an array');
 
 const sourceNames = new Set();
 
-// First map all slugs so interaction references can be validated against the full set.
-const baseSlugs = raw.map((m) => String(m.slug || slugify(m.name)));
-
 const supplements = raw.map((m, idx) => {
   const slug = String(m.slug || slugify(m.name)).toLowerCase();
   const formsIn = Array.isArray(m.forms) ? m.forms : [];
@@ -106,7 +103,7 @@ const supplements = raw.map((m, idx) => {
     timing: String(m.timing || 'any'),
     forms,
     cautions: Array.isArray(m.cautions) ? m.cautions.map(String) : [],
-    safetyFlags: deriveSafetyFlags(m, category),
+    safetyFlags: deriveSafetyFlags(m),
     interactions: [], // filled in second pass
     ruleSlugs: [], // filled in second pass
     citations,
@@ -122,7 +119,7 @@ const supplements = raw.map((m, idx) => {
   };
 });
 
-function deriveSafetyFlags(m, category) {
+function deriveSafetyFlags(m) {
   const text = JSON.stringify(m).toLowerCase();
   const flags = [];
   if (/pregnan|lactat|breast/.test(text)) flags.push('pregnancy_lactation');

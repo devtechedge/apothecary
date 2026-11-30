@@ -5,11 +5,11 @@ import { MEDICAL_DISCLAIMER } from "@/lib/rules";
 
 export const dynamic = "force-dynamic";
 
-export function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
-  return params.then(({ slug }) => {
-    const s = getSupplement(slug);
-    return { title: s ? s.name : "Not found", description: s?.summary ?? "Unknown supplement" };
-  });
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const s = getSupplement(slug);
+  if (!s) notFound();
+  return { title: s.name, description: s.summary };
 }
 
 export default async function SupplementPage({ params }: { params: Promise<{ slug: string }> }) {

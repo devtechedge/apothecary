@@ -67,7 +67,10 @@ body {
   flex-direction: column;
 }
 
-a { color: var(--accent); text-decoration: underline; }
+a {
+  color: var(--accent);
+  text-decoration: underline;
+}
 
 /* Overlay hover-reveal scrollbars on every pane. */
 * {
@@ -216,4 +219,3 @@ video {
   max-width: 100%;
   height: auto;
 }
-

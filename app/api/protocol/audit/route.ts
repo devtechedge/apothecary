@@ -7,9 +7,14 @@ export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
   let body: unknown;
-  try { body = await request.json(); } catch { return Response.json({ error: "invalid json" }, { status: 400 }); }
+  try {
+    body = await request.json();
+  } catch {
+    return Response.json({ error: "invalid json" }, { status: 400 });
+  }
   const parsed = auditRequestSchema.safeParse(body);
-  if (!parsed.success) return Response.json({ error: "invalid items", issues: parsed.error.issues }, { status: 400 });
+  if (!parsed.success)
+    return Response.json({ error: "invalid items", issues: parsed.error.issues }, { status: 400 });
 
   // Unknown slugs are disclosed, not invented. Bounded payload.
   const items = parsed.data.items.slice(0, 200).filter((i) => {

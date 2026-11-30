@@ -14,7 +14,11 @@ function pushFinding(out: AuditFinding[], rule: Rule, slugs: string[], message?:
 }
 
 // Deterministic protocol audit. No network. No invented rules.
-export function auditProtocol(supplements: Supplement[], items: ProtocolItem[], snapshotDate: string): AuditResult {
+export function auditProtocol(
+  supplements: Supplement[],
+  items: ProtocolItem[],
+  snapshotDate: string,
+): AuditResult {
   const bySlug = new Map<string, Supplement>(supplements.map((s) => [s.slug, s]));
   const findings: AuditFinding[] = [];
   const reviewedSlugs: string[] = [];
@@ -36,7 +40,13 @@ export function auditProtocol(supplements: Supplement[], items: ProtocolItem[], 
     if (!s) {
       // unknown slug disclosed; never invent
       const rule = RULE_BY_SLUG.get("category-rule");
-      if (rule) pushFinding(findings, rule, [it.slug], `Unknown supplement slug "${it.slug}"; no checked source. Category-level rule applied.`);
+      if (rule)
+        pushFinding(
+          findings,
+          rule,
+          [it.slug],
+          `Unknown supplement slug "${it.slug}"; no checked source. Category-level rule applied.`,
+        );
       continue;
     }
     reviewedSlugs.push(s.slug);
@@ -50,7 +60,9 @@ export function auditProtocol(supplements: Supplement[], items: ProtocolItem[], 
     // upper limit from totals
     const t = totals.find((x) => x.slug === s.slug);
     if (s.dose.upperLimit != null && t && t.totalEffective != null) {
-      const over = totals.filter((x) => x.slug === s.slug).reduce((sum, x) => sum + (x.totalEffective ?? 0), 0) > s.dose.upperLimit;
+      const over =
+        totals.filter((x) => x.slug === s.slug).reduce((sum, x) => sum + (x.totalEffective ?? 0), 0) >
+        s.dose.upperLimit;
       if (over) {
         const rule = RULE_BY_SLUG.get("upper-limit");
         if (rule) pushFinding(findings, rule, [s.slug]);
@@ -71,7 +83,13 @@ export function auditProtocol(supplements: Supplement[], items: ProtocolItem[], 
     for (const other of s.interactions) {
       if (selected.has(other)) {
         const rule = RULE_BY_SLUG.get("timing-separation");
-        if (rule) pushFinding(findings, rule, [slug, other].sort(), `${s.name} and ${bySlug.get(other)?.name ?? other} interact; consider timing separation.`);
+        if (rule)
+          pushFinding(
+            findings,
+            rule,
+            [slug, other].sort(),
+            `${s.name} and ${bySlug.get(other)?.name ?? other} interact; consider timing separation.`,
+          );
       }
     }
   }
@@ -93,7 +111,10 @@ export function auditProtocol(supplements: Supplement[], items: ProtocolItem[], 
   return {
     score,
     grade,
-    findings: uniq.sort((a, b) => severityWeight[b.severity] - severityWeight[a.severity] || a.ruleSlug.localeCompare(b.ruleSlug)),
+    findings: uniq.sort(
+      (a, b) =>
+        severityWeight[b.severity] - severityWeight[a.severity] || a.ruleSlug.localeCompare(b.ruleSlug),
+    ),
     reviewedSlugs: [...new Set(reviewedSlugs)].sort(),
     snapshotDate,
     disclaimer: MEDICAL_DISCLAIMER,

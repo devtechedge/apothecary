@@ -6,8 +6,18 @@ import { SiteHeader } from "./components/site-header";
 import { SiteFooter } from "./components/site-footer";
 
 const serif = Fraunces({ variable: "--font-serif-family", subsets: ["latin"], display: "swap" });
-const sans = IBM_Plex_Sans({ variable: "--font-sans-family", subsets: ["latin"], weight: ["400", "500", "600", "700"], display: "swap" });
-const mono = IBM_Plex_Mono({ variable: "--font-mono-family", subsets: ["latin"], weight: ["400", "500"], display: "swap" });
+const sans = IBM_Plex_Sans({
+  variable: "--font-sans-family",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+});
+const mono = IBM_Plex_Mono({
+  variable: "--font-mono-family",
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: {
@@ -23,10 +33,15 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "APOTHECARY",
     title: "APOTHECARY: holistic healthcare supplements research workbench",
-    description: "Research 134 holistic healthcare supplements, grade evidence honestly, build a personal protocol, and audit it. Educational only. Sells nothing.",
+    description:
+      "Research 134 holistic healthcare supplements, grade evidence honestly, build a personal protocol, and audit it. Educational only. Sells nothing.",
     images: ["/opengraph-image"],
   },
-  twitter: { card: "summary_large_image", title: "APOTHECARY", description: "Holistic healthcare supplements research workbench. Educational only, not medical advice." },
+  twitter: {
+    card: "summary_large_image",
+    title: "APOTHECARY",
+    description: "Holistic healthcare supplements research workbench. Educational only, not medical advice.",
+  },
   robots: { index: true, follow: true },
 };
 
@@ -34,16 +49,35 @@ const themeScript = `(function(){try{var t=localStorage.getItem('apothecary-them
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${serif.variable} ${sans.variable} ${mono.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="antialiased">
-        <a href="#main" className="sr-only" style={{ position: "absolute", left: 8, top: 8, background: "var(--surface)", padding: 8, zIndex: 50 }}>
+        <a
+          href="#main"
+          className="sr-only"
+          style={{
+            position: "absolute",
+            left: 8,
+            top: 8,
+            background: "var(--surface)",
+            padding: 8,
+            zIndex: 50,
+          }}
+        >
           Skip to content
         </a>
         <SiteHeader />
-        <main id="main" className="container" style={{ flex: 1, paddingTop: 20, paddingBottom: 28, width: "100%" }}>
+        <main
+          id="main"
+          className="container"
+          style={{ flex: 1, paddingTop: 20, paddingBottom: 28, width: "100%" }}
+        >
           {children}
         </main>
         <SiteFooter />
@@ -51,8 +85,3 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   );
 }
-
-
-
-
-

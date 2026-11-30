@@ -28,7 +28,16 @@ function pickForm(s: Supplement, formName?: string): SupplementForm {
     const f = s.forms.find((x) => x.name.toLowerCase() === formName.toLowerCase());
     if (f) return f;
   }
-  return s.forms[0] ?? { name: "unspecified", note: "", elementalFraction: 1, elementalMgPerUnit: null, indicative: true, timing: "any" };
+  return (
+    s.forms[0] ?? {
+      name: "unspecified",
+      note: "",
+      elementalFraction: 1,
+      elementalMgPerUnit: null,
+      indicative: true,
+      timing: "any",
+    }
+  );
 }
 
 // Convert a listed amount into implied elemental/active amount using REAL fractions only.
@@ -56,8 +65,13 @@ export function calcDose(input: DoseCalcInput): DoseCalcResult {
   }
 
   const upperLimit = s.dose.upperLimit;
-  const exceedsUpperLimit = upperLimit != null && effectiveUnit === s.dose.unit && effectiveAmount != null && effectiveAmount > upperLimit;
-  const aboveTypicalRange = effectiveUnit === s.dose.unit && effectiveAmount != null && effectiveAmount > s.dose.high;
+  const exceedsUpperLimit =
+    upperLimit != null &&
+    effectiveUnit === s.dose.unit &&
+    effectiveAmount != null &&
+    effectiveAmount > upperLimit;
+  const aboveTypicalRange =
+    effectiveUnit === s.dose.unit && effectiveAmount != null && effectiveAmount > s.dose.high;
 
   return {
     amount: amt,

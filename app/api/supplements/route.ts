@@ -17,8 +17,14 @@ export async function GET(request: Request) {
     total: SUPPLEMENT_COUNT,
     count: results.length,
     results: results.map((s) => ({
-      slug: s.slug, name: s.name, category: s.category, categorySlug: s.categorySlug,
-      evidenceGrade: s.evidenceGrade, summary: s.summary, safetyFlags: s.safetyFlags, priority: s.priority,
+      slug: s.slug,
+      name: s.name,
+      category: s.category,
+      categorySlug: s.categorySlug,
+      evidenceGrade: s.evidenceGrade,
+      summary: s.summary,
+      safetyFlags: s.safetyFlags,
+      priority: s.priority,
     })),
     index: parsed.data.limit === 0 ? listIndex() : undefined,
   });

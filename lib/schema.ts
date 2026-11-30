@@ -4,7 +4,12 @@ import { z } from "zod";
 export const slotSchema = z.enum(["morning", "midday", "evening", "with_meal", "empty_stomach", "as_needed"]);
 
 export const protocolItemSchema = z.object({
-  slug: z.string().trim().min(1).max(100).regex(/^[a-z0-9-]+$/, "slug must be lower-kebab"),
+  slug: z
+    .string()
+    .trim()
+    .min(1)
+    .max(100)
+    .regex(/^[a-z0-9-]+$/, "slug must be lower-kebab"),
   doseAmount: z.number().finite().nonnegative().max(1_000_000),
   doseUnit: z.string().trim().min(1).max(20),
   form: z.string().trim().max(60).default("unspecified"),
@@ -23,7 +28,12 @@ export const adherenceSchema = z.object({
   protocolId: z.string().trim().min(1).max(100),
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   slot: slotSchema,
-  slug: z.string().trim().min(1).max(100).regex(/^[a-z0-9-]+$/),
+  slug: z
+    .string()
+    .trim()
+    .min(1)
+    .max(100)
+    .regex(/^[a-z0-9-]+$/),
   taken: z.boolean(),
   note: z.string().trim().max(500).default(""),
 });

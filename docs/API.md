@@ -3,6 +3,7 @@
 Public read APIs are safe and cacheable. Mutations require the account cookie.
 
 ## Read
+
 - GET /api/health
 - GET /api/supplements
 - GET /api/supplements/:slug (404 unknown)
@@ -15,10 +16,12 @@ Public read APIs are safe and cacheable. Mutations require the account cookie.
 - GET /api/supplements/:slug/safety
 
 ## Protocol
+
 - POST /api/protocol/audit
 - POST /api/protocol/schedule
 
 ## Account scoped
+
 - GET/POST /api/protocols
 - GET/PATCH/DELETE /api/protocols/:id
 - GET/POST /api/adherence
@@ -26,6 +29,7 @@ Public read APIs are safe and cacheable. Mutations require the account cookie.
 - GET /api/export
 
 ## Setup
+
 - POST /api/setup (x-setup-token when DATABASE_URL)
 
 All input validated. Unknown slugs rejected or disclosed. No runtime external calls. Not medical advice.

@@ -58,8 +58,10 @@ export function searchSupplements(items: Supplement[], filters: SearchFilters): 
       const d = fuzzyScore(q, haystack(b)) - fuzzyScore(q, haystack(a));
       if (d !== 0) return d;
     }
-    if (sort === "evidence") return a.evidenceGrade.localeCompare(b.evidenceGrade) || a.name.localeCompare(b.name);
-    if (sort === "category") return a.categorySlug.localeCompare(b.categorySlug) || a.name.localeCompare(b.name);
+    if (sort === "evidence")
+      return a.evidenceGrade.localeCompare(b.evidenceGrade) || a.name.localeCompare(b.name);
+    if (sort === "category")
+      return a.categorySlug.localeCompare(b.categorySlug) || a.name.localeCompare(b.name);
     return a.name.localeCompare(b.name);
   });
 

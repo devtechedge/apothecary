@@ -25,22 +25,44 @@ describe("API", () => {
     expect(bad.status).toBe(400);
   });
   it("unknown slug 404", async () => {
-    const r = await supplementBySlug(req("http://x/api/supplements/nope"), { params: Promise.resolve({ slug: "nope" }) });
+    const r = await supplementBySlug(req("http://x/api/supplements/nope"), {
+      params: Promise.resolve({ slug: "nope" }),
+    });
     expect(r.status).toBe(404);
   });
   it("known slug 200", async () => {
-    const r = await supplementBySlug(req("http://x/api/supplements/nac"), { params: Promise.resolve({ slug: "nac" }) });
+    const r = await supplementBySlug(req("http://x/api/supplements/nac"), {
+      params: Promise.resolve({ slug: "nac" }),
+    });
     expect(r.status).toBe(200);
   });
   it("audit rejects invalid + bounds", async () => {
-    const bad = await audit(req("http://x/api/protocol/audit", { method: "POST", body: "{", headers: { "content-type": "application/json" } }));
+    const bad = await audit(
+      req("http://x/api/protocol/audit", {
+        method: "POST",
+        body: "{",
+        headers: { "content-type": "application/json" },
+      }),
+    );
     expect(bad.status).toBe(400);
-    const ok = await audit(req("http://x/api/protocol/audit", { method: "POST", body: JSON.stringify({ items: [{ slug: "nac", doseAmount: 600, doseUnit: "mg" }] }), headers: { "content-type": "application/json" } }));
+    const ok = await audit(
+      req("http://x/api/protocol/audit", {
+        method: "POST",
+        body: JSON.stringify({ items: [{ slug: "nac", doseAmount: 600, doseUnit: "mg" }] }),
+        headers: { "content-type": "application/json" },
+      }),
+    );
     expect(ok.status).toBe(200);
   });
   it("large payload bounded", async () => {
     const items = Array.from({ length: 5000 }, () => ({ slug: "nac", doseAmount: 1, doseUnit: "mg" }));
-    const r = await audit(req("http://x/api/protocol/audit", { method: "POST", body: JSON.stringify({ items }), headers: { "content-type": "application/json" } }));
+    const r = await audit(
+      req("http://x/api/protocol/audit", {
+        method: "POST",
+        body: JSON.stringify({ items }),
+        headers: { "content-type": "application/json" },
+      }),
+    );
     expect(r.status).toBe(400); // max 200
   });
 
@@ -50,11 +72,22 @@ describe("API", () => {
     const noCookie = await listProtocols(req("http://x/api/protocols"));
     expect(noCookie.status).toBe(401);
 
-    const created = await createProtocol(req("http://x/api/protocols", { method: "POST", body: JSON.stringify({ name: "A", items: [] }), headers: { "content-type": "application/json" }, cookie: `apothecary_account_ref=${a}` }));
+    const created = await createProtocol(
+      req("http://x/api/protocols", {
+        method: "POST",
+        body: JSON.stringify({ name: "A", items: [] }),
+        headers: { "content-type": "application/json" },
+        cookie: `apothecary_account_ref=${a}`,
+      }),
+    );
     expect(created.status).toBe(201);
 
-    const listA = await (await listProtocols(req("http://x/api/protocols", { cookie: `apothecary_account_ref=${a}` }))).json();
-    const listB = await (await listProtocols(req("http://x/api/protocols", { cookie: `apothecary_account_ref=${b}` }))).json();
+    const listA = await (
+      await listProtocols(req("http://x/api/protocols", { cookie: `apothecary_account_ref=${a}` }))
+    ).json();
+    const listB = await (
+      await listProtocols(req("http://x/api/protocols", { cookie: `apothecary_account_ref=${b}` }))
+    ).json();
     expect(listA.protocols.length).toBeGreaterThanOrEqual(1);
     expect(listB.protocols.length).toBe(0);
     expect(listA.protocols[0].accountRef).toBe(a);

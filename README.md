@@ -20,12 +20,12 @@ An independent holistic healthcare supplements research workbench and personal p
 
 ## Screenshots
 
-| Overview | Evidence detail |
-|----------|-----------------|
+| Overview                                  | Evidence detail                                       |
+| ----------------------------------------- | ----------------------------------------------------- |
 | ![Overview](docs/screenshots/01-home.png) | ![Evidence detail](docs/screenshots/02-monograph.png) |
 
-| Protocol ledger |
-|-----------------|
+| Protocol ledger                                      |
+| ---------------------------------------------------- |
 | ![Protocol ledger](docs/screenshots/03-protocol.png) |
 
 ---
@@ -44,16 +44,16 @@ An independent holistic healthcare supplements research workbench and personal p
 
 ## Tech Stack
 
-| Layer | Technology |
-|-------|------------|
-| Framework | Next.js 16 App Router, React 19 |
-| Language | TypeScript 5 strict |
-| Styling | Tailwind CSS 4, custom tokens, self-hosted fonts |
-| Data | Deterministic generated snapshot; optional Postgres; in-memory demo fallback |
-| Validation | zod 4 |
-| Tests | Vitest, Playwright (1 worker), axe-ready |
-| Hosting | Vercel |
-| CI | GitHub Actions |
+| Layer      | Technology                                                                   |
+| ---------- | ---------------------------------------------------------------------------- |
+| Framework  | Next.js 16 App Router, React 19                                              |
+| Language   | TypeScript 5 strict                                                          |
+| Styling    | Tailwind CSS 4, custom tokens, self-hosted fonts                             |
+| Data       | Deterministic generated snapshot; optional Postgres; in-memory demo fallback |
+| Validation | zod 4                                                                        |
+| Tests      | Vitest, Playwright (1 worker), axe-ready                                     |
+| Hosting    | Vercel                                                                       |
+| CI         | GitHub Actions                                                               |
 
 ---
 

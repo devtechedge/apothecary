@@ -1,4 +1,5 @@
-import type { MetadataRoute } from "next";\nimport { SITE_URL } from "@/lib/site";
+import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/site";
 import { listSupplements, SNAPSHOT_DATE } from "@/lib/data";
 
 const base = SITE_URL;
@@ -20,6 +21,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
   return [...staticPages, ...supplementPages];
 }
+
+
 
 
 

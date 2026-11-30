@@ -1,4 +1,5 @@
-import type { MetadataRoute } from "next";\nimport { SITE_URL } from "@/lib/site";
+import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/site";
 
 const base = SITE_URL;
 
@@ -8,6 +9,8 @@ export default function robots(): MetadataRoute.Robots {
     sitemap: `${base}/sitemap.xml`,
   };
 }
+
+
 
 
 

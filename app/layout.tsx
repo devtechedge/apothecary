@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   description:
     "Independent holistic healthcare supplements research workbench and personal protocol ledger. 134 evidence-graded supplements, deterministic protocol audit, honest sourcing. Educational only, not medical advice. Sells nothing.",
   applicationName: "APOTHECARY",
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://apothecary.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://apothecary-phi.vercel.app"),
   icons: { icon: "/icon.svg", apple: "/icon.svg" },
   openGraph: {
     type: "website",
@@ -50,3 +50,4 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   );
 }
+

@@ -1,40 +1,39 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
+
+const listeners = new Set<() => void>();
+
+function subscribe(cb: () => void) {
+  listeners.add(cb);
+  return () => listeners.delete(cb);
+}
+function getSnapshot(): "light" | "dark" {
+  return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+}
+function getServerSnapshot(): "light" | "dark" {
+  return "light";
+}
 
 export function ThemeToggle() {
-  const [theme, setTheme] = useState<"light" | "dark">("light");
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-    const current = (document.documentElement.getAttribute("data-theme") as "light" | "dark") || "light";
-    setTheme(current);
-  }, []);
+  const theme = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
   function toggle() {
     const next = theme === "dark" ? "light" : "dark";
-    setTheme(next);
     document.documentElement.setAttribute("data-theme", next);
     try {
       localStorage.setItem("apothecary-theme", next);
     } catch {
       /* ignore */
     }
+    for (const l of listeners) l();
   }
 
   const label = theme === "dark" ? "Switch to day" : "Switch to night";
 
   return (
-    <button
-      type="button"
-      className="btn no-print"
-      onClick={toggle}
-      aria-label={`${label}. Currently ${theme} theme.`}
-      title={label}
-      style={{ minWidth: 44, minHeight: 44 }}
-    >
-      {mounted ? (theme === "dark" ? <SunIcon /> : <MoonIcon />) : <MoonIcon />}
+    <button type="button" className="btn no-print" onClick={toggle} aria-label={`${label}. Currently ${theme} theme.`} title={label} style={{ minWidth: 44, minHeight: 44 }}>
+      {theme === "dark" ? <SunIcon /> : <MoonIcon />}
       <span className="sr-only">{label}</span>
     </button>
   );

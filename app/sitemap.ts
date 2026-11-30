@@ -1,7 +1,7 @@
-import type { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";\nimport { SITE_URL } from "@/lib/site";
 import { listSupplements, SNAPSHOT_DATE } from "@/lib/data";
 
-const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://apothecary-phi.vercel.app";
+const base = SITE_URL;
 
 export const dynamic = "force-dynamic";
 
@@ -20,4 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
   return [...staticPages, ...supplementPages];
 }
+
+
 

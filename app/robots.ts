@@ -1,6 +1,6 @@
-import type { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";\nimport { SITE_URL } from "@/lib/site";
 
-const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://apothecary-phi.vercel.app";
+const base = SITE_URL;
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -8,4 +8,6 @@ export default function robots(): MetadataRoute.Robots {
     sitemap: `${base}/sitemap.xml`,
   };
 }
+
+
 

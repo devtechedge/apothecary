@@ -1,0 +1,773 @@
+[
+  {
+    "slug": "collagen-joint-support-powder",
+    "name": "Collagen Joint Support Powder",
+    "aliases": [
+      "NOW Foods, Collagen Joint Support Powder, 11 oz",
+      "Collagen Joint Support Powder"
+    ],
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "summary": "hydrolyzed collagen has human evidence for joint pain at 2.5-10 g/day; MSM evidence is modest",
+    "mechanism": "Hydrolyzed collagen has human evidence for joint pain at 2.5-10 g/day; MSM evidence is modest",
+    "evidenceGrade": "B",
+    "evidenceNote": "hydrolyzed collagen has human evidence for joint pain at 2.5-10 g/day; MSM evidence is modest",
+    "dose": {
+      "low": 8,
+      "high": 8,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "mixed into food or drink any time",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "bovine source caution",
+      "generally no major drug interaction"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Collagen Joint Support Powder",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=collagen+joint+support+powder",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-collagen-joint-support-powder-11-oz-312-g/660",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-collagen-joint-support-powder-11-oz-312-g/660",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "copper-glycinate",
+    "name": "Copper Glycinate",
+    "aliases": [
+      "NOW Foods, Copper Glycinate, 120 tablets",
+      "Copper Glycinate"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "human evidence supports correcting copper deficiency, excess copper is harmful and supplementation beyond need is not supported",
+    "mechanism": "Human evidence supports correcting copper deficiency, excess copper is harmful and supplementation beyond need is not supported",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence supports correcting copper deficiency, excess copper is harmful and supplementation beyond need is not supported",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with a meal",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Elemental copper fraction for the glycinate chelate.",
+        "elementalFraction": 0.2,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Elemental copper fraction for the glycinate chelate.",
+        "elementalFraction": 0.2,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "do not combine with long-term high-dose zinc without review, Wilson disease caution"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "zinc"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Copper Glycinate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=copper+glycinate",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-copper-glycinate-120-tablets/116012",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-copper-glycinate-120-tablets/116012",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "coq10",
+    "name": "CoQ10",
+    "aliases": [
+      "NOW Foods, CoQ10, 100 mg, 50 softgels",
+      "CoQ10"
+    ],
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "summary": "human evidence for statin-associated muscle symptoms is mixed but favorable in some trials; heart-failure evidence exists for ubiquinol forms",
+    "mechanism": "Human evidence for statin-associated muscle symptoms is mixed but favorable in some trials; heart-failure evidence exists for ubiquinol forms",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for statin-associated muscle symptoms is mixed but favorable in some trials; heart-failure evidence exists for ubiquinol forms",
+    "dose": {
+      "low": 100,
+      "high": 200,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with a fat-containing meal",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "may reduce warfarin effect (structural similarity to vitamin K, interaction unverified in magnitude)",
+      "can cause insomnia if taken late"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: CoQ10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=coq10",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-coq10-100-mg-50-softgels/120076",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-coq10-100-mg-50-softgels/120076",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity",
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "coq10-with-hawthorn-berry",
+    "name": "CoQ10 with Hawthorn Berry",
+    "aliases": [
+      "NOW Foods, CoQ10 with Hawthorn Berry, 100 mg, 90 veg capsules",
+      "CoQ10 with Hawthorn Berry"
+    ],
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "summary": "CoQ10 has mixed but plausible human data; hawthorn has some heart-failure trial data but product-level evidence is not established",
+    "mechanism": "CoQ10 has mixed but plausible human data; hawthorn has some heart-failure trial data but product-level evidence is not established",
+    "evidenceGrade": "B",
+    "evidenceNote": "CoQ10 has mixed but plausible human data; hawthorn has some heart-failure trial data but product-level evidence is not established",
+    "dose": {
+      "low": 100,
+      "high": 100,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "hawthorn can interact with cardiac drugs including digoxin and beta blockers",
+      "do not combine without clinician review"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "clinician_review"
+    ],
+    "interactions": [
+      "coq10"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "clinician-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: CoQ10 with Hawthorn Berry",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=coq10+with+hawthorn+berry",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-coq10-with-hawthorn-berry-100-mg-90-veg-capsules/37834",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-coq10-with-hawthorn-berry-100-mg-90-veg-capsules/37834",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity",
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "cordyceps-mushroom",
+    "name": "Cordyceps Mushroom",
+    "aliases": [
+      "NOW Foods, Cordyceps Mushroom",
+      "Cordyceps Mushroom"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "small human exercise studies show mixed endurance results; traditional use is primary",
+    "mechanism": "Small human exercise studies show mixed endurance results; traditional use is primary",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human exercise studies show mixed endurance results; traditional use is primary",
+    "dose": {
+      "low": 1,
+      "high": 3,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning or pre-workout",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with anticoagulants and autoimmune conditions (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Cordyceps Mushroom",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cordyceps+mushroom",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/mushrooms",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/mushrooms",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "creatine",
+    "name": "Creatine",
+    "aliases": [
+      "Thorne, Creatine, 450 g",
+      "Creatine"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "same strong human strength/performance evidence as other creatine monohydrate products",
+    "mechanism": "Same strong human strength/performance evidence as other creatine monohydrate products",
+    "evidenceGrade": "A",
+    "evidenceNote": "same strong human strength/performance evidence as other creatine monohydrate products",
+    "dose": {
+      "low": 3,
+      "high": 5,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "daily, post-workout is convenient",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same kidney caution and water-weight note"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Creatine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=creatine",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/thorne-creatine-16-oz-450-g/70006",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/thorne-creatine-16-oz-450-g/70006",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "dandelion-root",
+    "name": "Dandelion Root",
+    "aliases": [
+      "NOW Foods, Dandelion Root",
+      "Dandelion Root"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "traditional digestive and liver support use, limited human evidence",
+    "mechanism": "Traditional digestive and liver support use, limited human evidence",
+    "evidenceGrade": "B",
+    "evidenceNote": "traditional digestive and liver support use, limited human evidence",
+    "dose": {
+      "low": 500,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tea",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with lithium (diuretic effect may alter levels, unverified), and Asteraceae allergy"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Dandelion Root",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=dandelion+root",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/herbs",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/herbs",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support",
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "e-400-with-mixed-tocopherols",
+    "name": "E-400 with Mixed Tocopherols",
+    "aliases": [
+      "NOW Foods, E-400 with Mixed Tocopherols, 400 IU, 250 softgels",
+      "E-400 with Mixed Tocopherols"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "human evidence for correcting vitamin E deficiency; supplementation for cardiovascular or cancer prevention is not supported and high dose may be harmful",
+    "mechanism": "Human evidence for correcting vitamin E deficiency; supplementation for cardiovascular or cancer prevention is not supported and high dose may be harmful",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for correcting vitamin E deficiency; supplementation for cardiovascular or cancer prevention is not supported and high dose may be harmful",
+    "dose": {
+      "low": 100,
+      "high": 400,
+      "unit": "IU",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with a fat-containing meal",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "high doses may increase bleeding risk with anticoagulants",
+      "caution before surgery"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: E-400 with Mixed Tocopherols",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=e+400+with+mixed+tocopherols",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-e-400-with-mixed-tocopherols-268-mg-400-iu-250-softgels/304",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-e-400-with-mixed-tocopherols-268-mg-400-iu-250-softgels/304",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "antioxidant defence",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "echinacea",
+    "name": "Echinacea",
+    "aliases": [
+      "NOW Foods, Echinacea",
+      "Echinacea"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "human evidence for common cold prevention/treatment is inconsistent",
+    "mechanism": "Human evidence for common cold prevention/treatment is inconsistent",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for common cold prevention/treatment is inconsistent",
+    "dose": {
+      "low": 400,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "at first sign of cold, short-term use",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid extract",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tea",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "avoid in autoimmune disease and with immunosuppressants (unverified interaction)",
+      "allergy to Asteraceae"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [
+      "nac"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Echinacea",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=echinacea",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/herbs",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/herbs",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "elderberry",
+    "name": "Elderberry",
+    "aliases": [
+      "NOW Foods, Elderberry (Sambucus)",
+      "Elderberry"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "small human trials suggest reduced cold/flu symptom duration, evidence quality limited",
+    "mechanism": "Small human trials suggest reduced cold/flu symptom duration, evidence quality limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human trials suggest reduced cold/flu symptom duration, evidence quality limited",
+    "dose": {
+      "low": 500,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "at onset of cold or seasonally",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "syrup",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "gummies",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "avoid raw/unprocessed berry due to cyanogenic glycosides",
+      "caution with immunosuppressants (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Elderberry",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=elderberry",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/elderberry-sambucus",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/elderberry-sambucus",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

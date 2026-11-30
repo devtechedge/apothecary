@@ -1,0 +1,727 @@
+[
+  {
+    "slug": "nmn-complex-with-trans-resveratrol-and-quercetin",
+    "name": "NMN Complex with trans-Resveratrol and Quercetin",
+    "aliases": [
+      "California Gold Nutrition, NMN Complex with trans-Resveratrol and Quercetin, 60 veggie capsules",
+      "NMN Complex with trans-Resveratrol and Quercetin"
+    ],
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "summary": "ingredient-level NAD+ and antioxidant rationale; combination outcomes not established",
+    "mechanism": "Ingredient-level NAD+ and antioxidant rationale; combination outcomes not established",
+    "evidenceGrade": "D",
+    "evidenceNote": "ingredient-level NAD+ and antioxidant rationale; combination outcomes not established",
+    "dose": {
+      "low": 150,
+      "high": 150,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veggie capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "resveratrol and quercetin drug-metabolism interactions (unverified clinical significance)"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [
+      "nmn"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: NMN Complex with trans-Resveratrol and Quercetin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nmn+complex+with+trans+resveratrol+and+quercetin",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/california-gold-nutrition-nmn-complex-with-trans-resveratrol-quercetin-phytosome-complex-apigenin-and-luteolin-60-veggie-capsules/137778",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/california-gold-nutrition-nmn-complex-with-trans-resveratrol-quercetin-phytosome-complex-apigenin-and-luteolin-60-veggie-capsules/137778",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "mitochondrial energy",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "nmn-nad-cell-support-90-vegetarian-capsules-with-resveratrol-quercetin-and-fisetin",
+    "name": "NMN NAD+ Cell Support, 90 vegetarian capsules with resveratrol, quercetin and fisetin",
+    "aliases": [
+      "Life Extension, NMN NAD+ Cell Support, 90 vegetarian capsules with resveratrol, quercetin and fisetin",
+      "NMN NAD+ Cell Support, 90 vegetarian capsules with resveratrol, quercetin and fisetin"
+    ],
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "summary": "NAD+ precursor effect on blood NAD+ is human evidence, disease prevention is not",
+    "mechanism": "NAD+ precursor effect on blood NAD+ is human evidence, disease prevention is not",
+    "evidenceGrade": "B",
+    "evidenceNote": "NAD+ precursor effect on blood NAD+ is human evidence, disease prevention is not",
+    "dose": {
+      "low": 300,
+      "high": 300,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same polyphenol interaction cautions"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "nmn"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: NMN NAD+ Cell Support, 90 vegetarian capsules with resveratrol, quercetin and fisetin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nmn+nad+cell+support+90+vegetarian+capsules+with+resveratrol+quercetin+and+fisetin",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/life-extension-nmn-nad-cell-support-90-vegetarian-capsules-300-mg-per-capsule/162457",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/life-extension-nmn-nad-cell-support-90-vegetarian-capsules-300-mg-per-capsule/162457",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "mitochondrial energy",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "nmn-optimized-nad",
+    "name": "NMN Optimized NAD+",
+    "aliases": [
+      "Life Extension, NMN Optimized NAD+, 90 vegetarian capsules",
+      "NMN Optimized NAD+"
+    ],
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "summary": "NAD+ precursor pharmacodynamics are human-supported, health-span outcomes are not",
+    "mechanism": "NAD+ precursor pharmacodynamics are human-supported, health-span outcomes are not",
+    "evidenceGrade": "B",
+    "evidenceNote": "NAD+ precursor pharmacodynamics are human-supported, health-span outcomes are not",
+    "dose": {
+      "low": 300,
+      "high": 300,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "resveratrol/quercetin CYP interaction theoretical",
+      "anticoagulant caution (unverified significance)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "nmn"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: NMN Optimized NAD+",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nmn+optimized+nad",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/life-extension-nmn-optimized-nad-90-vegetarian-capsules/162458",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/life-extension-nmn-optimized-nad-90-vegetarian-capsules/162458",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "mitochondrial energy",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "omega-3-fish-oil",
+    "name": "Omega-3 Fish Oil",
+    "aliases": [
+      "NOW Foods, Omega-3 Fish Oil, 1,000 mg, 200 softgels",
+      "Omega-3 Fish Oil"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "strong evidence for triglyceride lowering at higher EPA+DHA doses",
+    "mechanism": "Strong evidence for triglyceride lowering at higher EPA+DHA doses",
+    "evidenceGrade": "D",
+    "evidenceNote": "strong evidence for triglyceride lowering at higher EPA+DHA doses",
+    "dose": {
+      "low": 1,
+      "high": 3,
+      "unit": "softgels",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals containing fat",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "enteric coated",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "anticoagulant caution at high dose",
+      "fish allergy",
+      "check total vitamin A if combined with cod liver oil"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [
+      "cod-liver-oil"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Omega-3 Fish Oil",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=omega+3+fish+oil",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-omega-3-fish-oil-1-000-mg-200-softgels/323",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-omega-3-fish-oil-1-000-mg-200-softgels/323",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "omega-3-fish-oil-triple-strength",
+    "name": "Omega-3 Fish Oil Triple Strength",
+    "aliases": [
+      "Sports Research, Omega-3 Fish Oil Triple Strength, 120 softgels",
+      "Omega-3 Fish Oil Triple Strength"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "same EPA/DHA evidence base, higher per-softgel dose makes triglyceride-range dosing easier",
+    "mechanism": "Same EPA/DHA evidence base, higher per-softgel dose makes triglyceride-range dosing easier",
+    "evidenceGrade": "D",
+    "evidenceNote": "same EPA/DHA evidence base, higher per-softgel dose makes triglyceride-range dosing easier",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "softgels",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "anticoagulant and surgery caution",
+      "fish allergy"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [
+      "omega-3-fish-oil"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Omega-3 Fish Oil Triple Strength",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=omega+3+fish+oil+triple+strength",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/sports-research-omega-3-fish-oil-triple-strength-120-softgels/109322",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/sports-research-omega-3-fish-oil-triple-strength-120-softgels/109322",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "omega-800",
+    "name": "Omega-800",
+    "aliases": [
+      "California Gold Nutrition, Omega-800, 1,000 mg, 30 fish gelatin softgels",
+      "Omega-800"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "omega-3 EPA/DHA evidence applies; dose per softgel must be checked on label",
+    "mechanism": "Omega-3 EPA/DHA evidence applies; dose per softgel must be checked on label",
+    "evidenceGrade": "D",
+    "evidenceNote": "omega-3 EPA/DHA evidence applies; dose per softgel must be checked on label",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "fish allergy",
+      "anticoagulant caution"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Omega-800",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=omega+800",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/california-gold-nutrition-omega-800-30-fish-gelatin-softgels-1-000-mg-per-softgel/82845",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/california-gold-nutrition-omega-800-30-fish-gelatin-softgels-1-000-mg-per-softgel/82845",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "oregano-oil",
+    "name": "Oregano Oil",
+    "aliases": [
+      "NOW Foods, Oregano Oil, 90 softgels",
+      "Oregano Oil"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "traditional use and in vitro antimicrobial activity; human outcome evidence is limited",
+    "mechanism": "Traditional use and in vitro antimicrobial activity; human outcome evidence is limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "traditional use and in vitro antimicrobial activity; human outcome evidence is limited",
+    "dose": {
+      "low": 1,
+      "high": 3,
+      "unit": "times",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with food to reduce GI irritation",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid extract",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "can burn GI mucosa if undiluted",
+      "avoid in pregnancy",
+      "anticoagulant caution (unverified)"
+    ],
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "pregnancy-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Oregano Oil",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=oregano+oil",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-oregano-oil-90-softgels/731",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-oregano-oil-90-softgels/731",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "panax-ginseng",
+    "name": "Panax Ginseng",
+    "aliases": [
+      "NOW Foods, Panax Ginseng, 500 mg, 100 veg capsules",
+      "Panax Ginseng"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "some human evidence for fatigue and cognitive performance, effect sizes small and trials heterogeneous",
+    "mechanism": "Some human evidence for fatigue and cognitive performance, effect sizes small and trials heterogeneous",
+    "evidenceGrade": "B",
+    "evidenceNote": "some human evidence for fatigue and cognitive performance, effect sizes small and trials heterogeneous",
+    "dose": {
+      "low": 200,
+      "high": 500,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with warfarin (INR may decrease), diabetes drugs and stimulants",
+      "avoid late evening"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Panax Ginseng",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=panax+ginseng",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-panax-ginseng-500-mg-100-veg-capsules/117531",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-panax-ginseng-500-mg-100-veg-capsules/117531",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience",
+      "cognitive support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "papain",
+    "name": "Papain",
+    "aliases": [
+      "NOW Foods, Papain",
+      "Papain"
+    ],
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "summary": "enzyme-assisted digestion evidence is limited",
+    "mechanism": "Enzyme-assisted digestion evidence is limited",
+    "evidenceGrade": "C",
+    "evidenceNote": "enzyme-assisted digestion evidence is limited",
+    "dose": {
+      "low": 100,
+      "high": 200,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "can irritate GI mucosa at high dose",
+      "anticoagulant caution (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Papain",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=papain",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/digestive-enzymes",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/digestive-enzymes",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "plant-enzymes",
+    "name": "Plant Enzymes",
+    "aliases": [
+      "NOW Foods, Plant Enzymes, 240 veg capsules",
+      "Plant Enzymes"
+    ],
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "summary": "plant enzyme blends have limited human outcome data; lactase for lactose intolerance has strong evidence but dose here varies",
+    "mechanism": "Plant enzyme blends have limited human outcome data; lactase for lactose intolerance has strong evidence but dose here varies",
+    "evidenceGrade": "A",
+    "evidenceNote": "plant enzyme blends have limited human outcome data; lactase for lactose intolerance has strong evidence but dose here varies",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "capsules",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "generally well tolerated",
+      "caution with blood-thinning drugs for bromelain/papain (unverified magnitude)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "bromelain",
+      "papain"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Plant Enzymes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=plant+enzymes",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-plant-enzymes-240-veg-capsules/726",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-plant-enzymes-240-veg-capsules/726",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

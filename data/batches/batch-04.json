@@ -1,0 +1,732 @@
+[
+  {
+    "slug": "calcium-and-magnesium",
+    "name": "Calcium & Magnesium",
+    "aliases": [
+      "NOW Foods, Calcium & Magnesium, 250 tablets",
+      "Calcium & Magnesium"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "human evidence supports adequate calcium plus vitamin D for bone health, not megadosing",
+    "mechanism": "Human evidence supports adequate calcium plus vitamin D for bone health, not megadosing",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence supports adequate calcium plus vitamin D for bone health, not megadosing",
+    "dose": {
+      "low": 500,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "split with meals",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "calcium carbonate needs acid and can cause constipation",
+      "separate from levothyroxine, iron, zinc and bisphosphonates"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "iron",
+      "zinc"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Calcium & Magnesium",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=calcium+and+magnesium",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-calcium-magnesium-250-tablets/453",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-calcium-magnesium-250-tablets/453",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "candida-support",
+    "name": "Candida Support",
+    "aliases": [
+      "NOW Foods, Candida Support, 90 veg capsules",
+      "Candida Support"
+    ],
+    "category": "gut/digestive",
+    "categorySlug": "gut-digestive",
+    "summary": "ingredient-level traditional use for gut microbial balance, limited human outcome evidence",
+    "mechanism": "Ingredient-level traditional use for gut microbial balance, limited human outcome evidence",
+    "evidenceGrade": "B",
+    "evidenceNote": "ingredient-level traditional use for gut microbial balance, limited human outcome evidence",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "contains caprylic acid, oregano oil, black walnut and pau d'arco",
+      "caution in liver disease and with anticoagulants (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "oregano-oil"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Candida Support",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=candida+support",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-candida-support-90-veg-capsules/462",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-candida-support-90-veg-capsules/462",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "digestive comfort",
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "celadrin-and-msm",
+    "name": "Celadrin & MSM",
+    "aliases": [
+      "NOW Foods, Celadrin & MSM, 120 capsules",
+      "Celadrin & MSM"
+    ],
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "summary": "small human studies of Celadrin show joint comfort benefits, evidence limited",
+    "mechanism": "Small human studies of Celadrin show joint comfort benefits, evidence limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human studies of Celadrin show joint comfort benefits, evidence limited",
+    "dose": {
+      "low": 1050,
+      "high": 1050,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "no established major interaction",
+      "caution with anticoagulants for MSM (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Celadrin & MSM",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=celadrin+and+msm",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-celadrin-msm-120-capsules/3318",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-celadrin-msm-120-capsules/3318",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "certified-organic-chlorella-pure-powder",
+    "name": "Certified Organic Chlorella, Pure Powder",
+    "aliases": [
+      "NOW Foods, Certified Organic Chlorella, Pure Powder, 1 lb",
+      "Certified Organic Chlorella, Pure Powder"
+    ],
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "summary": "small human studies suggest chlorella may support lipid markers, evidence limited",
+    "mechanism": "Small human studies suggest chlorella may support lipid markers, evidence limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human studies suggest chlorella may support lipid markers, evidence limited",
+    "dose": {
+      "low": 3,
+      "high": 10,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "can cause GI upset",
+      "caution with iodine-containing thyroid protocols (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Certified Organic Chlorella, Pure Powder",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=certified+organic+chlorella+pure+powder",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/algae",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/algae",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "certified-organic-spirulina",
+    "name": "Certified Organic Spirulina",
+    "aliases": [
+      "NOW Foods, Certified Organic Spirulina, 500 mg, 500 tablets",
+      "Certified Organic Spirulina"
+    ],
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "summary": "whole-food nutrient source; human evidence for specific health outcomes is limited and not equivalent to a multivitamin",
+    "mechanism": "Whole-food nutrient source; human evidence for specific health outcomes is limited and not equivalent to a multivitamin",
+    "evidenceGrade": "B",
+    "evidenceNote": "whole-food nutrient source; human evidence for specific health outcomes is limited and not equivalent to a multivitamin",
+    "dose": {
+      "low": 3,
+      "high": 6,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with autoimmune disease and phenylketonuria (phenylalanine content)",
+      "check for contamination testing"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Certified Organic Spirulina",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=certified+organic+spirulina",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-certified-organic-spirulina-500-mg-500-tablets/783",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-certified-organic-spirulina-500-mg-500-tablets/783",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "certified-organic-spirulina-powder",
+    "name": "Certified Organic Spirulina Powder",
+    "aliases": [
+      "NOW Foods, Certified Organic Spirulina Powder, 1 lb",
+      "Certified Organic Spirulina Powder"
+    ],
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "summary": "same whole-food evidence profile as tablets",
+    "mechanism": "Same whole-food evidence profile as tablets",
+    "evidenceGrade": "D",
+    "evidenceNote": "same whole-food evidence profile as tablets",
+    "dose": {
+      "low": 3,
+      "high": 6,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same autoimmune/PKU caution"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "certified-organic-spirulina"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Certified Organic Spirulina Powder",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=certified+organic+spirulina+powder",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-certified-organic-spirulina-powder-1-lb-454-g/7262",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-certified-organic-spirulina-powder-1-lb-454-g/7262",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "chromium-picolinate",
+    "name": "Chromium Picolinate",
+    "aliases": [
+      "NOW Foods, Chromium Picolinate, 200 mcg, 250 veg capsules",
+      "Chromium Picolinate"
+    ],
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "summary": "human evidence for glucose metabolism is modest and most evident in chromium-deficient people",
+    "mechanism": "Human evidence for glucose metabolism is modest and most evident in chromium-deficient people",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for glucose metabolism is modest and most evident in chromium-deficient people",
+    "dose": {
+      "low": 200,
+      "high": 400,
+      "unit": "mcg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with insulin and oral hypoglycemics (unverified magnitude)",
+      "high doses may affect kidney/liver (rare)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Chromium Picolinate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=chromium+picolinate",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-chromium-picolinate-200-mcg-250-veg-capsules/508",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-chromium-picolinate-200-mcg-250-veg-capsules/508",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "metabolic health"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "clinically-advanced-hair-skin-and-nails",
+    "name": "Clinically Advanced Hair Skin & Nails",
+    "aliases": [
+      "NOW Foods Solutions, Clinically Advanced Hair Skin & Nails, 90 veg capsules",
+      "Clinically Advanced Hair Skin & Nails"
+    ],
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "summary": "contains Cynatine solubilized keratin, biotin, hyaluronic acid and vitamins; keratin has small human trials for hair and nails",
+    "mechanism": "Contains Cynatine solubilized keratin, biotin, hyaluronic acid and vitamins; keratin has small human trials for hair and nails",
+    "evidenceGrade": "B",
+    "evidenceNote": "contains Cynatine solubilized keratin, biotin, hyaluronic acid and vitamins; keratin has small human trials for hair and nails",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "high biotin can interfere with thyroid and troponin lab assays",
+      "stop 2-3 days before blood tests if advised"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "hyaluronic-acid"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Clinically Advanced Hair Skin & Nails",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=clinically+advanced+hair+skin+and+nails",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-solutions-clinically-advanced-hair-skin-nails-90-veg-capsules/53196",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-solutions-clinically-advanced-hair-skin-nails-90-veg-capsules/53196",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "skin elasticity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "co-enzyme-b-complex",
+    "name": "Co-Enzyme B-Complex",
+    "aliases": [
+      "NOW Foods, Co-Enzyme B-Complex, 60 veg capsules",
+      "Co-Enzyme B-Complex"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "human evidence supports correcting multiple B vitamin deficiencies; high-dose B-complex benefits in well-nourished adults are less certain",
+    "mechanism": "Human evidence supports correcting multiple B vitamin deficiencies; high-dose B-complex benefits in well-nourished adults are less certain",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence supports correcting multiple B vitamin deficiencies; high-dose B-complex benefits in well-nourished adults are less certain",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning or with breakfast, since B vitamins can be energizing",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "high niacin can flush",
+      "high B6 long-term can cause neuropathy",
+      "check total dose from all sources"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "niacin"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Co-Enzyme B-Complex",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=co+enzyme+b+complex",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://fi.iherb.com/pr/now-foods-co-enzyme-b-complex-60-veg-capsules/71698",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://fi.iherb.com/pr/now-foods-co-enzyme-b-complex-60-veg-capsules/71698",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "cod-liver-oil",
+    "name": "Cod Liver Oil",
+    "aliases": [
+      "NOW Foods, Cod Liver Oil, 1,000 mg, 180 softgels",
+      "Cod Liver Oil"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "long traditional use plus omega-3 and vitamin A/D content; human outcome evidence is weaker than purified fish oil",
+    "mechanism": "Long traditional use plus omega-3 and vitamin A/D content; human outcome evidence is weaker than purified fish oil",
+    "evidenceGrade": "B",
+    "evidenceNote": "long traditional use plus omega-3 and vitamin A/D content; human outcome evidence is weaker than purified fish oil",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "contains retinol vitamin A, avoid in pregnancy above recommended intake and avoid stacking with other vitamin A"
+    ],
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check",
+      "pregnancy-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Cod Liver Oil",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cod+liver+oil",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-cod-liver-oil-1-000-mg-180-softgels/53978",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-cod-liver-oil-1-000-mg-180-softgels/53978",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

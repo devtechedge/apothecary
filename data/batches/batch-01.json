@@ -1,0 +1,808 @@
+[
+  {
+    "slug": "collagen-hydrolysate",
+    "name": "Collagen Peptides Powder",
+    "aliases": [
+      "NOW Foods, Collagen Peptides Powder (hydrolyzed collagen, bovine types I and III), 8 oz",
+      "Collagen Peptides Powder"
+    ],
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "summary": "human RCTs show modest improvements in skin elasticity and hydration and some joint pain outcomes at 2.5-10 g/day",
+    "mechanism": "Human RCTs show modest improvements in skin elasticity and hydration and some joint pain outcomes at 2.5-10 g/day",
+    "evidenceGrade": "B",
+    "evidenceNote": "human RCTs show modest improvements in skin elasticity and hydration and some joint pain outcomes at 2.5-10 g/day",
+    "dose": {
+      "low": 2.5,
+      "high": 10,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time, mixed into food or drink",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "source is bovine, so avoid with beef restriction",
+      "no well-established drug interaction"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Collagen Peptides Powder",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=collagen+hydrolysate",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-collagen-peptides-powder-8-oz-227-g/86319",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-collagen-peptides-powder-8-oz-227-g/86319",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "skin elasticity",
+      "joint repair"
+    ],
+    "cofactors": [
+      "vitamin-c"
+    ],
+    "priority": true
+  },
+  {
+    "slug": "nac",
+    "name": "NAC",
+    "aliases": [
+      "NOW Foods, NAC (N-acetyl cysteine), 1,000 mg, 120 tablets",
+      "NAC"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "strong mechanistic rationale plus human trials for acetaminophen overdose and some respiratory/mucous outcomes, weaker evidence for general antioxidant use",
+    "mechanism": "Strong mechanistic rationale plus human trials for acetaminophen overdose and some respiratory/mucous outcomes, weaker evidence for general antioxidant use",
+    "evidenceGrade": "A",
+    "evidenceNote": "strong mechanistic rationale plus human trials for acetaminophen overdose and some respiratory/mucous outcomes, weaker evidence for general antioxidant use",
+    "dose": {
+      "low": 600,
+      "high": 1200,
+      "unit": "mg",
+      "upperLimit": 1200,
+      "note": null
+    },
+    "timing": "empty stomach or between meals; separate from antibiotics by 2 hours",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "pure powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "effervescent",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      }
+    ],
+    "cautions": [
+      "may thin mucus and rarely cause GI upset",
+      "caution with anticoagulants and nitroglycerin (unverified interaction magnitude)"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "upper-limit",
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: NAC",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nac",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-nac-1-000-mg-120-tablets/59157",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-nac-1-000-mg-120-tablets/59157",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": true
+  },
+  {
+    "slug": "triple-strength-fish-oil",
+    "name": "Omega-3 Fish Oil",
+    "aliases": [
+      "NOW Foods, Omega-3 Fish Oil, 1,000 mg, 180 EPA/120 DHA",
+      "Omega-3 Fish Oil"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "strong human evidence for lowering triglycerides at 2-4 g EPA+DHA/day, more mixed for depression, cognition and general cardiovascular prevention",
+    "mechanism": "Strong human evidence for lowering triglycerides at 2-4 g EPA+DHA/day, more mixed for depression, cognition and general cardiovascular prevention",
+    "evidenceGrade": "A",
+    "evidenceNote": "strong human evidence for lowering triglycerides at 2-4 g EPA+DHA/day, more mixed for depression, cognition and general cardiovascular prevention",
+    "dose": {
+      "low": 1,
+      "high": 3,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals containing fat to improve absorption",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "enteric-coated softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution before surgery and with anticoagulants/antiplatelets at high doses",
+      "fish allergy"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [
+      "omega-3-fish-oil"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Omega-3 Fish Oil",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=triple+strength+fish+oil",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-omega-3-fish-oil-180-softgels-1-000-mg-per-softgel/724",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-omega-3-fish-oil-180-softgels-1-000-mg-per-softgel/724",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": true
+  },
+  {
+    "slug": "zinc-picolinate",
+    "name": "Zinc Picolinate",
+    "aliases": [
+      "NOW Foods, Zinc Picolinate, 50 mg, 60 veg capsules",
+      "Zinc Picolinate"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "human evidence for correcting deficiency and supporting immune function, not for megadosing beyond requirement",
+    "mechanism": "Human evidence for correcting deficiency and supporting immune function, not for megadosing beyond requirement",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for correcting deficiency and supporting immune function, not for megadosing beyond requirement",
+    "dose": {
+      "low": 15,
+      "high": 50,
+      "unit": "mg",
+      "upperLimit": 40,
+      "note": null
+    },
+    "timing": "with food if GI sensitive; avoid at the same time as iron or calcium",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Elemental zinc fraction for the picolinate form.",
+        "elementalFraction": 0.15,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Elemental zinc fraction for the picolinate form.",
+        "elementalFraction": 0.15,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "lozenges",
+        "note": "Elemental zinc fraction for the picolinate form.",
+        "elementalFraction": 0.15,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "chronic high doses can cause copper deficiency and GI upset",
+      "separate from quinolone/tetracycline antibiotics by 2-4 hours"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "iron",
+      "zinc"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Zinc Picolinate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=zinc+picolinate",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-zinc-picolinate-50-mg-60-veg-capsules/117151",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-zinc-picolinate-50-mg-60-veg-capsules/117151",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": true
+  },
+  {
+    "slug": "liposomal-glutathione",
+    "name": "Liposomal Glutathione",
+    "aliases": [
+      "NOW Foods, Liposomal Glutathione, 250 mg, 60 veg capsules",
+      "Liposomal Glutathione"
+    ],
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "summary": "mechanistic and small human studies show liposomal forms can raise blood glutathione more than plain oral glutathione, but clinical outcome data are limited",
+    "mechanism": "Mechanistic and small human studies show liposomal forms can raise blood glutathione more than plain oral glutathione, but clinical outcome data are limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "mechanistic and small human studies show liposomal forms can raise blood glutathione more than plain oral glutathione, but clinical outcome data are limited",
+    "dose": {
+      "low": 250,
+      "high": 500,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "between meals or as label directs; liquid liposomal forms often taken on empty stomach",
+    "forms": [
+      {
+        "name": "liposomal veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "liquid packets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "non-liposomal capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      }
+    ],
+    "cautions": [
+      "caution in G6PD deficiency is theoretical and unverified",
+      "generally well tolerated",
+      "no established drug interaction"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Liposomal Glutathione",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=liposomal+glutathione",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-liposomal-glutathione-60-veg-capsules-250-mg-per-capsule/162444",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-liposomal-glutathione-60-veg-capsules-250-mg-per-capsule/162444",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": true
+  },
+  {
+    "slug": "ghk-cu",
+    "name": "GHK-Cu Copper Peptide",
+    "aliases": [
+      "Neurogan Health, GHK-Cu Copper Peptide, 120 mcg, 60 tablets",
+      "GHK-Cu Copper Peptide"
+    ],
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "summary": "oral GHK-Cu human evidence is very limited (mechanistic and small topical studies mostly); topical copper peptides have more human cosmetic data than oral",
+    "mechanism": "Oral GHK-Cu human evidence is very limited (mechanistic and small topical studies mostly); topical copper peptides have more human cosmetic data than oral",
+    "evidenceGrade": "B",
+    "evidenceNote": "oral GHK-Cu human evidence is very limited (mechanistic and small topical studies mostly); topical copper peptides have more human cosmetic data than oral",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "times",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "oral with water; topical on clean skin or scalp",
+    "forms": [
+      {
+        "name": "oral tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "topical face serum",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "scalp serum",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "avoid stacking with high-dose copper without need",
+      "topical may sting with acids/retinoids (interaction unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: GHK-Cu Copper Peptide",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ghk+cu",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/neurogan-health-ghk-cu-copper-peptide-120-mcg-60-tablets/150788",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/neurogan-health-ghk-cu-copper-peptide-120-mcg-60-tablets/150788",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "skin elasticity",
+      "mitochondrial energy",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": true
+  },
+  {
+    "slug": "5-htp",
+    "name": "5-HTP",
+    "aliases": [
+      "NOW Foods, 5-HTP, 100 mg, 120 veg capsules",
+      "5-HTP"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "small human trials suggest possible mood and sleep benefits, but evidence quality is low and inconsistent",
+    "mechanism": "Small human trials suggest possible mood and sleep benefits, but evidence quality is low and inconsistent",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human trials suggest possible mood and sleep benefits, but evidence quality is low and inconsistent",
+    "dose": {
+      "low": 100,
+      "high": 300,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "evening for sleep; with meals for mood use",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "do not combine with SSRIs, SNRIs, MAOIs or tramadol due to serotonin syndrome risk",
+      "caution before surgery"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "sleep"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: 5-HTP",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=5+htp",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-5-htp-100-mg-120-veg-capsules/306",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-5-htp-100-mg-120-veg-capsules/306",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "5-htp-with-glycine-taurine-and-inositol",
+    "name": "5-HTP with Glycine, Taurine & Inositol",
+    "aliases": [
+      "NOW Foods, 5-HTP with Glycine, Taurine & Inositol, 60 veg capsules",
+      "5-HTP with Glycine, Taurine & Inositol"
+    ],
+    "category": "sleep/mood",
+    "categorySlug": "sleep-mood",
+    "summary": "glycine has small human sleep data; 5-HTP evidence is low quality",
+    "mechanism": "Glycine has small human sleep data; 5-HTP evidence is low quality",
+    "evidenceGrade": "B",
+    "evidenceNote": "glycine has small human sleep data; 5-HTP evidence is low quality",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "capsules",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "before bed",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "same serotonin-syndrome caution with serotonergic drugs"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "5-htp",
+      "glycine",
+      "sleep",
+      "taurine"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: 5-HTP with Glycine, Taurine & Inositol",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=5+htp+with+glycine+taurine+and+inositol",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-5-htp-with-glycine-taurine-inositol-60-veg-capsules/593",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-5-htp-with-glycine-taurine-inositol-60-veg-capsules/593",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "adam-superior-men-s-multi",
+    "name": "ADAM Superior Men's Multi",
+    "aliases": [
+      "NOW Foods, ADAM Superior Men's Multi, 90 softgels",
+      "ADAM Superior Men's Multi"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "multivitamin human evidence supports correcting shortfalls, not disease prevention in well-nourished men",
+    "mechanism": "Multivitamin human evidence supports correcting shortfalls, not disease prevention in well-nourished men",
+    "evidenceGrade": "B",
+    "evidenceNote": "multivitamin human evidence supports correcting shortfalls, not disease prevention in well-nourished men",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "contains vitamin K and iron",
+      "caution with warfarin and with separate iron supplements"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "iron"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: ADAM Superior Men's Multi",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=adam+superior+men+s+multi",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-adam-superior-men-s-multi-90-softgels/76072",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-adam-superior-men-s-multi-90-softgels/76072",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "advanced-uc-ii-joint-relief",
+    "name": "Advanced UC-II Joint Relief",
+    "aliases": [
+      "NOW Foods, Advanced UC-II Joint Relief, 60 capsules",
+      "Advanced UC-II Joint Relief"
+    ],
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "summary": "UC-II human data support joint comfort; added ingredients have their own limited evidence",
+    "mechanism": "UC-II human data support joint comfort; added ingredients have their own limited evidence",
+    "evidenceGrade": "B",
+    "evidenceNote": "UC-II human data support joint comfort; added ingredients have their own limited evidence",
+    "dose": {
+      "low": 40,
+      "high": 40,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "bedtime or empty stomach",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "same as UC-II",
+      "avoid stacking multiple joint formulas"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Advanced UC-II Joint Relief",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=advanced+uc+ii+joint+relief",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-advanced-uc-ii-joint-relief-60-capsules/84735",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-advanced-uc-ii-joint-relief-60-capsules/84735",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

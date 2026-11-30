@@ -1,0 +1,1515 @@
+[
+  {
+    "slug": "collagen-hydrolysate",
+    "name": "Collagen Peptides Powder",
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "evidenceGrade": "B",
+    "priority": true,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "nac",
+    "name": "NAC",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "A",
+    "priority": true,
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ]
+  },
+  {
+    "slug": "triple-strength-fish-oil",
+    "name": "Omega-3 Fish Oil",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "A",
+    "priority": true,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "zinc-picolinate",
+    "name": "Zinc Picolinate",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "B",
+    "priority": true,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "liposomal-glutathione",
+    "name": "Liposomal Glutathione",
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "evidenceGrade": "B",
+    "priority": true,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "ghk-cu",
+    "name": "GHK-Cu Copper Peptide",
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "evidenceGrade": "B",
+    "priority": true,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "5-htp",
+    "name": "5-HTP",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "5-htp-with-glycine-taurine-and-inositol",
+    "name": "5-HTP with Glycine, Taurine & Inositol",
+    "category": "sleep/mood",
+    "categorySlug": "sleep-mood",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "adam-superior-men-s-multi",
+    "name": "ADAM Superior Men's Multi",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "advanced-uc-ii-joint-relief",
+    "name": "Advanced UC-II Joint Relief",
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "allibiotic-cf",
+    "name": "AlliBiotic CF",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "alpha-gpc",
+    "name": "Alpha GPC",
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "alpha-lipoic-acid",
+    "name": "Alpha Lipoic Acid",
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "apple-cider-vinegar",
+    "name": "Apple Cider Vinegar",
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "artichoke-extract",
+    "name": "Artichoke Extract",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "ashwagandha-standardized-extract",
+    "name": "Ashwagandha Standardized Extract",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "astaxanthin",
+    "name": "Astaxanthin",
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "bacopa-extract",
+    "name": "Bacopa Extract",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "basic-nutrients-2-day",
+    "name": "Basic Nutrients 2/Day",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "berberine-glucose-support",
+    "name": "Berberine Glucose Support",
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "berberine-hcl",
+    "name": "Berberine HCl",
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "bioactive-complete-b-complex",
+    "name": "BioActive Complete B-Complex",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "biocell-collagen-hydrolyzed-type-ii",
+    "name": "BioCell Collagen Hydrolyzed Type II",
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "biotin-with-hyaluronic-acid",
+    "name": "Biotin with Hyaluronic Acid",
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "boron",
+    "name": "Boron",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "brain-elevate",
+    "name": "Brain Elevate",
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "brain-elevate-2",
+    "name": "Brain Elevate",
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "bromelain",
+    "name": "Bromelain",
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "c-1000",
+    "name": "C-1000",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "c-1000-with-bioflavonoids",
+    "name": "C-1000 with Bioflavonoids",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "calcium-and-magnesium",
+    "name": "Calcium & Magnesium",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "candida-support",
+    "name": "Candida Support",
+    "category": "gut/digestive",
+    "categorySlug": "gut-digestive",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "celadrin-and-msm",
+    "name": "Celadrin & MSM",
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "certified-organic-chlorella-pure-powder",
+    "name": "Certified Organic Chlorella, Pure Powder",
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "certified-organic-spirulina",
+    "name": "Certified Organic Spirulina",
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "certified-organic-spirulina-powder",
+    "name": "Certified Organic Spirulina Powder",
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "chromium-picolinate",
+    "name": "Chromium Picolinate",
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "clinically-advanced-hair-skin-and-nails",
+    "name": "Clinically Advanced Hair Skin & Nails",
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "co-enzyme-b-complex",
+    "name": "Co-Enzyme B-Complex",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "cod-liver-oil",
+    "name": "Cod Liver Oil",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "collagen-joint-support-powder",
+    "name": "Collagen Joint Support Powder",
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "copper-glycinate",
+    "name": "Copper Glycinate",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "coq10",
+    "name": "CoQ10",
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "coq10-with-hawthorn-berry",
+    "name": "CoQ10 with Hawthorn Berry",
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "clinician_review"
+    ]
+  },
+  {
+    "slug": "cordyceps-mushroom",
+    "name": "Cordyceps Mushroom",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "creatine",
+    "name": "Creatine",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "dandelion-root",
+    "name": "Dandelion Root",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "e-400-with-mixed-tocopherols",
+    "name": "E-400 with Mixed Tocopherols",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "echinacea",
+    "name": "Echinacea",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "elderberry",
+    "name": "Elderberry",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "flax-oil",
+    "name": "Flax Oil",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "folic-acid",
+    "name": "Folic Acid",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "ginger-root",
+    "name": "Ginger Root",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "ginkgo-biloba-with-eleuthero-root",
+    "name": "Ginkgo Biloba with Eleuthero Root",
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "glucosamine-and-chondroitin-with-msm",
+    "name": "Glucosamine & Chondroitin with MSM",
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "glucose-metabolic-support",
+    "name": "Glucose Metabolic Support",
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "glycine",
+    "name": "Glycine",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "glycine-pure-powder",
+    "name": "Glycine Pure Powder",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "gold-c-usp-grade-vitamin-c",
+    "name": "Gold C USP Grade Vitamin C",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "holy-basil",
+    "name": "Holy Basil",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "hyaluronic-acid",
+    "name": "Hyaluronic Acid",
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "inositol-powder",
+    "name": "Inositol Powder",
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "iron",
+    "name": "Iron",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ]
+  },
+  {
+    "slug": "kelp",
+    "name": "Kelp",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "krill-1000",
+    "name": "Krill 1000",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "krill-oil",
+    "name": "Krill Oil",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "kyo-green-powdered-drink-mix-greens-blend",
+    "name": "Kyo-Green Powdered Drink Mix Greens Blend",
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "l-arginine",
+    "name": "L-Arginine",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "l-phenylalanine",
+    "name": "L-Phenylalanine",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "l-theanine",
+    "name": "L-Theanine",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "lion-s-mane",
+    "name": "Lion's Mane",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "liquid-d3-and-mk-7",
+    "name": "Liquid D3 & MK-7",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ]
+  },
+  {
+    "slug": "liquid-hyaluronic-acid-berry",
+    "name": "Liquid Hyaluronic Acid Berry",
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "lutein",
+    "name": "Lutein",
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "lutein-and-zeaxanthin",
+    "name": "Lutein & Zeaxanthin",
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "maca",
+    "name": "Maca",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "magnesium-citrate",
+    "name": "Magnesium Citrate",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "magnesium-glycinate",
+    "name": "Magnesium Glycinate",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "mega-d3-and-mk-7",
+    "name": "Mega D3 & MK-7",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "melatonin",
+    "name": "Melatonin",
+    "category": "sleep/mood",
+    "categorySlug": "sleep-mood",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "mem-boost-with-alpha-gpc-lion-s-mane-coffee-fruit-and-phosphatidylserine",
+    "name": "MEM Boost with Alpha-GPC, Lion's Mane, Coffee Fruit and Phosphatidylserine",
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "methyl-b-12",
+    "name": "Methyl B-12",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "methyl-b-12-2",
+    "name": "Methyl B-12",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "milk-thistle-extract-with-artichoke-and-dandelion",
+    "name": "Milk Thistle Extract with Artichoke & Dandelion",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "milk-thistle-extract-with-turmeric",
+    "name": "Milk Thistle Extract with Turmeric",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "mk-7-vitamin-k-2",
+    "name": "MK-7 Vitamin K-2",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "nad-cell-regenerator-and-resveratrol-elite",
+    "name": "NAD+ Cell Regenerator and Resveratrol Elite",
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "nettle-leaf",
+    "name": "Nettle Leaf",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "niacin",
+    "name": "Niacin",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "clinician_review"
+    ]
+  },
+  {
+    "slug": "nmn",
+    "name": "NMN",
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "nmn-complex-with-trans-resveratrol-and-quercetin",
+    "name": "NMN Complex with trans-Resveratrol and Quercetin",
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "nmn-nad-cell-support-90-vegetarian-capsules-with-resveratrol-quercetin-and-fisetin",
+    "name": "NMN NAD+ Cell Support, 90 vegetarian capsules with resveratrol, quercetin and fisetin",
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "nmn-optimized-nad",
+    "name": "NMN Optimized NAD+",
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "omega-3-fish-oil",
+    "name": "Omega-3 Fish Oil",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "omega-3-fish-oil-triple-strength",
+    "name": "Omega-3 Fish Oil Triple Strength",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "omega-800",
+    "name": "Omega-800",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "oregano-oil",
+    "name": "Oregano Oil",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "panax-ginseng",
+    "name": "Panax Ginseng",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "papain",
+    "name": "Papain",
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "plant-enzymes",
+    "name": "Plant Enzymes",
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "potassium-citrate",
+    "name": "Potassium Citrate",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "probiotic-10",
+    "name": "Probiotic-10",
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "probiotic-10-2",
+    "name": "Probiotic-10",
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "probiotic-10-3",
+    "name": "Probiotic-10",
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "probiotic-defense",
+    "name": "Probiotic Defense",
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "psyllium-husk-caps",
+    "name": "Psyllium Husk Caps",
+    "category": "gut/digestive",
+    "categorySlug": "gut-digestive",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "reishi-mushroom",
+    "name": "Reishi Mushroom",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "rhodiola",
+    "name": "Rhodiola",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "saccharomyces-boulardii",
+    "name": "Saccharomyces Boulardii",
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "saccharomyces-boulardii-2",
+    "name": "Saccharomyces Boulardii",
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "saw-palmetto-extract",
+    "name": "Saw Palmetto Extract",
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "schisandra",
+    "name": "Schisandra",
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "selenium",
+    "name": "Selenium",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ]
+  },
+  {
+    "slug": "sleep",
+    "name": "Sleep",
+    "category": "sleep/mood",
+    "categorySlug": "sleep-mood",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "sleep-regimen-3-in-1",
+    "name": "Sleep Regimen 3-in-1",
+    "category": "sleep/mood",
+    "categorySlug": "sleep-mood",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "sport-pure-creatine-monohydrate",
+    "name": "Sport Pure Creatine Monohydrate",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ]
+  },
+  {
+    "slug": "sports-amino-complete",
+    "name": "Sports Amino Complete",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "sports-bcaa-powder",
+    "name": "Sports BCAA Powder",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "super-antioxidants",
+    "name": "Super Antioxidants",
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "super-enzymes",
+    "name": "Super Enzymes",
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "super-enzymes-2",
+    "name": "Super Enzymes",
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "super-greens-with-spirulina-chlorella-kelp-and-apple-pectin",
+    "name": "Super Greens with Spirulina, Chlorella, Kelp and Apple Pectin",
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "taurine",
+    "name": "Taurine",
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "thyroid-energy",
+    "name": "Thyroid Energy",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "tri-3d-omega",
+    "name": "Tri-3D Omega",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "turmeric-curcumin",
+    "name": "Turmeric Curcumin",
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "clinician_review"
+    ]
+  },
+  {
+    "slug": "uc-ii-joint-health-with-undenatured-type-ii-collagen",
+    "name": "UC-II Joint Health with Undenatured Type II Collagen",
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "ultimate-omega-lemon",
+    "name": "Ultimate Omega Lemon",
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "vegan-hair-skin-and-nails",
+    "name": "Vegan Hair Skin & Nails",
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "vitamin-d-3-high-potency",
+    "name": "Vitamin D-3 High Potency",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "vitamin-d3-and-k2",
+    "name": "Vitamin D3 & K2",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "A",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "vitamin-d3-k2-as-mk-7",
+    "name": "Vitamin D3 + K2 as MK-7",
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "evidenceGrade": "C",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ]
+  },
+  {
+    "slug": "whole-psyllium-husks",
+    "name": "Whole Psyllium Husks",
+    "category": "gut/digestive",
+    "categorySlug": "gut-digestive",
+    "evidenceGrade": "D",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  },
+  {
+    "slug": "zinc",
+    "name": "Zinc",
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "evidenceGrade": "B",
+    "priority": false,
+    "safetyFlags": [
+      "drug_interaction"
+    ]
+  }
+]

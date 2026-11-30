@@ -1,0 +1,738 @@
+[
+  {
+    "slug": "saw-palmetto-extract",
+    "name": "Saw Palmetto Extract",
+    "aliases": [
+      "NOW Foods, Saw Palmetto Extract, 90 veg softgels",
+      "Saw Palmetto Extract"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "human trials for benign prostate symptoms show modest effects at best, mixed overall",
+    "mechanism": "Human trials for benign prostate symptoms show modest effects at best, mixed overall",
+    "evidenceGrade": "B",
+    "evidenceNote": "human trials for benign prostate symptoms show modest effects at best, mixed overall",
+    "dose": {
+      "low": 160,
+      "high": 160,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "can interact with hormone therapies and anticoagulants (unverified)",
+      "may cause GI upset"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Saw Palmetto Extract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=saw+palmetto+extract",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/now-foods/herbs",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/now-foods/herbs",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "schisandra",
+    "name": "Schisandra",
+    "aliases": [
+      "NOW Foods, Schisandra",
+      "Schisandra"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "traditional adaptogen use, limited human outcome evidence",
+    "mechanism": "Traditional adaptogen use, limited human outcome evidence",
+    "evidenceGrade": "B",
+    "evidenceNote": "traditional adaptogen use, limited human outcome evidence",
+    "dose": {
+      "low": 500,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with warfarin (unverified interaction) and pregnancy"
+    ],
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "pregnancy-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Schisandra",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=schisandra",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/adaptogens",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/adaptogens",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience",
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "selenium",
+    "name": "Selenium",
+    "aliases": [
+      "NOW Foods, Selenium, 200 mcg, 180 veg capsules",
+      "Selenium"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "selenium is essential and human evidence is strongest for deficiency correction, supplementation beyond adequacy has mixed outcome data",
+    "mechanism": "Selenium is essential and human evidence is strongest for deficiency correction, supplementation beyond adequacy has mixed outcome data",
+    "evidenceGrade": "A",
+    "evidenceNote": "selenium is essential and human evidence is strongest for deficiency correction, supplementation beyond adequacy has mixed outcome data",
+    "dose": {
+      "low": 100,
+      "high": 200,
+      "unit": "mcg",
+      "upperLimit": 200,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "upper limit 400 mcg per day, check all sources before stacking"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "upper-limit",
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Selenium",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=selenium",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-selenium-200-mcg-180-veg-capsules/818",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-selenium-200-mcg-180-veg-capsules/818",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "sleep",
+    "name": "Sleep",
+    "aliases": [
+      "NOW Foods, Sleep, 90 veg capsules",
+      "Sleep"
+    ],
+    "category": "sleep/mood",
+    "categorySlug": "sleep-mood",
+    "summary": "valerian, 5-HTP and GABA blend; valerian human evidence is weak and inconsistent",
+    "mechanism": "Valerian, 5-HTP and GABA blend; valerian human evidence is weak and inconsistent",
+    "evidenceGrade": "B",
+    "evidenceNote": "valerian, 5-HTP and GABA blend; valerian human evidence is weak and inconsistent",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "30-60 minutes before sleep",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "5-HTP serotonin-interaction caution with SSRI/SNRI/MAOI drugs",
+      "avoid alcohol and driving after use"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "5-htp"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Sleep",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sleep",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-sleep-90-veg-capsules/39374",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-sleep-90-veg-capsules/39374",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "sleep-regimen-3-in-1",
+    "name": "Sleep Regimen 3-in-1",
+    "aliases": [
+      "NOW Foods, Sleep Regimen 3-in-1, 90 veg capsules",
+      "Sleep Regimen 3-in-1"
+    ],
+    "category": "sleep/mood",
+    "categorySlug": "sleep-mood",
+    "summary": "ingredient-level sleep evidence; combination outcome data not established",
+    "mechanism": "Ingredient-level sleep evidence; combination outcome data not established",
+    "evidenceGrade": "D",
+    "evidenceNote": "ingredient-level sleep evidence; combination outcome data not established",
+    "dose": {
+      "low": 30,
+      "high": 60,
+      "unit": "minutes",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "before bed",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "do not combine with SSRIs/SNRIs/MAOIs due to 5-HTP",
+      "avoid alcohol and sedatives"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "5-htp",
+      "sleep"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Sleep Regimen 3-in-1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sleep+regimen+3+in+1",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-sleep-regimen-3-in-1-90-veg-capsules/101878",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-sleep-regimen-3-in-1-90-veg-capsules/101878",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "sport-pure-creatine-monohydrate",
+    "name": "Sport Pure Creatine Monohydrate",
+    "aliases": [
+      "California Gold Nutrition, Sport Pure Creatine Monohydrate, 1 lb",
+      "Sport Pure Creatine Monohydrate"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "one of the strongest human evidence bases in sports nutrition for strength and lean mass",
+    "mechanism": "One of the strongest human evidence bases in sports nutrition for strength and lean mass",
+    "evidenceGrade": "A",
+    "evidenceNote": "one of the strongest human evidence bases in sports nutrition for strength and lean mass",
+    "dose": {
+      "low": 3,
+      "high": 5,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time, with food or post-workout",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "gummies",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution in kidney disease",
+      "weight gain from water retention is expected",
+      "separate from nephrotoxic drugs only with medical advice"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ],
+    "interactions": [
+      "creatine"
+    ],
+    "ruleSlugs": [
+      "upper-limit",
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Sport Pure Creatine Monohydrate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sport+pure+creatine+monohydrate",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/california-gold-nutrition-sport-pure-creatine-monohydrate-unflavored-1-lb-454-g/71026",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/california-gold-nutrition-sport-pure-creatine-monohydrate-unflavored-1-lb-454-g/71026",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "sports-amino-complete",
+    "name": "Sports Amino Complete",
+    "aliases": [
+      "NOW Foods, Sports Amino Complete, 360 capsules",
+      "Sports Amino Complete"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "blend of free amino acids and protein; evidence applies more to adequate protein intake than to the blend itself",
+    "mechanism": "Blend of free amino acids and protein; evidence applies more to adequate protein intake than to the blend itself",
+    "evidenceGrade": "D",
+    "evidenceNote": "blend of free amino acids and protein; evidence applies more to adequate protein intake than to the blend itself",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals or around exercise",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with kidney disease",
+      "avoid doubling with other amino acid formulas"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Sports Amino Complete",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sports+amino+complete",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-sports-amino-complete-360-capsules/5421",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-sports-amino-complete-360-capsules/5421",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "sports-bcaa-powder",
+    "name": "Sports BCAA Powder",
+    "aliases": [
+      "NOW Foods, Sports BCAA Powder, 12 oz",
+      "Sports BCAA Powder"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "human evidence supports muscle protein synthesis when total protein intake is adequate; BCAA alone is less effective than complete protein",
+    "mechanism": "Human evidence supports muscle protein synthesis when total protein intake is adequate; BCAA alone is less effective than complete protein",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence supports muscle protein synthesis when total protein intake is adequate; BCAA alone is less effective than complete protein",
+    "dose": {
+      "low": 5,
+      "high": 10,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "before, during or after exercise",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution in kidney disease and with high protein loads",
+      "avoid stacking with other amino products without need"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Sports BCAA Powder",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sports+bcaa+powder",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-sports-branched-chain-amino-acid-powder-12-oz-340-g/3321",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-sports-branched-chain-amino-acid-powder-12-oz-340-g/3321",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "super-antioxidants",
+    "name": "Super Antioxidants",
+    "aliases": [
+      "NOW Foods, Super Antioxidants, 120 veg capsules",
+      "Super Antioxidants"
+    ],
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "summary": "blend of green tea, curcumin and quercetin; ingredient-level antioxidant evidence, blend outcome evidence limited",
+    "mechanism": "Blend of green tea, curcumin and quercetin; ingredient-level antioxidant evidence, blend outcome evidence limited",
+    "evidenceGrade": "C",
+    "evidenceNote": "blend of green tea, curcumin and quercetin; ingredient-level antioxidant evidence, blend outcome evidence limited",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "quercetin and curcumin can affect anticoagulants and drug metabolism (unverified interaction magnitude)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Super Antioxidants",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=super+antioxidants",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-super-antioxidants-120-veg-capsules/860",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-super-antioxidants-120-veg-capsules/860",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "super-enzymes",
+    "name": "Super Enzymes",
+    "aliases": [
+      "NOW Foods, Super Enzymes, 90 tablets",
+      "Super Enzymes"
+    ],
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "summary": "enzyme blends have some human evidence for post-meal bloating, particularly with pancreatin and ox bile; effects are meal-dependent",
+    "mechanism": "Enzyme blends have some human evidence for post-meal bloating, particularly with pancreatin and ox bile; effects are meal-dependent",
+    "evidenceGrade": "B",
+    "evidenceNote": "enzyme blends have some human evidence for post-meal bloating, particularly with pancreatin and ox bile; effects are meal-dependent",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with the first bite of a meal",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "contains ox bile and pancreatin",
+      "caution in gallbladder disease and pancreatitis",
+      "may affect absorption of other drugs (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Super Enzymes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=super+enzymes",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-super-enzymes-90-tablets/51070",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-super-enzymes-90-tablets/51070",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

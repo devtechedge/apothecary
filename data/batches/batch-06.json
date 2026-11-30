@@ -1,0 +1,806 @@
+[
+  {
+    "slug": "flax-oil",
+    "name": "Flax Oil",
+    "aliases": [
+      "NOW Foods, Flax Oil, 1,000 mg, 100 softgels",
+      "Flax Oil"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "ALA is essential and human data support substitution for saturated fat; conversion to EPA/DHA is low, so it is not equivalent to fish oil",
+    "mechanism": "ALA is essential and human data support substitution for saturated fat; conversion to EPA/DHA is low, so it is not equivalent to fish oil",
+    "evidenceGrade": "B",
+    "evidenceNote": "ALA is essential and human data support substitution for saturated fat; conversion to EPA/DHA is low, so it is not equivalent to fish oil",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "softgels",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals, oil can be used cold",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "may cause loose stools",
+      "caution with anticoagulants at high intakes (unverified magnitude)"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Flax Oil",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=flax+oil",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-flax-oil-1-000-mg-100-softgels-1-000-mg-per-softgel/117488",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-flax-oil-1-000-mg-100-softgels-1-000-mg-per-softgel/117488",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "folic-acid",
+    "name": "Folic Acid",
+    "aliases": [
+      "NOW Foods, Folic Acid, 800 mcg, 250 tablets",
+      "Folic Acid"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "strong human evidence for preventing neural tube defects and correcting folate deficiency",
+    "mechanism": "Strong human evidence for preventing neural tube defects and correcting folate deficiency",
+    "evidenceGrade": "A",
+    "evidenceNote": "strong human evidence for preventing neural tube defects and correcting folate deficiency",
+    "dose": {
+      "low": 400,
+      "high": 800,
+      "unit": "mcg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time with food",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "high folate can mask B12 deficiency",
+      "caution with antifolate drugs (unverified interaction detail)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Folic Acid",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=folic+acid",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-folic-acid-250-tablets/601",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-folic-acid-250-tablets/601",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "ginger-root",
+    "name": "Ginger Root",
+    "aliases": [
+      "NOW Foods, Ginger Root",
+      "Ginger Root"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "human evidence supports ginger for nausea including pregnancy and motion sickness",
+    "mechanism": "Human evidence supports ginger for nausea including pregnancy and motion sickness",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence supports ginger for nausea including pregnancy and motion sickness",
+    "dose": {
+      "low": 500,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals or before travel for nausea",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tea",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "anticoagulant caution at high doses",
+      "may worsen reflux in some people"
+    ],
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "pregnancy-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Ginger Root",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ginger+root",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/herbs",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/herbs",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support",
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "ginkgo-biloba-with-eleuthero-root",
+    "name": "Ginkgo Biloba with Eleuthero Root",
+    "aliases": [
+      "NOW Foods, Ginkgo Biloba with Eleuthero Root, 50 veg capsules",
+      "Ginkgo Biloba with Eleuthero Root"
+    ],
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "summary": "standardized ginkgo has human trial data for cognitive and vascular symptoms, but results are mixed",
+    "mechanism": "Standardized ginkgo has human trial data for cognitive and vascular symptoms, but results are mixed",
+    "evidenceGrade": "B",
+    "evidenceNote": "standardized ginkgo has human trial data for cognitive and vascular symptoms, but results are mixed",
+    "dose": {
+      "low": 120,
+      "high": 240,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning or with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "significant interaction with warfarin and antiplatelets",
+      "seizure risk with epilepsy drugs (unverified interaction detail)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Ginkgo Biloba with Eleuthero Root",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ginkgo+biloba+with+eleuthero+root",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-ginkgo-biloba-with-eleuthero-root-50-veg-capsules/102327",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-ginkgo-biloba-with-eleuthero-root-50-veg-capsules/102327",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cognitive support",
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "glucosamine-and-chondroitin-with-msm",
+    "name": "Glucosamine & Chondroitin with MSM",
+    "aliases": [
+      "NOW Foods, Glucosamine & Chondroitin with MSM, 180 capsules",
+      "Glucosamine & Chondroitin with MSM"
+    ],
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "summary": "human osteoarthritis trials show mixed results, with some pain and function benefit for glucosamine sulfate; combination products less consistent",
+    "mechanism": "Human osteoarthritis trials show mixed results, with some pain and function benefit for glucosamine sulfate; combination products less consistent",
+    "evidenceGrade": "B",
+    "evidenceNote": "human osteoarthritis trials show mixed results, with some pain and function benefit for glucosamine sulfate; combination products less consistent",
+    "dose": {
+      "low": 800,
+      "high": 1200,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "shellfish allergy for glucosamine sourced from shells",
+      "caution with warfarin and with diabetes drugs (unverified interaction)"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Glucosamine & Chondroitin with MSM",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glucosamine+and+chondroitin+with+msm",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-glucosamine-chondroitin-with-msm-180-capsules/581",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-glucosamine-chondroitin-with-msm-180-capsules/581",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "glucose-metabolic-support",
+    "name": "Glucose Metabolic Support",
+    "aliases": [
+      "NOW Foods, Glucose Metabolic Support, 90 veg capsules",
+      "Glucose Metabolic Support"
+    ],
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "summary": "ingredient-level evidence only; product-specific human data not established",
+    "mechanism": "Ingredient-level evidence only; product-specific human data not established",
+    "evidenceGrade": "B",
+    "evidenceNote": "ingredient-level evidence only; product-specific human data not established",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with diabetes drugs",
+      "check label for multiple glucose-active ingredients"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Glucose Metabolic Support",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glucose+metabolic+support",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-glucose-metabolic-support-90-veg-capsules/628",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-glucose-metabolic-support-90-veg-capsules/628",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "metabolic health"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "glycine",
+    "name": "Glycine",
+    "aliases": [
+      "NOW Foods, Glycine, 1,000 mg, 100 veg capsules",
+      "Glycine"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "same limited but real human sleep data",
+    "mechanism": "Same limited but real human sleep data",
+    "evidenceGrade": "B",
+    "evidenceNote": "same limited but real human sleep data",
+    "dose": {
+      "low": 1,
+      "high": 3,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "evening for sleep",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "same as glycine powder"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "sleep"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Glycine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glycine",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-glycine-100-veg-capsules-1-000-mg-per-capsule/18106",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-glycine-100-veg-capsules-1-000-mg-per-capsule/18106",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "glycine-pure-powder",
+    "name": "Glycine Pure Powder",
+    "aliases": [
+      "NOW Foods, Glycine Pure Powder, 1 lb",
+      "Glycine Pure Powder"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "small human trials suggest glycine before bed may improve sleep quality and daytime performance; broader claims are mechanistic",
+    "mechanism": "Small human trials suggest glycine before bed may improve sleep quality and daytime performance; broader claims are mechanistic",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human trials suggest glycine before bed may improve sleep quality and daytime performance; broader claims are mechanistic",
+    "dose": {
+      "low": 3,
+      "high": 6,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "30-60 minutes before sleep for sleep use",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "generally well tolerated",
+      "no established drug interaction (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "glycine",
+      "sleep"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Glycine Pure Powder",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glycine+pure+powder",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-glycine-pure-powder-1-lb-454-g/615",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-glycine-pure-powder-1-lb-454-g/615",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "gold-c-usp-grade-vitamin-c",
+    "name": "Gold C USP Grade Vitamin C",
+    "aliases": [
+      "California Gold Nutrition, Gold C USP Grade Vitamin C, 1,000 mg, 60 veggie capsules",
+      "Gold C USP Grade Vitamin C"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "human evidence for preventing deficiency and modestly shortening common-cold duration, weaker for treatment once symptoms start",
+    "mechanism": "Human evidence for preventing deficiency and modestly shortening common-cold duration, weaker for treatment once symptoms start",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for preventing deficiency and modestly shortening common-cold duration, weaker for treatment once symptoms start",
+    "dose": {
+      "low": 200,
+      "high": 2000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals, divided if high dose",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "gummies",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "high doses can cause diarrhea and increase oxalate stone risk in susceptible people",
+      "caution with hemochromatosis"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Gold C USP Grade Vitamin C",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=gold+c+usp+grade+vitamin+c",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/california-gold-nutrition-gold-c-usp-grade-vitamin-c-1-000-mg-60-veggie-capsules/61864",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/california-gold-nutrition-gold-c-usp-grade-vitamin-c-1-000-mg-60-veggie-capsules/61864",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "antioxidant defence",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "holy-basil",
+    "name": "Holy Basil",
+    "aliases": [
+      "NOW Foods, Holy Basil (Tulsi)",
+      "Holy Basil"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "small human stress/anxiety studies exist; evidence is limited",
+    "mechanism": "Small human stress/anxiety studies exist; evidence is limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human stress/anxiety studies exist; evidence is limited",
+    "dose": {
+      "low": 300,
+      "high": 600,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning or with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tea",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "may lower blood glucose and add to sedatives (unverified interaction)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Holy Basil",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=holy+basil",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/adaptogens",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/adaptogens",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience",
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

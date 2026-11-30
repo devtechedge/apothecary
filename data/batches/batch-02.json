@@ -1,0 +1,731 @@
+[
+  {
+    "slug": "allibiotic-cf",
+    "name": "AlliBiotic CF",
+    "aliases": [
+      "NOW Foods, AlliBiotic CF, 60 softgels",
+      "AlliBiotic CF"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "blend of garlic, elderberry, olive leaf and oregano; traditional immune use, limited human outcome data",
+    "mechanism": "Blend of garlic, elderberry, olive leaf and oregano; traditional immune use, limited human outcome data",
+    "evidenceGrade": "B",
+    "evidenceNote": "blend of garlic, elderberry, olive leaf and oregano; traditional immune use, limited human outcome data",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "garlic and oregano can add to anticoagulant effects",
+      "caution before surgery"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "elderberry"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: AlliBiotic CF",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=allibiotic+cf",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-allibiotic-cf-60-softgels/3322",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-allibiotic-cf-60-softgels/3322",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "alpha-gpc",
+    "name": "Alpha GPC",
+    "aliases": [
+      "Micro Ingredients, Alpha GPC, 240 softgels",
+      "Alpha GPC"
+    ],
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "summary": "human evidence for choline precursor effects on attention is modest and often in combination formulas",
+    "mechanism": "Human evidence for choline precursor effects on attention is modest and often in combination formulas",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for choline precursor effects on attention is modest and often in combination formulas",
+    "dose": {
+      "low": 300,
+      "high": 600,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "cholinergic side effects include headache and low blood pressure",
+      "caution with acetylcholinesterase inhibitors"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Alpha GPC",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=alpha+gpc",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/lions-mane",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/lions-mane",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cognitive support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "alpha-lipoic-acid",
+    "name": "Alpha Lipoic Acid",
+    "aliases": [
+      "NOW Foods, Alpha Lipoic Acid, 100 mg, 120 veg capsules",
+      "Alpha Lipoic Acid"
+    ],
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "summary": "human evidence for diabetic neuropathy symptoms at 600 mg/day; general antioxidant claims are weaker",
+    "mechanism": "Human evidence for diabetic neuropathy symptoms at 600 mg/day; general antioxidant claims are weaker",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for diabetic neuropathy symptoms at 600 mg/day; general antioxidant claims are weaker",
+    "dose": {
+      "low": 100,
+      "high": 600,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals; some take on empty stomach per label",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      }
+    ],
+    "cautions": [
+      "can lower blood glucose, caution with insulin/oral hypoglycemics",
+      "may reduce thyroid hormone absorption (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Alpha Lipoic Acid",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=alpha+lipoic+acid",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-alpha-lipoic-acid-100-mg-120-veg-capsules/311",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-alpha-lipoic-acid-100-mg-120-veg-capsules/311",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity",
+      "metabolic health"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "apple-cider-vinegar",
+    "name": "Apple Cider Vinegar",
+    "aliases": [
+      "NOW Foods, Apple Cider Vinegar, 450 mg, 180 veg capsules",
+      "Apple Cider Vinegar"
+    ],
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "summary": "small human trials suggest modest post-meal glucose effects, evidence limited",
+    "mechanism": "Small human trials suggest modest post-meal glucose effects, evidence limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human trials suggest modest post-meal glucose effects, evidence limited",
+    "dose": {
+      "low": 450,
+      "high": 1500,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "before or with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "undiluted liquid can damage tooth enamel and throat",
+      "caution with insulin/diabetes drugs and potassium-depleting diuretics (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Apple Cider Vinegar",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=apple+cider+vinegar",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-apple-cider-vinegar-450-mg-180-veg-capsules/358",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-apple-cider-vinegar-450-mg-180-veg-capsules/358",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "metabolic health",
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "artichoke-extract",
+    "name": "Artichoke Extract",
+    "aliases": [
+      "NOW Foods, Artichoke Extract",
+      "Artichoke Extract"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "small human studies suggest LDL-lowering effects, evidence modest",
+    "mechanism": "Small human studies suggest LDL-lowering effects, evidence modest",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human studies suggest LDL-lowering effects, evidence modest",
+    "dose": {
+      "low": 600,
+      "high": 1800,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with Asteraceae allergy and gallbladder disease"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Artichoke Extract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=artichoke+extract",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/herbs",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/herbs",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support",
+      "metabolic health"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "ashwagandha-standardized-extract",
+    "name": "Ashwagandha Standardized Extract",
+    "aliases": [
+      "NOW Foods, Ashwagandha Standardized Extract, 450 mg, 90 veg capsules",
+      "Ashwagandha Standardized Extract"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "several human RCTs show reduced perceived stress and cortisol with standardized extracts; effects are modest and product-specific",
+    "mechanism": "Several human RCTs show reduced perceived stress and cortisol with standardized extracts; effects are modest and product-specific",
+    "evidenceGrade": "B",
+    "evidenceNote": "several human RCTs show reduced perceived stress and cortisol with standardized extracts; effects are modest and product-specific",
+    "dose": {
+      "low": 300,
+      "high": 600,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "evening for stress/sleep, morning if used for energy",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "liquid extract",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "caution with thyroid hormones, sedatives and alcohol",
+      "avoid in pregnancy",
+      "rare liver injury reported"
+    ],
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ],
+    "interactions": [
+      "sleep"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "pregnancy-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Ashwagandha Standardized Extract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ashwagandha+standardized+extract",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-ashwagandha-standardized-extract-450-mg-90-veg-capsules/310",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-ashwagandha-standardized-extract-450-mg-90-veg-capsules/310",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience",
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "astaxanthin",
+    "name": "Astaxanthin",
+    "aliases": [
+      "NOW Foods, Astaxanthin, 10 mg, 60 softgels",
+      "Astaxanthin"
+    ],
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "summary": "human trials suggest modest skin and eye benefits and antioxidant effects; larger clinical claims remain unverified",
+    "mechanism": "Human trials suggest modest skin and eye benefits and antioxidant effects; larger clinical claims remain unverified",
+    "evidenceGrade": "B",
+    "evidenceNote": "human trials suggest modest skin and eye benefits and antioxidant effects; larger clinical claims remain unverified",
+    "dose": {
+      "low": 4,
+      "high": 12,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals containing fat",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "no established drug interaction",
+      "can change stool color (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Astaxanthin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=astaxanthin",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-astaxanthin-10-mg-60-softgels/38292",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-astaxanthin-10-mg-60-softgels/38292",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity",
+      "skin elasticity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "bacopa-extract",
+    "name": "Bacopa Extract",
+    "aliases": [
+      "NOW Foods, Bacopa Extract, 450 mg, 90 veg capsules",
+      "Bacopa Extract"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "human trials suggest modest memory benefit after 8-12 weeks, not acute",
+    "mechanism": "Human trials suggest modest memory benefit after 8-12 weeks, not acute",
+    "evidenceGrade": "B",
+    "evidenceNote": "human trials suggest modest memory benefit after 8-12 weeks, not acute",
+    "dose": {
+      "low": 300,
+      "high": 450,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals, any time",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "can cause GI upset and drowsiness",
+      "caution with anticholinergics and thyroid drugs (unverified interaction)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Bacopa Extract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=bacopa+extract",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-bacopa-extract-450-mg-90-veg-capsules/89694",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-bacopa-extract-450-mg-90-veg-capsules/89694",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience",
+      "cognitive support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "basic-nutrients-2-day",
+    "name": "Basic Nutrients 2/Day",
+    "aliases": [
+      "Thorne, Basic Nutrients 2/Day, 60 capsules",
+      "Basic Nutrients 2/Day"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "human evidence for filling broad micronutrient gaps, not for treating disease in well-nourished people",
+    "mechanism": "Human evidence for filling broad micronutrient gaps, not for treating disease in well-nourished people",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for filling broad micronutrient gaps, not for treating disease in well-nourished people",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "contains vitamin K, caution with warfarin",
+      "follow label rather than adding separate high-dose vitamins"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Basic Nutrients 2/Day",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=basic+nutrients+2+day",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/thorne-basic-nutrients-2-day-60-capsules/85476",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/thorne-basic-nutrients-2-day-60-capsules/85476",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "berberine-glucose-support",
+    "name": "Berberine Glucose Support",
+    "aliases": [
+      "NOW Foods, Berberine Glucose Support, 60 softgels",
+      "Berberine Glucose Support"
+    ],
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "summary": "berberine ingredient-level evidence applies; blend outcome data limited",
+    "mechanism": "Berberine ingredient-level evidence applies; blend outcome data limited",
+    "evidenceGrade": "C",
+    "evidenceNote": "berberine ingredient-level evidence applies; blend outcome data limited",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "softgels",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same berberine CYP and glucose-lowering cautions"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Berberine Glucose Support",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=berberine+glucose+support",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-berberine-glucose-support-60-softgels/151146",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-berberine-glucose-support-60-softgels/151146",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "metabolic health"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

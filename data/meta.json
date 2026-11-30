@@ -1,0 +1,36 @@
+{
+  "count": 134,
+  "snapshotDate": "2026-12-01",
+  "prioritySlugs": [
+    "collagen-hydrolysate",
+    "nac",
+    "triple-strength-fish-oil",
+    "zinc-picolinate",
+    "liposomal-glutathione",
+    "ghk-cu"
+  ],
+  "categories": [
+    "adaptogens",
+    "amino-acids",
+    "antioxidants",
+    "cognitive",
+    "enzymes",
+    "fatty-acids",
+    "greens-superfoods",
+    "gut-digestive",
+    "herbals",
+    "joint-bone",
+    "longevity-nad",
+    "metabolic",
+    "minerals",
+    "probiotics",
+    "skin-hair-nails",
+    "sleep-mood",
+    "vitamins"
+  ],
+  "sourceNames": [
+    "NOW Foods",
+    "iHerb"
+  ],
+  "generatedBy": "scripts/generate-data.mjs"
+}

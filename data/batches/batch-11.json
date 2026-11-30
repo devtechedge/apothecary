@@ -1,0 +1,724 @@
+[
+  {
+    "slug": "potassium-citrate",
+    "name": "Potassium Citrate",
+    "aliases": [
+      "NOW Foods, Potassium Citrate, 99 mg, 180 veg capsules",
+      "Potassium Citrate"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "human evidence for potassium adequacy lowering blood pressure in deficient people; supplement outcome data limited",
+    "mechanism": "Human evidence for potassium adequacy lowering blood pressure in deficient people; supplement outcome data limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for potassium adequacy lowering blood pressure in deficient people; supplement outcome data limited",
+    "dose": {
+      "low": 99,
+      "high": 300,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals and plenty of water",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution in kidney disease and with ACE inhibitors, ARBs or potassium-sparing diuretics (hyperkalemia risk)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Potassium Citrate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=potassium+citrate",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/now-foods",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/now-foods",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "probiotic-10",
+    "name": "Probiotic-10",
+    "aliases": [
+      "NOW Foods, Probiotic-10, 25 Billion CFU, 30 veg capsules",
+      "Probiotic-10"
+    ],
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "summary": "strain-specific human evidence for general gut balance; outcomes for specific strains vary",
+    "mechanism": "Strain-specific human evidence for general gut balance; outcomes for specific strains vary",
+    "evidenceGrade": "B",
+    "evidenceNote": "strain-specific human evidence for general gut balance; outcomes for specific strains vary",
+    "dose": {
+      "low": 25,
+      "high": 25,
+      "unit": " billion CFU",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with or without food per label",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution in severely ill or immunocompromised people",
+      "separate from antibiotics by 2 hours if possible"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "probiotic-10-2"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Probiotic-10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=probiotic+10",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-probiotic-10-25-billion-cfu-30-veg-capsules/162442",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-probiotic-10-25-billion-cfu-30-veg-capsules/162442",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "gut balance",
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "probiotic-10-2",
+    "name": "Probiotic-10",
+    "aliases": [
+      "NOW Foods, Probiotic-10, 100 Billion, 60 veg capsules",
+      "Probiotic-10"
+    ],
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "summary": "strain-specific human evidence, higher CFU not automatically better",
+    "mechanism": "Strain-specific human evidence, higher CFU not automatically better",
+    "evidenceGrade": "B",
+    "evidenceNote": "strain-specific human evidence, higher CFU not automatically better",
+    "dose": {
+      "low": 100,
+      "high": 100,
+      "unit": " billion CFU",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time, with food if sensitive",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution in immunocompromise",
+      "separate from antibiotics"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "probiotic-10"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Probiotic-10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=probiotic+10+2",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-probiotic-10-100-billion-60-veg-capsules/83679",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-probiotic-10-100-billion-60-veg-capsules/83679",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "gut balance"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "probiotic-10-3",
+    "name": "Probiotic-10",
+    "aliases": [
+      "NOW Foods, Probiotic-10, 30 veg capsules",
+      "Probiotic-10"
+    ],
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "summary": "same strain-specific evidence caveat",
+    "mechanism": "Same strain-specific evidence caveat",
+    "evidenceGrade": "D",
+    "evidenceNote": "same strain-specific evidence caveat",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same probiotic cautions"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "probiotic-10"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Probiotic-10",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=probiotic+10+3",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-probiotic-10-30-veg-capsules/64465",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-probiotic-10-30-veg-capsules/64465",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "gut balance"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "probiotic-defense",
+    "name": "Probiotic Defense",
+    "aliases": [
+      "NOW Foods, Probiotic Defense, 90 veg capsules",
+      "Probiotic Defense"
+    ],
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "summary": "13-strain blend with FOS; human evidence is strain-specific rather than for the blend",
+    "mechanism": "13-strain blend with FOS; human evidence is strain-specific rather than for the blend",
+    "evidenceGrade": "B",
+    "evidenceNote": "13-strain blend with FOS; human evidence is strain-specific rather than for the blend",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same probiotic caution in immunocompromise",
+      "FOS can cause gas"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Probiotic Defense",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=probiotic+defense",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-probiotic-defense-90-veg-capsules/6105",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-probiotic-defense-90-veg-capsules/6105",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "gut balance",
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "psyllium-husk-caps",
+    "name": "Psyllium Husk Caps",
+    "aliases": [
+      "NOW Foods, Psyllium Husk Caps, 0.5 g per capsule, 200 veg capsules",
+      "Psyllium Husk Caps"
+    ],
+    "category": "gut/digestive",
+    "categorySlug": "gut-digestive",
+    "summary": "strong human evidence for constipation relief and LDL-cholesterol lowering with soluble fiber",
+    "mechanism": "Strong human evidence for constipation relief and LDL-cholesterol lowering with soluble fiber",
+    "evidenceGrade": "A",
+    "evidenceNote": "strong human evidence for constipation relief and LDL-cholesterol lowering with soluble fiber",
+    "dose": {
+      "low": 5,
+      "high": 10,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with plenty of water, any time; separate from medications by 2 hours",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "must take with water due to choking/obstruction risk",
+      "can reduce absorption of minerals and drugs if taken simultaneously"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Psyllium Husk Caps",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=psyllium+husk+caps",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-psyllium-husk-caps-200-veg-capsules-0-5-g-per-capsule/117539",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-psyllium-husk-caps-200-veg-capsules-0-5-g-per-capsule/117539",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "reishi-mushroom",
+    "name": "Reishi Mushroom",
+    "aliases": [
+      "NOW Foods, Reishi Mushroom",
+      "Reishi Mushroom"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "human evidence is limited and mostly immune-marker or fatigue outcomes; traditional use dominates",
+    "mechanism": "Human evidence is limited and mostly immune-marker or fatigue outcomes; traditional use dominates",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence is limited and mostly immune-marker or fatigue outcomes; traditional use dominates",
+    "dose": {
+      "low": 400,
+      "high": 3000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "evening or with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "liquid extract",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      }
+    ],
+    "cautions": [
+      "caution with anticoagulants and immunosuppressants (unverified interaction magnitude)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Reishi Mushroom",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=reishi+mushroom",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/reishi",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/reishi",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "rhodiola",
+    "name": "Rhodiola",
+    "aliases": [
+      "NOW Foods, Rhodiola, 500 mg, 120 veg capsules",
+      "Rhodiola"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "human trials suggest reduced fatigue and improved stress resilience, evidence mixed and small",
+    "mechanism": "Human trials suggest reduced fatigue and improved stress resilience, evidence mixed and small",
+    "evidenceGrade": "B",
+    "evidenceNote": "human trials suggest reduced fatigue and improved stress resilience, evidence mixed and small",
+    "dose": {
+      "low": 200,
+      "high": 600,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning, not late evening",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "extract",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      }
+    ],
+    "cautions": [
+      "can be activating",
+      "caution with antidepressants (unverified interaction) and bipolar disorder"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Rhodiola",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=rhodiola",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-rhodiola-500-mg-120-veg-capsules/123463",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-rhodiola-500-mg-120-veg-capsules/123463",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "saccharomyces-boulardii",
+    "name": "Saccharomyces Boulardii",
+    "aliases": [
+      "NOW Foods, Saccharomyces Boulardii, 500 mg, 60 veg capsules",
+      "Saccharomyces Boulardii"
+    ],
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "summary": "human evidence supports probiotic yeast for antibiotic-associated and traveler's diarrhea prevention",
+    "mechanism": "Human evidence supports probiotic yeast for antibiotic-associated and traveler's diarrhea prevention",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence supports probiotic yeast for antibiotic-associated and traveler's diarrhea prevention",
+    "dose": {
+      "low": 500,
+      "high": 500,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with or without food, any time",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder sachets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "avoid in immunocompromised or critically ill patients and with central venous catheters",
+      "separate from antifungal drugs"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Saccharomyces Boulardii",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=saccharomyces+boulardii",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-saccharomyces-boulardii-60-veg-capsules-500-mg-per-capsule/37505",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-saccharomyces-boulardii-60-veg-capsules-500-mg-per-capsule/37505",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "gut balance",
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "saccharomyces-boulardii-2",
+    "name": "Saccharomyces Boulardii",
+    "aliases": [
+      "NOW Foods, Saccharomyces Boulardii, 5 Billion CFU, 120 veg capsules",
+      "Saccharomyces Boulardii"
+    ],
+    "category": "probiotics",
+    "categorySlug": "probiotics",
+    "summary": "same probiotic-yeast evidence for diarrhea prevention",
+    "mechanism": "Same probiotic-yeast evidence for diarrhea prevention",
+    "evidenceGrade": "D",
+    "evidenceNote": "same probiotic-yeast evidence for diarrhea prevention",
+    "dose": {
+      "low": 5,
+      "high": 5,
+      "unit": " billion CFU",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same immunocompromise and antifungal caution"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "saccharomyces-boulardii"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Saccharomyces Boulardii",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=saccharomyces+boulardii+2",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-saccharomyces-boulardii-120-veg-capsules-500-mg-per-capsule/96628",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-saccharomyces-boulardii-120-veg-capsules-500-mg-per-capsule/96628",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "gut balance"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

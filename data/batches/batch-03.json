@@ -1,0 +1,701 @@
+[
+  {
+    "slug": "berberine-hcl",
+    "name": "Berberine HCl",
+    "aliases": [
+      "NOW Foods, Berberine HCl, 500 mg, 90 veg capsules",
+      "Berberine HCl"
+    ],
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "summary": "human meta-analyses show modest fasting glucose and lipid improvements, but trials vary in quality",
+    "mechanism": "Human meta-analyses show modest fasting glucose and lipid improvements, but trials vary in quality",
+    "evidenceGrade": "B",
+    "evidenceNote": "human meta-analyses show modest fasting glucose and lipid improvements, but trials vary in quality",
+    "dose": {
+      "low": 500,
+      "high": 500,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals to reduce GI upset",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "can inhibit CYP3A4/2D6 and affect many drugs",
+      "caution with diabetes medications due to hypoglycemia",
+      "avoid in pregnancy"
+    ],
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "pregnancy-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Berberine HCl",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=berberine+hcl",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-berberine-hcl-500-mg-90-veg-capsules/148551",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-berberine-hcl-500-mg-90-veg-capsules/148551",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "metabolic health",
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "bioactive-complete-b-complex",
+    "name": "BioActive Complete B-Complex",
+    "aliases": [
+      "Life Extension, BioActive Complete B-Complex, 60 vegetarian capsules",
+      "BioActive Complete B-Complex"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "same evidence pattern; methylated and coenzyme forms have better absorption in some people",
+    "mechanism": "Same evidence pattern; methylated and coenzyme forms have better absorption in some people",
+    "evidenceGrade": "D",
+    "evidenceNote": "same evidence pattern; methylated and coenzyme forms have better absorption in some people",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "vegetarian capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "check label for high B6/niacin",
+      "avoid doubling with other B complexes"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "niacin"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: BioActive Complete B-Complex",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=bioactive+complete+b+complex",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/life-extension-bioactive-complete-b-complex-60-vegetarian-capsules/67051",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/life-extension-bioactive-complete-b-complex-60-vegetarian-capsules/67051",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "biocell-collagen-hydrolyzed-type-ii",
+    "name": "BioCell Collagen Hydrolyzed Type II",
+    "aliases": [
+      "NOW Foods, BioCell Collagen Hydrolyzed Type II, 120 capsules",
+      "BioCell Collagen Hydrolyzed Type II"
+    ],
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "summary": "proprietary hydrolyzed type II collagen has small human trials for joint comfort and skin hydration",
+    "mechanism": "Proprietary hydrolyzed type II collagen has small human trials for joint comfort and skin hydration",
+    "evidenceGrade": "B",
+    "evidenceNote": "proprietary hydrolyzed type II collagen has small human trials for joint comfort and skin hydration",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "capsules",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "chicken sternal cartilage source",
+      "no established major interaction"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: BioCell Collagen Hydrolyzed Type II",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=biocell+collagen+hydrolyzed+type+ii",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-biocell-collagen-hydrolyzed-type-ii-120-capsules/85315",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-biocell-collagen-hydrolyzed-type-ii-120-capsules/85315",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "joint repair",
+      "skin elasticity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "biotin-with-hyaluronic-acid",
+    "name": "Biotin with Hyaluronic Acid",
+    "aliases": [
+      "Micro Ingredients, Biotin with Hyaluronic Acid, 365 softgels",
+      "Biotin with Hyaluronic Acid"
+    ],
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "summary": "biotin works for deficiency-related hair/nail problems; 10,000 mcg exceeds need and cosmetic benefit in nondeficient adults is unverified",
+    "mechanism": "Biotin works for deficiency-related hair/nail problems; 10,000 mcg exceeds need and cosmetic benefit in nondeficient adults is unverified",
+    "evidenceGrade": "C",
+    "evidenceNote": "biotin works for deficiency-related hair/nail problems; 10,000 mcg exceeds need and cosmetic benefit in nondeficient adults is unverified",
+    "dose": {
+      "low": 10000,
+      "high": 10000,
+      "unit": "mcg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "biotin strongly interferes with troponin and thyroid lab tests",
+      "stop before blood draws per lab guidance"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "hyaluronic-acid"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Biotin with Hyaluronic Acid",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=biotin+with+hyaluronic+acid",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/micro-ingredients-biotin-with-hyaluronic-acid-365-softgels/146522",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/micro-ingredients-biotin-with-hyaluronic-acid-365-softgels/146522",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "skin elasticity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "boron",
+    "name": "Boron",
+    "aliases": [
+      "NOW Foods, Boron, 3 mg, 250 veg capsules",
+      "Boron"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "small human studies suggest boron may support bone mineralization and reduce urinary calcium loss, evidence limited",
+    "mechanism": "Small human studies suggest boron may support bone mineralization and reduce urinary calcium loss, evidence limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human studies suggest boron may support bone mineralization and reduce urinary calcium loss, evidence limited",
+    "dose": {
+      "low": 3,
+      "high": 6,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "no well-established interaction",
+      "avoid exceeding label without medical advice"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Boron",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=boron",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/now-foods",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/now-foods",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "brain-elevate",
+    "name": "Brain Elevate",
+    "aliases": [
+      "NOW Foods, Brain Elevate, 120 veg capsules",
+      "Brain Elevate"
+    ],
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "summary": "contains Alpha-GPC, huperzine, phosphatidylserine and lion's mane; ingredient-level evidence, blend-level evidence limited",
+    "mechanism": "Contains Alpha-GPC, huperzine, phosphatidylserine and lion's mane; ingredient-level evidence, blend-level evidence limited",
+    "evidenceGrade": "C",
+    "evidenceNote": "contains Alpha-GPC, huperzine, phosphatidylserine and lion's mane; ingredient-level evidence, blend-level evidence limited",
+    "dose": {
+      "low": 2,
+      "high": 4,
+      "unit": "capsules",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "huperzine is a cholinesterase inhibitor",
+      "caution with donepezil/rivastigmine and anticholinergic drugs"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "alpha-gpc"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Brain Elevate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=brain+elevate",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-brain-elevate-120-veg-capsules/435",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-brain-elevate-120-veg-capsules/435",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cognitive support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "brain-elevate-2",
+    "name": "Brain Elevate",
+    "aliases": [
+      "NOW Foods, Brain Elevate, 60 veg capsules",
+      "Brain Elevate"
+    ],
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "summary": "same formula in smaller count, evidence as above",
+    "mechanism": "Same formula in smaller count, evidence as above",
+    "evidenceGrade": "D",
+    "evidenceNote": "same formula in smaller count, evidence as above",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same cholinergic caution"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "brain-elevate"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Brain Elevate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=brain+elevate+2",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-brain-elevate-60-veg-capsules/94999",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-brain-elevate-60-veg-capsules/94999",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cognitive support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "bromelain",
+    "name": "Bromelain",
+    "aliases": [
+      "NOW Foods, Bromelain",
+      "Bromelain"
+    ],
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "summary": "human evidence for post-surgical swelling and osteoarthritis is modest",
+    "mechanism": "Human evidence for post-surgical swelling and osteoarthritis is modest",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for post-surgical swelling and osteoarthritis is modest",
+    "dose": {
+      "low": 200,
+      "high": 400,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "between meals if used systemically, with meals if used for digestion",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      }
+    ],
+    "cautions": [
+      "anticoagulant and antiplatelet caution",
+      "caution before surgery"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Bromelain",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=bromelain",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/digestive-enzymes",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/digestive-enzymes",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "digestive comfort",
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "c-1000",
+    "name": "C-1000",
+    "aliases": [
+      "NOW Foods, C-1000, 100 tablets",
+      "C-1000"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "same human evidence base as other ascorbic acid products; deficiency correction is well established",
+    "mechanism": "Same human evidence base as other ascorbic acid products; deficiency correction is well established",
+    "evidenceGrade": "A",
+    "evidenceNote": "same human evidence base as other ascorbic acid products; deficiency correction is well established",
+    "dose": {
+      "low": 1000,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with food to reduce stomach upset",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "chewables",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "GI intolerance above 2 g/day",
+      "caution with kidney stone history"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: C-1000",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=c+1000",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-c-1000-100-tablets/39672",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-c-1000-100-tablets/39672",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "c-1000-with-bioflavonoids",
+    "name": "C-1000 with Bioflavonoids",
+    "aliases": [
+      "NOW Foods, C-1000 with Bioflavonoids, 250 veg capsules",
+      "C-1000 with Bioflavonoids"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "human data support vitamin C effect; added bioflavonoids have less independent evidence",
+    "mechanism": "Human data support vitamin C effect; added bioflavonoids have less independent evidence",
+    "evidenceGrade": "B",
+    "evidenceNote": "human data support vitamin C effect; added bioflavonoids have less independent evidence",
+    "dose": {
+      "low": 1000,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same GI and stone cautions as plain vitamin C"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "c-1000"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: C-1000 with Bioflavonoids",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=c+1000+with+bioflavonoids",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-c-1000-with-bioflavonoids-250-veg-capsules/475",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-c-1000-with-bioflavonoids-250-veg-capsules/475",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "antioxidant defence",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

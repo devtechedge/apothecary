@@ -1,0 +1,776 @@
+[
+  {
+    "slug": "lion-s-mane",
+    "name": "Lion's Mane",
+    "aliases": [
+      "NOW Foods, Lion's Mane, 500 mg, 60 veg capsules",
+      "Lion's Mane"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "small human trials suggest cognitive benefits, but evidence is preliminary and mushroom preparations differ",
+    "mechanism": "Small human trials suggest cognitive benefits, but evidence is preliminary and mushroom preparations differ",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human trials suggest cognitive benefits, but evidence is preliminary and mushroom preparations differ",
+    "dose": {
+      "low": 1000,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning or with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "mushroom allergy caution",
+      "no established drug interaction (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Lion's Mane",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=lion+s+mane",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-lion-s-mane-500-mg-60-veg-capsules/113978",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-lion-s-mane-500-mg-60-veg-capsules/113978",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience",
+      "cognitive support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "liquid-d3-and-mk-7",
+    "name": "Liquid D3 & MK-7",
+    "aliases": [
+      "NOW Foods, Liquid D3 & MK-7, 1 fl oz",
+      "Liquid D3 & MK-7"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "D3 well supported; K2 human outcome evidence limited",
+    "mechanism": "D3 well supported; K2 human outcome evidence limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "D3 well supported; K2 human outcome evidence limited",
+    "dose": {
+      "low": 2500,
+      "high": 2500,
+      "unit": "IU",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with food, drops can be taken directly or in liquid",
+    "forms": [
+      {
+        "name": "liquid drops",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "warfarin interaction with K2",
+      "do not exceed labeled dose due to higher D3 potency"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "upper-limit",
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Liquid D3 & MK-7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=liquid+d3+and+mk+7",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-liquid-d3-mk-7-natural-mint-1-fl-oz-30-ml/91613",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-liquid-d3-mk-7-natural-mint-1-fl-oz-30-ml/91613",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "liquid-hyaluronic-acid-berry",
+    "name": "Liquid Hyaluronic Acid Berry",
+    "aliases": [
+      "NOW Foods, Liquid Hyaluronic Acid Berry, 100 mg, 16 fl oz",
+      "Liquid Hyaluronic Acid Berry"
+    ],
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "summary": "small human trials support skin hydration with oral hyaluronic acid",
+    "mechanism": "Small human trials support skin hydration with oral hyaluronic acid",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human trials support skin hydration with oral hyaluronic acid",
+    "dose": {
+      "low": 100,
+      "high": 100,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time, can be taken straight or in water",
+    "forms": [
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "no established drug interaction",
+      "caution in pregnancy (insufficient data)"
+    ],
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ],
+    "interactions": [
+      "hyaluronic-acid"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "pregnancy-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Liquid Hyaluronic Acid Berry",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=liquid+hyaluronic+acid+berry",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-liquid-hyaluronic-acid-berry-100-mg-16-fl-oz-473-ml/39054",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-liquid-hyaluronic-acid-berry-100-mg-16-fl-oz-473-ml/39054",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "skin elasticity",
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "lutein",
+    "name": "Lutein",
+    "aliases": [
+      "NOW Foods, Lutein, 10 mg, 120 softgels",
+      "Lutein"
+    ],
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "summary": "macular pigment evidence is human and consistent for lutein/zeaxanthin combinations",
+    "mechanism": "Macular pigment evidence is human and consistent for lutein/zeaxanthin combinations",
+    "evidenceGrade": "B",
+    "evidenceNote": "macular pigment evidence is human and consistent for lutein/zeaxanthin combinations",
+    "dose": {
+      "low": 10,
+      "high": 10,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same as other carotenoids"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Lutein",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=lutein",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-lutein-10-mg-120-softgels/331",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-lutein-10-mg-120-softgels/331",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "lutein-and-zeaxanthin",
+    "name": "Lutein & Zeaxanthin",
+    "aliases": [
+      "NOW Foods, Lutein & Zeaxanthin, 25 mg + 5 mg, 60 softgels",
+      "Lutein & Zeaxanthin"
+    ],
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "summary": "human trials support increased macular pigment density and some visual-function outcomes",
+    "mechanism": "Human trials support increased macular pigment density and some visual-function outcomes",
+    "evidenceGrade": "B",
+    "evidenceNote": "human trials support increased macular pigment density and some visual-function outcomes",
+    "dose": {
+      "low": 10,
+      "high": 10,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "gummies",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "no major drug interaction established",
+      "high dose carotenoids can discolor skin (unverified at this dose)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "lutein"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Lutein & Zeaxanthin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=lutein+and+zeaxanthin",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-lutein-zeaxanthin-60-softgels/70960",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-lutein-zeaxanthin-60-softgels/70960",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity",
+      "cognitive support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "maca",
+    "name": "Maca",
+    "aliases": [
+      "NOW Foods, Maca, 500 mg, 100 veg capsules",
+      "Maca"
+    ],
+    "category": "adaptogens",
+    "categorySlug": "adaptogens",
+    "summary": "human evidence for sexual function and mood is limited; traditional use is the main basis",
+    "mechanism": "Human evidence for sexual function and mood is limited; traditional use is the main basis",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for sexual function and mood is limited; traditional use is the main basis",
+    "dose": {
+      "low": 500,
+      "high": 2000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "gelatin capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with thyroid disease due to glucosinolates (unverified interaction)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Maca",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=maca",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/maca",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/maca",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "stress resilience"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "magnesium-citrate",
+    "name": "Magnesium Citrate",
+    "aliases": [
+      "NOW Foods, Magnesium Citrate, 133 mg per capsule, 240 veg capsules",
+      "Magnesium Citrate"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "human evidence for deficiency correction; constipation relief is a well-accepted use of citrate",
+    "mechanism": "Human evidence for deficiency correction; constipation relief is a well-accepted use of citrate",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for deficiency correction; constipation relief is a well-accepted use of citrate",
+    "dose": {
+      "low": 200,
+      "high": 400,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "evening or split doses",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Elemental magnesium fraction for citrate.",
+        "elementalFraction": 0.16,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "tablets",
+        "note": "Elemental magnesium fraction for citrate.",
+        "elementalFraction": 0.16,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "powder",
+        "note": "Elemental magnesium fraction for citrate.",
+        "elementalFraction": 0.16,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "liquid",
+        "note": "Elemental magnesium fraction for citrate.",
+        "elementalFraction": 0.16,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      }
+    ],
+    "cautions": [
+      "GI laxative effect",
+      "caution in kidney disease",
+      "separate from levothyroxine and antibiotics by 2-4 hours"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Magnesium Citrate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=magnesium+citrate",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-magnesium-citrate-240-veg-capsules-133-mg-per-capsule/78201",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-magnesium-citrate-240-veg-capsules-133-mg-per-capsule/78201",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "magnesium-glycinate",
+    "name": "Magnesium Glycinate",
+    "aliases": [
+      "NOW Foods, Magnesium Glycinate, 100 mg per tablet, 180 tablets",
+      "Magnesium Glycinate"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "human evidence for correcting deficiency and modest sleep/muscle relaxation benefits; glycine chelate is well absorbed",
+    "mechanism": "Human evidence for correcting deficiency and modest sleep/muscle relaxation benefits; glycine chelate is well absorbed",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for correcting deficiency and modest sleep/muscle relaxation benefits; glycine chelate is well absorbed",
+    "dose": {
+      "low": 100,
+      "high": 300,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "evening, or split with meals",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Elemental magnesium fraction for the glycinate chelate.",
+        "elementalFraction": 0.14,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "capsules",
+        "note": "Elemental magnesium fraction for the glycinate chelate.",
+        "elementalFraction": 0.14,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "powder",
+        "note": "Elemental magnesium fraction for the glycinate chelate.",
+        "elementalFraction": 0.14,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      }
+    ],
+    "cautions": [
+      "high doses cause diarrhea",
+      "caution in kidney impairment",
+      "separate from thyroid meds and bisphosphonates by 4 hours"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "glycine",
+      "sleep"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Magnesium Glycinate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=magnesium+glycinate",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets-100-mg-per-tablet/88819",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets-100-mg-per-tablet/88819",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "mega-d3-and-mk-7",
+    "name": "Mega D3 & MK-7",
+    "aliases": [
+      "NOW Foods, Mega D3 & MK-7, 60 capsules",
+      "Mega D3 & MK-7"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "same evidence split as D3 plus K2, with K2 outcome data still limited",
+    "mechanism": "Same evidence split as D3 plus K2, with K2 outcome data still limited",
+    "evidenceGrade": "C",
+    "evidenceNote": "same evidence split as D3 plus K2, with K2 outcome data still limited",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with a fatty meal",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "vitamin K2 caution with warfarin"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Mega D3 & MK-7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mega+d3+and+mk+7",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-mega-d3-mk-7-60-capsules/79866",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-mega-d3-mk-7-60-capsules/79866",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "melatonin",
+    "name": "Melatonin",
+    "aliases": [
+      "NOW Foods, Melatonin, 3 mg, 60 veg capsules",
+      "Melatonin"
+    ],
+    "category": "sleep/mood",
+    "categorySlug": "sleep-mood",
+    "summary": "human evidence is strongest for jet lag and reducing sleep onset latency, less for chronic insomnia",
+    "mechanism": "Human evidence is strongest for jet lag and reducing sleep onset latency, less for chronic insomnia",
+    "evidenceGrade": "A",
+    "evidenceNote": "human evidence is strongest for jet lag and reducing sleep onset latency, less for chronic insomnia",
+    "dose": {
+      "low": 0.3,
+      "high": 5,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "30-60 minutes before bedtime",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "gummies",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "next-day drowsiness",
+      "caution with sedatives, alcohol and anticoagulants (unverified interaction magnitude)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "sleep"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Melatonin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=melatonin",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-melatonin-3-mg-60-veg-capsules/14810",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-melatonin-3-mg-60-veg-capsules/14810",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

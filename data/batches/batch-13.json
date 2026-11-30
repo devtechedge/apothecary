@@ -1,0 +1,716 @@
+[
+  {
+    "slug": "super-enzymes-2",
+    "name": "Super Enzymes",
+    "aliases": [
+      "NOW Foods, Super Enzymes, 180 tablets",
+      "Super Enzymes"
+    ],
+    "category": "enzymes",
+    "categorySlug": "enzymes",
+    "summary": "same meal-dependent digestive enzyme evidence",
+    "mechanism": "Same meal-dependent digestive enzyme evidence",
+    "evidenceGrade": "D",
+    "evidenceNote": "same meal-dependent digestive enzyme evidence",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with food",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "contains ox bile",
+      "gallbladder caution"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "super-enzymes"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Super Enzymes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=super+enzymes+2",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-super-enzymes-180-tablets/856",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-super-enzymes-180-tablets/856",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "super-greens-with-spirulina-chlorella-kelp-and-apple-pectin",
+    "name": "Super Greens with Spirulina, Chlorella, Kelp and Apple Pectin",
+    "aliases": [
+      "California Gold Nutrition, Super Greens with Spirulina, Chlorella, Kelp and Apple Pectin, 8.8 oz",
+      "Super Greens with Spirulina, Chlorella, Kelp and Apple Pectin"
+    ],
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "summary": "greens blends have limited outcome evidence, primarily nutrient intake support",
+    "mechanism": "Greens blends have limited outcome evidence, primarily nutrient intake support",
+    "evidenceGrade": "C",
+    "evidenceNote": "greens blends have limited outcome evidence, primarily nutrient intake support",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning in water or smoothie",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "contains kelp iodine",
+      "caution with thyroid medication and iodine excess"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "kelp"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Super Greens with Spirulina, Chlorella, Kelp and Apple Pectin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=super+greens+with+spirulina+chlorella+kelp+and+apple+pectin",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/california-gold-nutrition-super-greens-with-spirulina-chlorella-kelp-and-apple-pectin-8-8-oz-250-g/137942",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/california-gold-nutrition-super-greens-with-spirulina-chlorella-kelp-and-apple-pectin-8-8-oz-250-g/137942",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "taurine",
+    "name": "Taurine",
+    "aliases": [
+      "NOW Foods, Taurine, 1,000 mg, 100 veg capsules",
+      "Taurine"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "human evidence for bile acid conjugation and some cardiovascular markers; exercise-performance data are mixed",
+    "mechanism": "Human evidence for bile acid conjugation and some cardiovascular markers; exercise-performance data are mixed",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for bile acid conjugation and some cardiovascular markers; exercise-performance data are mixed",
+    "dose": {
+      "low": 1,
+      "high": 3,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "no established drug interaction",
+      "caution in severe liver disease (unverified)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Taurine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=taurine",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/now-foods/amino-acids",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/now-foods/amino-acids",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "thyroid-energy",
+    "name": "Thyroid Energy",
+    "aliases": [
+      "NOW Foods, Thyroid Energy, 90 veg capsules",
+      "Thyroid Energy"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "ingredient-level evidence for iodine and tyrosine adequacy; herbal blend outcome evidence in humans is limited",
+    "mechanism": "Ingredient-level evidence for iodine and tyrosine adequacy; herbal blend outcome evidence in humans is limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "ingredient-level evidence for iodine and tyrosine adequacy; herbal blend outcome evidence in humans is limited",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "contains iodine and tyrosine",
+      "caution with thyroid drugs, amiodarone and iodine sensitivity"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Thyroid Energy",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=thyroid+energy",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-thyroid-energy-90-veg-capsules/843",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-thyroid-energy-90-veg-capsules/843",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "tri-3d-omega",
+    "name": "Tri-3D Omega",
+    "aliases": [
+      "NOW Foods, Tri-3D Omega, 330 EPA/220 DHA with vitamin D3, 90 softgels",
+      "Tri-3D Omega"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "omega-3 evidence for triglycerides plus vitamin D deficiency correction; cardiovascular outcome claims remain mixed",
+    "mechanism": "Omega-3 evidence for triglycerides plus vitamin D deficiency correction; cardiovascular outcome claims remain mixed",
+    "evidenceGrade": "C",
+    "evidenceNote": "omega-3 evidence for triglycerides plus vitamin D deficiency correction; cardiovascular outcome claims remain mixed",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with a meal",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "contains vitamin D and fish gelatin",
+      "caution with anticoagulants at high doses and with other vitamin D products"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Tri-3D Omega",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=tri+3d+omega",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-tri-3d-omega-330-epa-220-dha-90-softgels/39952",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-tri-3d-omega-330-epa-220-dha-90-softgels/39952",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "turmeric-curcumin",
+    "name": "Turmeric Curcumin",
+    "aliases": [
+      "NOW Foods, Turmeric Curcumin, 665 mg per capsule, 120 veg capsules",
+      "Turmeric Curcumin"
+    ],
+    "category": "antioxidants",
+    "categorySlug": "antioxidants",
+    "summary": "human RCTs support modest knee osteoarthritis pain reduction and some anti-inflammatory marker effects; bioavailability varies by formulation",
+    "mechanism": "Human RCTs support modest knee osteoarthritis pain reduction and some anti-inflammatory marker effects; bioavailability varies by formulation",
+    "evidenceGrade": "B",
+    "evidenceNote": "human RCTs support modest knee osteoarthritis pain reduction and some anti-inflammatory marker effects; bioavailability varies by formulation",
+    "dose": {
+      "low": 500,
+      "high": 1500,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals and black pepper or fat for absorption",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "anticoagulant/antiplatelet caution, gallbladder disease caution, and it can reduce iron absorption",
+      "stop before surgery per clinician advice"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "clinician_review"
+    ],
+    "interactions": [
+      "iron"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "clinician-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Turmeric Curcumin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=turmeric+curcumin",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-turmeric-curcumin-120-veg-capsules-665-mg-per-capsule/13441",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-turmeric-curcumin-120-veg-capsules-665-mg-per-capsule/13441",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "longevity",
+      "traditional support",
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "uc-ii-joint-health-with-undenatured-type-ii-collagen",
+    "name": "UC-II Joint Health with Undenatured Type II Collagen",
+    "aliases": [
+      "NOW Foods, UC-II Joint Health with Undenatured Type II Collagen, 120 capsules",
+      "UC-II Joint Health with Undenatured Type II Collagen"
+    ],
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "summary": "small human RCTs support 40 mg/day UC-II for joint comfort and flexibility",
+    "mechanism": "Small human RCTs support 40 mg/day UC-II for joint comfort and flexibility",
+    "evidenceGrade": "B",
+    "evidenceNote": "small human RCTs support 40 mg/day UC-II for joint comfort and flexibility",
+    "dose": {
+      "low": 40,
+      "high": 40,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "on an empty stomach at bedtime per common label practice (unverified for this product)",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "chicken cartilage source",
+      "no major drug interaction established"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: UC-II Joint Health with Undenatured Type II Collagen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=uc+ii+joint+health+with+undenatured+type+ii+collagen",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-uc-ii-joint-health-with-undenatured-type-ii-collagen-120-capsules/64318",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-uc-ii-joint-health-with-undenatured-type-ii-collagen-120-capsules/64318",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "ultimate-omega-lemon",
+    "name": "Ultimate Omega Lemon",
+    "aliases": [
+      "Nordic Naturals, Ultimate Omega Lemon, 640 mg per soft gel, 60 softgels",
+      "Ultimate Omega Lemon"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "human evidence for EPA/DHA repletion and triglyceride lowering at sufficient dose",
+    "mechanism": "Human evidence for EPA/DHA repletion and triglyceride lowering at sufficient dose",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for EPA/DHA repletion and triglyceride lowering at sufficient dose",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "fish allergy",
+      "anticoagulant caution at high dose"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Ultimate Omega Lemon",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ultimate+omega+lemon",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/nordic-naturals-ultimate-omega-lemon-60-soft-gels-640-mg-per-soft-gel/43654",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/nordic-naturals-ultimate-omega-lemon-60-soft-gels-640-mg-per-soft-gel/43654",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "vegan-hair-skin-and-nails",
+    "name": "Vegan Hair Skin & Nails",
+    "aliases": [
+      "NOW Foods Solutions, Vegan Hair Skin & Nails, 90 veg capsules",
+      "Vegan Hair Skin & Nails"
+    ],
+    "category": "skin/hair/nails",
+    "categorySlug": "skin-hair-nails",
+    "summary": "vegan formula with biotin, vitamin C and E; biotin deficiency correction is evidence-based, cosmetic effects in nondeficient people are not",
+    "mechanism": "Vegan formula with biotin, vitamin C and E; biotin deficiency correction is evidence-based, cosmetic effects in nondeficient people are not",
+    "evidenceGrade": "D",
+    "evidenceNote": "vegan formula with biotin, vitamin C and E; biotin deficiency correction is evidence-based, cosmetic effects in nondeficient people are not",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "biotin lab assay interference as above"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Vegan Hair Skin & Nails",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=vegan+hair+skin+and+nails",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-solutions-vegan-hair-skin-nails-90-veg-capsules/86316",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-solutions-vegan-hair-skin-nails-90-veg-capsules/86316",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "skin elasticity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "vitamin-d-3-high-potency",
+    "name": "Vitamin D-3 High Potency",
+    "aliases": [
+      "NOW Foods, Vitamin D-3 High Potency, 2,000 IU, 240 softgels",
+      "Vitamin D-3 High Potency"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "strong human evidence for bone health and correcting deficiency; beyond sufficiency, outcome benefits are mixed",
+    "mechanism": "Strong human evidence for bone health and correcting deficiency; beyond sufficiency, outcome benefits are mixed",
+    "evidenceGrade": "A",
+    "evidenceNote": "strong human evidence for bone health and correcting deficiency; beyond sufficiency, outcome benefits are mixed",
+    "dose": {
+      "low": 800,
+      "high": 2000,
+      "unit": "IU",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with the largest meal containing fat",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid drops",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with hypercalcemia, sarcoidosis and thiazide diuretics",
+      "check blood levels before high doses"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Vitamin D-3 High Potency",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=vitamin+d+3+high+potency",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-vitamin-d-3-high-potency-2-000-iu-240-softgels/16272",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-vitamin-d-3-high-potency-2-000-iu-240-softgels/16272",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

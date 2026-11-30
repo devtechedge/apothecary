@@ -1,0 +1,759 @@
+[
+  {
+    "slug": "hyaluronic-acid",
+    "name": "Hyaluronic Acid",
+    "aliases": [
+      "NOW Foods, Hyaluronic Acid, 50 mg, 120 veg capsules",
+      "Hyaluronic Acid"
+    ],
+    "category": "joint/bone",
+    "categorySlug": "joint-bone",
+    "summary": "oral hyaluronic acid has small human trials for skin moisture and joint comfort",
+    "mechanism": "Oral hyaluronic acid has small human trials for skin moisture and joint comfort",
+    "evidenceGrade": "B",
+    "evidenceNote": "oral hyaluronic acid has small human trials for skin moisture and joint comfort",
+    "dose": {
+      "low": 120,
+      "high": 240,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "no established drug interaction",
+      "caution in pregnancy (insufficient data)"
+    ],
+    "safetyFlags": [
+      "pregnancy_lactation",
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "pregnancy-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Hyaluronic Acid",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=hyaluronic+acid",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/now-foods/hair-skin-nails",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/now-foods/hair-skin-nails",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "joint repair",
+      "skin elasticity"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "inositol-powder",
+    "name": "Inositol Powder",
+    "aliases": [
+      "NOW Foods, Inositol Powder, 4 oz",
+      "Inositol Powder"
+    ],
+    "category": "metabolic",
+    "categorySlug": "metabolic",
+    "summary": "human evidence for myo-inositol in gestational diabetes prevention and some mood outcomes, evidence moderate and dose-dependent",
+    "mechanism": "Human evidence for myo-inositol in gestational diabetes prevention and some mood outcomes, evidence moderate and dose-dependent",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for myo-inositol in gestational diabetes prevention and some mood outcomes, evidence moderate and dose-dependent",
+    "dose": {
+      "low": 2,
+      "high": 4,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "divided doses with meals",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "generally well tolerated at 2-4 g",
+      "high doses can cause nausea (unverified interaction with diabetes drugs)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Inositol Powder",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=inositol+powder",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-inositol-powder-4-oz-113-g/678",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-inositol-powder-4-oz-113-g/678",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "metabolic health"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "iron",
+    "name": "Iron",
+    "aliases": [
+      "NOW Foods, Iron (Ferrochel bisglycinate), 18 mg, 120 veg capsules",
+      "Iron"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "strong human evidence for iron-deficiency anemia; bisglycinate is better tolerated than ferrous sulfate",
+    "mechanism": "Strong human evidence for iron-deficiency anemia; bisglycinate is better tolerated than ferrous sulfate",
+    "evidenceGrade": "A",
+    "evidenceNote": "strong human evidence for iron-deficiency anemia; bisglycinate is better tolerated than ferrous sulfate",
+    "dose": {
+      "low": 18,
+      "high": 36,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "on empty stomach if tolerated, with vitamin C; avoid with tea/coffee/calcium",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Elemental iron fraction for the bisglycinate chelate.",
+        "elementalFraction": 0.2,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "tablets",
+        "note": "Elemental iron fraction for the bisglycinate chelate.",
+        "elementalFraction": 0.2,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "liquid",
+        "note": "Elemental iron fraction for the bisglycinate chelate.",
+        "elementalFraction": 0.2,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      }
+    ],
+    "cautions": [
+      "constipating and darkens stool",
+      "keep away from children (overdose risk)",
+      "separate from thyroid meds, calcium and zinc"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "upper_limit"
+    ],
+    "interactions": [
+      "zinc"
+    ],
+    "ruleSlugs": [
+      "upper-limit",
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Iron",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=iron",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-iron-18-mg-120-veg-capsules/10481",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-iron-18-mg-120-veg-capsules/10481",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "kelp",
+    "name": "Kelp",
+    "aliases": [
+      "NOW Foods, Kelp, 325 mcg iodine, 250 veg capsules",
+      "Kelp"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "iodine is essential for thyroid hormone synthesis; kelp iodine content varies, so evidence is stronger for defined iodine doses than for whole kelp",
+    "mechanism": "Iodine is essential for thyroid hormone synthesis; kelp iodine content varies, so evidence is stronger for defined iodine doses than for whole kelp",
+    "evidenceGrade": "D",
+    "evidenceNote": "iodine is essential for thyroid hormone synthesis; kelp iodine content varies, so evidence is stronger for defined iodine doses than for whole kelp",
+    "dose": {
+      "low": 150,
+      "high": 325,
+      "unit": "mcg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "excess iodine can trigger hypo- or hyperthyroidism",
+      "caution with thyroid medication and amiodarone"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Kelp",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=kelp",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-kelp-325-mcg-250-veg-capsules/15892",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-kelp-325-mcg-250-veg-capsules/15892",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "krill-1000",
+    "name": "Krill 1000",
+    "aliases": [
+      "NOW Foods, Krill 1000, 1,000 mg, 120 softgels",
+      "Krill 1000"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "same phospholipid omega-3 rationale; outcome evidence limited relative to fish oil",
+    "mechanism": "Same phospholipid omega-3 rationale; outcome evidence limited relative to fish oil",
+    "evidenceGrade": "C",
+    "evidenceNote": "same phospholipid omega-3 rationale; outcome evidence limited relative to fish oil",
+    "dose": {
+      "low": 1000,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "shellfish allergy",
+      "anticoagulant caution"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Krill 1000",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=krill+1000",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-krill-1000-120-softgels/73263",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-krill-1000-120-softgels/73263",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "krill-oil",
+    "name": "Krill Oil",
+    "aliases": [
+      "NOW Foods, Krill Oil, 500 mg, 60 softgels",
+      "Krill Oil"
+    ],
+    "category": "fatty acids",
+    "categorySlug": "fatty-acids",
+    "summary": "human evidence suggests krill oil omega-3s are bioavailable; clinical outcome evidence is smaller than for fish oil",
+    "mechanism": "Human evidence suggests krill oil omega-3s are bioavailable; clinical outcome evidence is smaller than for fish oil",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence suggests krill oil omega-3s are bioavailable; clinical outcome evidence is smaller than for fish oil",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "softgels",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "shellfish/crustacean allergy",
+      "caution with anticoagulants"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Krill Oil",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=krill+oil",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-krill-oil-500-mg-60-softgels/14424",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-krill-oil-500-mg-60-softgels/14424",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "kyo-green-powdered-drink-mix-greens-blend",
+    "name": "Kyo-Green Powdered Drink Mix Greens Blend",
+    "aliases": [
+      "Kyolic, Kyo-Green Powdered Drink Mix Greens Blend, 10 oz",
+      "Kyo-Green Powdered Drink Mix Greens Blend"
+    ],
+    "category": "greens/superfoods",
+    "categorySlug": "greens-superfoods",
+    "summary": "whole-food greens blend, human outcome evidence limited",
+    "mechanism": "Whole-food greens blend, human outcome evidence limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "whole-food greens blend, human outcome evidence limited",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "no established drug interaction",
+      "check sodium/potassium if on renal diet"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Kyo-Green Powdered Drink Mix Greens Blend",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=kyo+green+powdered+drink+mix+greens+blend",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/kyolic-kyo-green-powdered-drink-mix-greens-blend-10-oz-0-63-lb/3945",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/kyolic-kyo-green-powdered-drink-mix-greens-blend-10-oz-0-63-lb/3945",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "l-arginine",
+    "name": "L-Arginine",
+    "aliases": [
+      "NOW Foods, L-Arginine, 1,000 mg, 120 tablets",
+      "L-Arginine"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "human studies show modest blood-pressure and endothelial effects; evidence for exercise performance is mixed",
+    "mechanism": "Human studies show modest blood-pressure and endothelial effects; evidence for exercise performance is mixed",
+    "evidenceGrade": "B",
+    "evidenceNote": "human studies show modest blood-pressure and endothelial effects; evidence for exercise performance is mixed",
+    "dose": {
+      "low": 2,
+      "high": 6,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "between meals, away from lysine-rich foods if targeting nitric oxide",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      }
+    ],
+    "cautions": [
+      "caution with nitrates, PDE5 inhibitors and low blood pressure",
+      "avoid immediately after myocardial infarction without medical advice",
+      "can reactivate herpes in susceptible people"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: L-Arginine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=l+arginine",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-l-arginine-1-000-mg-120-tablets/411",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-l-arginine-1-000-mg-120-tablets/411",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "cardiovascular support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "l-phenylalanine",
+    "name": "L-Phenylalanine",
+    "aliases": [
+      "NOW Foods, L-Phenylalanine, 500 mg, 120 veg capsules",
+      "L-Phenylalanine"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "human evidence for mood is weak; phenylalanine is an essential amino acid and precursor to dopamine and norepinephrine",
+    "mechanism": "Human evidence for mood is weak; phenylalanine is an essential amino acid and precursor to dopamine and norepinephrine",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for mood is weak; phenylalanine is an essential amino acid and precursor to dopamine and norepinephrine",
+    "dose": {
+      "low": 500,
+      "high": 1000,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning or with meals, not late evening",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "evening"
+      }
+    ],
+    "cautions": [
+      "contraindicated in phenylketonuria",
+      "caution with MAO inhibitors and bipolar disorder (unverified interaction detail)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: L-Phenylalanine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=l+phenylalanine",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-l-phenylalanine-500-mg-120-veg-capsules/736",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-l-phenylalanine-500-mg-120-veg-capsules/736",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "l-theanine",
+    "name": "L-Theanine",
+    "aliases": [
+      "NOW Foods, L-Theanine, 200 mg, 120 veg capsules",
+      "L-Theanine"
+    ],
+    "category": "amino acids",
+    "categorySlug": "amino-acids",
+    "summary": "human trials show relaxation and attention effects, often with caffeine; standalone anxiety evidence is modest",
+    "mechanism": "Human trials show relaxation and attention effects, often with caffeine; standalone anxiety evidence is modest",
+    "evidenceGrade": "B",
+    "evidenceNote": "human trials show relaxation and attention effects, often with caffeine; standalone anxiety evidence is modest",
+    "dose": {
+      "low": 100,
+      "high": 400,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "any time for calm focus, 30-60 minutes before bed for sleep",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "bedtime"
+      }
+    ],
+    "cautions": [
+      "can add to sedative effects of drugs",
+      "caution with very low blood pressure (unverified interaction magnitude)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "sleep"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: L-Theanine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=l+theanine",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-l-theanine-120-veg-capsules/54096",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-l-theanine-120-veg-capsules/54096",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "antioxidant defence",
+      "cognitive support",
+      "sleep quality"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

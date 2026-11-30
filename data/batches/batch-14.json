@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "vitamin-d3-and-k2",
+    "name": "Vitamin D3 & K2",
+    "aliases": [
+      "NOW Foods, Vitamin D3 & K2, 120 capsules",
+      "Vitamin D3 & K2"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "D3 has strong bone/deficiency evidence; K2 bone and cardiovascular outcome evidence is promising but still limited in humans",
+    "mechanism": "D3 has strong bone/deficiency evidence; K2 bone and cardiovascular outcome evidence is promising but still limited in humans",
+    "evidenceGrade": "A",
+    "evidenceNote": "D3 has strong bone/deficiency evidence; K2 bone and cardiovascular outcome evidence is promising but still limited in humans",
+    "dose": {
+      "low": 1000,
+      "high": 1000,
+      "unit": "IU",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with a fat-containing meal",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "K2 can interfere with warfarin and other vitamin K antagonists",
+      "do not combine without medical advice"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Vitamin D3 & K2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=vitamin+d3+and+k2",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "vitamin-d3-k2-as-mk-7",
+    "name": "Vitamin D3 + K2 as MK-7",
+    "aliases": [
+      "California Gold Nutrition, Vitamin D3 + K2 as MK-7, 180 veggie capsules",
+      "Vitamin D3 + K2 as MK-7"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "D3 strong for deficiency; K2 cardiovascular and bone outcome trials ongoing and mixed",
+    "mechanism": "D3 strong for deficiency; K2 cardiovascular and bone outcome trials ongoing and mixed",
+    "evidenceGrade": "C",
+    "evidenceNote": "D3 strong for deficiency; K2 cardiovascular and bone outcome trials ongoing and mixed",
+    "dose": {
+      "low": 5000,
+      "high": 5000,
+      "unit": "IU",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with a fatty meal",
+    "forms": [
+      {
+        "name": "veggie capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "warfarin interaction",
+      "higher D3 dose needs blood-level monitoring"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Vitamin D3 + K2 as MK-7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=vitamin+d3+k2+as+mk+7",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/california-gold-nutrition-vitamin-d3-k2-as-mk-7-180-veggie-capsules/124745",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/california-gold-nutrition-vitamin-d3-k2-as-mk-7-180-veggie-capsules/124745",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "whole-psyllium-husks",
+    "name": "Whole Psyllium Husks",
+    "aliases": [
+      "NOW Foods, Whole Psyllium Husks, 12 oz",
+      "Whole Psyllium Husks"
+    ],
+    "category": "gut/digestive",
+    "categorySlug": "gut-digestive",
+    "summary": "same strong soluble-fiber evidence for bowel regularity and LDL lowering",
+    "mechanism": "Same strong soluble-fiber evidence for bowel regularity and LDL lowering",
+    "evidenceGrade": "D",
+    "evidenceNote": "same strong soluble-fiber evidence for bowel regularity and LDL lowering",
+    "dose": {
+      "low": 6,
+      "high": 6,
+      "unit": "g",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with water before or with meals",
+    "forms": [
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same water and medication-separation caution"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Whole Psyllium Husks",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=whole+psyllium+husks",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-whole-psyllium-husks-12-oz-340-g/874",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-whole-psyllium-husks-12-oz-340-g/874",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "digestive comfort"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "zinc",
+    "name": "Zinc",
+    "aliases": [
+      "NOW Foods, Zinc, 50 mg, 100 tablets",
+      "Zinc"
+    ],
+    "category": "minerals",
+    "categorySlug": "minerals",
+    "summary": "human evidence for deficiency correction and immune support",
+    "mechanism": "Human evidence for deficiency correction and immune support",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence for deficiency correction and immune support",
+    "dose": {
+      "low": 15,
+      "high": 50,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with food; avoid with iron/calcium",
+    "forms": [
+      {
+        "name": "tablets",
+        "note": "Elemental fraction not confirmed on the checked label, treated as indicative.",
+        "elementalFraction": 0.5,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "lozenges",
+        "note": "Elemental fraction not confirmed on the checked label, treated as indicative.",
+        "elementalFraction": 0.5,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "capsules",
+        "note": "Elemental fraction not confirmed on the checked label, treated as indicative.",
+        "elementalFraction": 0.5,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "chronic high dose causes copper depletion",
+      "interferes with quinolone and tetracycline antibiotics"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "iron"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Zinc",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=zinc",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-zinc-50-mg-100-tablets/116598",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-zinc-50-mg-100-tablets/116598",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

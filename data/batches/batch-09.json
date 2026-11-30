@@ -1,0 +1,737 @@
+[
+  {
+    "slug": "mem-boost-with-alpha-gpc-lion-s-mane-coffee-fruit-and-phosphatidylserine",
+    "name": "MEM Boost with Alpha-GPC, Lion's Mane, Coffee Fruit and Phosphatidylserine",
+    "aliases": [
+      "California Gold Nutrition, MEM Boost with Alpha-GPC, Lion's Mane, Coffee Fruit and Phosphatidylserine, 60 veggie capsules",
+      "MEM Boost with Alpha-GPC, Lion's Mane, Coffee Fruit and Phosphatidylserine"
+    ],
+    "category": "cognitive",
+    "categorySlug": "cognitive",
+    "summary": "blend of ingredients with some human data individually, product-level outcome evidence not established",
+    "mechanism": "Blend of ingredients with some human data individually, product-level outcome evidence not established",
+    "evidenceGrade": "B",
+    "evidenceNote": "blend of ingredients with some human data individually, product-level outcome evidence not established",
+    "dose": {
+      "low": 1,
+      "high": 1,
+      "unit": "serving",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veggie capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "Alpha-GPC can cause headache and low blood pressure",
+      "caution with cholinergic drugs (unverified interaction)"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [
+      "alpha-gpc",
+      "lion-s-mane"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: MEM Boost with Alpha-GPC, Lion's Mane, Coffee Fruit and Phosphatidylserine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mem+boost+with+alpha+gpc+lion+s+mane+coffee+fruit+and+phosphatidylserine",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/california-gold-nutrition-mem-boost-memory-cognitive-support-with-alpha-gpc-lion-s-mane-extract-coffee-fruit-extract-and-phosphatidylserine-60-veggie-capsules/114149",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/california-gold-nutrition-mem-boost-memory-cognitive-support-with-alpha-gpc-lion-s-mane-extract-coffee-fruit-extract-and-phosphatidylserine-60-veggie-capsules/114149",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "cognitive support",
+      "stress resilience"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "methyl-b-12",
+    "name": "Methyl B-12",
+    "aliases": [
+      "NOW Foods, Methyl B-12, 1,000 mcg, 100 lozenges",
+      "Methyl B-12"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "human evidence strong for correcting B12 deficiency, especially with methylcobalamin; high dose without deficiency has limited benefit",
+    "mechanism": "Human evidence strong for correcting B12 deficiency, especially with methylcobalamin; high dose without deficiency has limited benefit",
+    "evidenceGrade": "A",
+    "evidenceNote": "human evidence strong for correcting B12 deficiency, especially with methylcobalamin; high dose without deficiency has limited benefit",
+    "dose": {
+      "low": 1000,
+      "high": 1000,
+      "unit": "mcg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "sublingually on empty stomach or any time",
+    "forms": [
+      {
+        "name": "lozenges",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      },
+      {
+        "name": "sprays",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "empty_stomach"
+      }
+    ],
+    "cautions": [
+      "may mask folate deficiency if used alone at very high dose",
+      "acne-like reactions reported anecdotally"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Methyl B-12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=methyl+b+12",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-methyl-b-12-1-000-mcg-100-lozenges/449",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-methyl-b-12-1-000-mcg-100-lozenges/449",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "methyl-b-12-2",
+    "name": "Methyl B-12",
+    "aliases": [
+      "NOW Foods, Methyl B-12, 5,000 mcg, 60 lozenges",
+      "Methyl B-12"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "same deficiency-correction evidence; no proven extra benefit of 5,000 mcg in nondeficient adults",
+    "mechanism": "Same deficiency-correction evidence; no proven extra benefit of 5,000 mcg in nondeficient adults",
+    "evidenceGrade": "D",
+    "evidenceNote": "same deficiency-correction evidence; no proven extra benefit of 5,000 mcg in nondeficient adults",
+    "dose": {
+      "low": 5000,
+      "high": 5000,
+      "unit": "mcg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "sublingually",
+    "forms": [
+      {
+        "name": "lozenges",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "same caution as lower-dose B12"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [
+      "methyl-b-12"
+    ],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Methyl B-12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=methyl+b+12+2",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-methyl-b-12-60-lozenges/448",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-methyl-b-12-60-lozenges/448",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "milk-thistle-extract-with-artichoke-and-dandelion",
+    "name": "Milk Thistle Extract with Artichoke & Dandelion",
+    "aliases": [
+      "NOW Foods, Milk Thistle Extract with Artichoke & Dandelion, 200 veg capsules",
+      "Milk Thistle Extract with Artichoke & Dandelion"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "milk thistle human evidence for liver disease is mixed; artichoke and dandelion evidence is limited",
+    "mechanism": "Milk thistle human evidence for liver disease is mixed; artichoke and dandelion evidence is limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "milk thistle human evidence for liver disease is mixed; artichoke and dandelion evidence is limited",
+    "dose": {
+      "low": 140,
+      "high": 420,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "liquid extract",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "caution with allergy to Asteraceae plants and with diabetes drugs (unverified interaction)"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Milk Thistle Extract with Artichoke & Dandelion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=milk+thistle+extract+with+artichoke+and+dandelion",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-milk-thistle-extract-with-artichoke-dandelion-200-veg-capsules/13870",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-milk-thistle-extract-with-artichoke-dandelion-200-veg-capsules/13870",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "milk-thistle-extract-with-turmeric",
+    "name": "Milk Thistle Extract with Turmeric",
+    "aliases": [
+      "NOW Foods, Milk Thistle Extract with Turmeric, 120 veg capsules",
+      "Milk Thistle Extract with Turmeric"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "ingredient-level evidence as above, blend outcome data not established",
+    "mechanism": "Ingredient-level evidence as above, blend outcome data not established",
+    "evidenceGrade": "D",
+    "evidenceNote": "ingredient-level evidence as above, blend outcome data not established",
+    "dose": {
+      "low": 1,
+      "high": 2,
+      "unit": "capsules",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "silymarin may affect CYP enzymes and curcumin adds anticoagulant caution"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Milk Thistle Extract with Turmeric",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=milk+thistle+extract+with+turmeric",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-milk-thistle-extract-with-turmeric-120-veg-capsules/794",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-milk-thistle-extract-with-turmeric-120-veg-capsules/794",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "mk-7-vitamin-k-2",
+    "name": "MK-7 Vitamin K-2",
+    "aliases": [
+      "NOW Foods, MK-7 Vitamin K-2, 300 mcg, 60 veg capsules",
+      "MK-7 Vitamin K-2"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "vitamin K2 raises circulating MK-7 in humans, outcome evidence for bone and cardiovascular endpoints remains limited",
+    "mechanism": "Vitamin K2 raises circulating MK-7 in humans, outcome evidence for bone and cardiovascular endpoints remains limited",
+    "evidenceGrade": "B",
+    "evidenceNote": "vitamin K2 raises circulating MK-7 in humans, outcome evidence for bone and cardiovascular endpoints remains limited",
+    "dose": {
+      "low": 100,
+      "high": 300,
+      "unit": "mcg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with a fat-containing meal",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "softgels",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "direct conflict with warfarin and other vitamin K antagonists"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: MK-7 Vitamin K-2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mk+7+vitamin+k+2",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-mk-7-vitamin-k-2-300-mcg-60-veg-capsules/100203",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-mk-7-vitamin-k-2-300-mcg-60-veg-capsules/100203",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy",
+      "joint repair"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "nad-cell-regenerator-and-resveratrol-elite",
+    "name": "NAD+ Cell Regenerator and Resveratrol Elite",
+    "aliases": [
+      "Life Extension, NAD+ Cell Regenerator and Resveratrol Elite, 30 veg capsules",
+      "NAD+ Cell Regenerator and Resveratrol Elite"
+    ],
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "summary": "NR raises blood NAD+ in humans (pharmacodynamic evidence); clinical disease outcomes are not established",
+    "mechanism": "NR raises blood NAD+ in humans (pharmacodynamic evidence); clinical disease outcomes are not established",
+    "evidenceGrade": "B",
+    "evidenceNote": "NR raises blood NAD+ in humans (pharmacodynamic evidence); clinical disease outcomes are not established",
+    "dose": {
+      "low": 300,
+      "high": 300,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "resveratrol and quercetin can inhibit CYP enzymes in vitro",
+      "anticoagulant caution (unverified clinical significance)"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: NAD+ Cell Regenerator and Resveratrol Elite",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nad+cell+regenerator+and+resveratrol+elite",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/life-extension-nad-cell-regenerator-and-resveratrol-elite-30-vegetarian-capsules/105828",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/life-extension-nad-cell-regenerator-and-resveratrol-elite-30-vegetarian-capsules/105828",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "mitochondrial energy",
+      "longevity",
+      "antioxidant defence"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "nettle-leaf",
+    "name": "Nettle Leaf",
+    "aliases": [
+      "NOW Foods, Nettle Leaf",
+      "Nettle Leaf"
+    ],
+    "category": "herbals",
+    "categorySlug": "herbals",
+    "summary": "traditional use for allergies and urinary health; limited human outcome evidence",
+    "mechanism": "Traditional use for allergies and urinary health; limited human outcome evidence",
+    "evidenceGrade": "B",
+    "evidenceNote": "traditional use for allergies and urinary health; limited human outcome evidence",
+    "dose": {
+      "low": 300,
+      "high": 600,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals",
+    "forms": [
+      {
+        "name": "capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tea",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "may interact with diabetes and blood-pressure drugs (unverified cautions)",
+      "can sting on contact as plant"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "allergen"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "allergen-check"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Nettle Leaf",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nettle+leaf",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/c/herbs",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/c/herbs",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "traditional support"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "niacin",
+    "name": "Niacin",
+    "aliases": [
+      "NOW Foods, Niacin, 500 mg, 100 veg capsules",
+      "Niacin"
+    ],
+    "category": "vitamins",
+    "categorySlug": "vitamins",
+    "summary": "human evidence supports correcting niacin deficiency, lipid effects at higher doses require medical supervision",
+    "mechanism": "Human evidence supports correcting niacin deficiency, lipid effects at higher doses require medical supervision",
+    "evidenceGrade": "B",
+    "evidenceNote": "human evidence supports correcting niacin deficiency, lipid effects at higher doses require medical supervision",
+    "dose": {
+      "low": 100,
+      "high": 500,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "with meals to reduce flushing",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "tablets",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "flushing is common, caution with liver disease and gout"
+    ],
+    "safetyFlags": [
+      "drug_interaction",
+      "clinician_review"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription",
+      "clinician-review"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: Niacin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=niacin",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/now-foods-niacin-500-mg-100-veg-capsules/30566",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/now-foods-niacin-500-mg-100-veg-capsules/30566",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "nutrient adequacy"
+    ],
+    "cofactors": [],
+    "priority": false
+  },
+  {
+    "slug": "nmn",
+    "name": "NMN",
+    "aliases": [
+      "Micro Ingredients, NMN, 100 mg per capsule, 120 vegetarian capsules",
+      "NMN"
+    ],
+    "category": "longevity/NAD",
+    "categorySlug": "longevity-nad",
+    "summary": "NMN raises blood NAD+ in humans (pharmacodynamic), clinical disease outcomes remain unproven",
+    "mechanism": "NMN raises blood NAD+ in humans (pharmacodynamic), clinical disease outcomes remain unproven",
+    "evidenceGrade": "B",
+    "evidenceNote": "NMN raises blood NAD+ in humans (pharmacodynamic), clinical disease outcomes remain unproven",
+    "dose": {
+      "low": 100,
+      "high": 300,
+      "unit": "mg",
+      "upperLimit": null,
+      "note": null
+    },
+    "timing": "morning with food",
+    "forms": [
+      {
+        "name": "veg capsules",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      },
+      {
+        "name": "powder",
+        "note": "Compound weight used as stated in the source listing.",
+        "elementalFraction": 1,
+        "elementalMgPerUnit": null,
+        "indicative": false,
+        "timing": "morning_food"
+      }
+    ],
+    "cautions": [
+      "no established drug interaction",
+      "avoid combining multiple NAD precursors without need"
+    ],
+    "safetyFlags": [
+      "drug_interaction"
+    ],
+    "interactions": [],
+    "ruleSlugs": [
+      "avoid-with-prescription"
+    ],
+    "citations": [
+      {
+        "label": "PubMed search: NMN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nmn",
+        "kind": "pubmed"
+      },
+      {
+        "label": "Source listing",
+        "url": "https://www.iherb.com/pr/micro-ingredients-nmn-120-vegetarian-capsules-100-mg-per-capsule/152169",
+        "kind": "vendor"
+      }
+    ],
+    "provenance": "https://www.iherb.com/pr/micro-ingredients-nmn-120-vegetarian-capsules-100-mg-per-capsule/152169",
+    "sourceName": "NOW Foods and iHerb public catalogs (checked snapshot)",
+    "snapshotDate": "2026-12-01",
+    "lastReviewed": "2026-11-26",
+    "reviewer": "DM",
+    "goals": [
+      "mitochondrial energy",
+      "longevity"
+    ],
+    "cofactors": [],
+    "priority": false
+  }
+]

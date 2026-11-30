@@ -9,6 +9,10 @@ Public read APIs are safe and cacheable. Mutations require the account cookie.
 - GET /api/search
 - GET /api/compare
 - GET /api/sitemap
+- GET /api/rules
+- GET /api/categories
+- GET /api/supplements/:slug/evidence
+- GET /api/supplements/:slug/safety
 
 ## Protocol
 - POST /api/protocol/audit

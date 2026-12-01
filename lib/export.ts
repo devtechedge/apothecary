@@ -12,14 +12,29 @@ function csvEscape(v: string | number): string {
 }
 
 export function protocolToCsv(p: Protocol): string {
-  const header = ["protocol", "slug", "name_unknown", "dose_amount", "dose_unit", "form", "slot", "note"].join(",");
+  const header = [
+    "protocol",
+    "slug",
+    "name_unknown",
+    "dose_amount",
+    "dose_unit",
+    "form",
+    "slot",
+    "note",
+  ].join(",");
   const rows = p.items.map((i) =>
-    [p.name, i.slug, "", i.doseAmount, i.doseUnit, i.form, i.slot, i.note].map((x) => csvEscape(x as string | number)).join(","),
+    [p.name, i.slug, "", i.doseAmount, i.doseUnit, i.form, i.slot, i.note]
+      .map((x) => csvEscape(x as string | number))
+      .join(","),
   );
   return [header, ...rows].join("\n") + "\n";
 }
 
-export function protocolToMarkdown(p: Protocol, nameOf: (slug: string) => string, disclaimer: string): string {
+export function protocolToMarkdown(
+  p: Protocol,
+  nameOf: (slug: string) => string,
+  disclaimer: string,
+): string {
   const lines = [
     `# ${p.name}`,
     ``,
@@ -27,7 +42,10 @@ export function protocolToMarkdown(p: Protocol, nameOf: (slug: string) => string
     ``,
     `| Supplement | Dose | Form | Slot | Note |`,
     `| --- | --- | --- | --- | --- |`,
-    ...p.items.map((i) => `| ${nameOf(i.slug)} | ${i.doseAmount} ${i.doseUnit} | ${i.form} | ${i.slot} | ${i.note.replace(/\|/g, "\\|")} |`),
+    ...p.items.map(
+      (i) =>
+        `| ${nameOf(i.slug)} | ${i.doseAmount} ${i.doseUnit} | ${i.form} | ${i.slot} | ${i.note.replace(/\|/g, "\\|")} |`,
+    ),
     ``,
     `---`,
     ``,

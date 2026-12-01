@@ -22,10 +22,14 @@ jobs:
       - run: npm ci
       - name: generate data (byte-identical)
         run: npm run generate-data
+      - name: format check
+        run: npm run format:check
       - name: lint
         run: npm run lint
       - name: typecheck
         run: npm run typecheck
+      - name: test typecheck
+        run: npm run test:typecheck
       - name: unit + integration
         run: npm test
       - name: build

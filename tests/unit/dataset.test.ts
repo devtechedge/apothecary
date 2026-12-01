@@ -8,10 +8,17 @@ describe("dataset", () => {
     expect(new Set(slugs).size).toBe(slugs.length);
   });
   it("includes the six named priorities first", () => {
-    const slugs = listSupplements().slice(0, 6).map((s) => s.slug);
+    const slugs = listSupplements()
+      .slice(0, 6)
+      .map((s) => s.slug);
     expect(slugs).toEqual(PRIORITY_SLUGS);
     expect(PRIORITY_SLUGS).toEqual([
-      "collagen-hydrolysate", "nac", "triple-strength-fish-oil", "zinc-picolinate", "liposomal-glutathione", "ghk-cu",
+      "collagen-hydrolysate",
+      "nac",
+      "triple-strength-fish-oil",
+      "zinc-picolinate",
+      "liposomal-glutathione",
+      "ghk-cu",
     ]);
   });
   it("has well-formed citations and provenance, review dates", () => {

@@ -7,7 +7,11 @@ export interface Store {
   listProtocols(accountRef: string): Promise<Protocol[]>;
   getProtocol(accountRef: string, id: string): Promise<Protocol | undefined>;
   createProtocol(accountRef: string, name: string, items: Protocol["items"]): Promise<Protocol>;
-  updateProtocol(accountRef: string, id: string, patch: Partial<Pick<Protocol, "name" | "items">>): Promise<Protocol | undefined>;
+  updateProtocol(
+    accountRef: string,
+    id: string,
+    patch: Partial<Pick<Protocol, "name" | "items">>,
+  ): Promise<Protocol | undefined>;
   deleteProtocol(accountRef: string, id: string): Promise<boolean>;
   listAdherence(accountRef: string, protocolId?: string): Promise<AdherenceEntry[]>;
   addAdherence(accountRef: string, entry: Omit<AdherenceEntry, "id" | "accountRef">): Promise<AdherenceEntry>;
@@ -54,7 +58,9 @@ class MemoryStore implements Store {
     return this.protocols.length !== before;
   }
   async listAdherence(accountRef: string, protocolId?: string) {
-    return this.adherence.filter((a) => a.accountRef === accountRef && (protocolId ? a.protocolId === protocolId : true));
+    return this.adherence.filter(
+      (a) => a.accountRef === accountRef && (protocolId ? a.protocolId === protocolId : true),
+    );
   }
   async addAdherence(accountRef: string, entry: Omit<AdherenceEntry, "id" | "accountRef">) {
     const e: AdherenceEntry = { id: nextId("adh"), accountRef, ...entry };
@@ -62,7 +68,9 @@ class MemoryStore implements Store {
     return e;
   }
   async listOutcomes(accountRef: string, protocolId?: string) {
-    return this.outcomes.filter((o) => o.accountRef === accountRef && (protocolId ? o.protocolId === protocolId : true));
+    return this.outcomes.filter(
+      (o) => o.accountRef === accountRef && (protocolId ? o.protocolId === protocolId : true),
+    );
   }
   async addOutcome(accountRef: string, note: Omit<OutcomeNote, "id" | "accountRef">) {
     const o: OutcomeNote = { id: nextId("out"), accountRef, ...note };
@@ -101,14 +109,21 @@ async function makePostgres(): Promise<Store | null> {
 
 class PostgresStore implements Store {
   kind = "postgres" as const;
-  constructor(private pool: { query: (q: string, p?: unknown[]) => Promise<{ rows: Record<string, unknown>[] }> }) {}
+  constructor(
+    private pool: { query: (q: string, p?: unknown[]) => Promise<{ rows: Record<string, unknown>[] }> },
+  ) {}
 
   async listProtocols(accountRef: string) {
-    const r = await this.pool.query("SELECT * FROM protocols WHERE account_ref=$1 ORDER BY created_at", [accountRef]);
+    const r = await this.pool.query("SELECT * FROM protocols WHERE account_ref=$1 ORDER BY created_at", [
+      accountRef,
+    ]);
     return r.rows.map(rowToProtocol);
   }
   async getProtocol(accountRef: string, id: string) {
-    const r = await this.pool.query("SELECT * FROM protocols WHERE account_ref=$1 AND id=$2", [accountRef, id]);
+    const r = await this.pool.query("SELECT * FROM protocols WHERE account_ref=$1 AND id=$2", [
+      accountRef,
+      id,
+    ]);
     return r.rows[0] ? rowToProtocol(r.rows[0]) : undefined;
   }
   async createProtocol(accountRef: string, name: string, items: Protocol["items"]) {
@@ -131,12 +146,18 @@ class PostgresStore implements Store {
     return r.rows[0] ? rowToProtocol(r.rows[0]) : undefined;
   }
   async deleteProtocol(accountRef: string, id: string) {
-    const r = await this.pool.query("DELETE FROM protocols WHERE account_ref=$1 AND id=$2 RETURNING id", [accountRef, id]);
+    const r = await this.pool.query("DELETE FROM protocols WHERE account_ref=$1 AND id=$2 RETURNING id", [
+      accountRef,
+      id,
+    ]);
     return r.rows.length > 0;
   }
   async listAdherence(accountRef: string, protocolId?: string) {
     const r = protocolId
-      ? await this.pool.query("SELECT * FROM adherence_entries WHERE account_ref=$1 AND protocol_id=$2", [accountRef, protocolId])
+      ? await this.pool.query("SELECT * FROM adherence_entries WHERE account_ref=$1 AND protocol_id=$2", [
+          accountRef,
+          protocolId,
+        ])
       : await this.pool.query("SELECT * FROM adherence_entries WHERE account_ref=$1", [accountRef]);
     return r.rows.map(rowToAdherence);
   }
@@ -150,7 +171,10 @@ class PostgresStore implements Store {
   }
   async listOutcomes(accountRef: string, protocolId?: string) {
     const r = protocolId
-      ? await this.pool.query("SELECT * FROM outcome_notes WHERE account_ref=$1 AND protocol_id=$2", [accountRef, protocolId])
+      ? await this.pool.query("SELECT * FROM outcome_notes WHERE account_ref=$1 AND protocol_id=$2", [
+          accountRef,
+          protocolId,
+        ])
       : await this.pool.query("SELECT * FROM outcome_notes WHERE account_ref=$1", [accountRef]);
     return r.rows.map(rowToOutcome);
   }
@@ -205,7 +229,6 @@ export function getStore(): Promise<Store> {
   return storePromise;
 }
 
-export const PERSISTENCE_NOTE =
-  process.env.DATABASE_URL
-    ? "Postgres persistence configured."
-    : "Demo mode: saved protocols are in-memory on this instance and reset on cold start; no database is configured.";
+export const PERSISTENCE_NOTE = process.env.DATABASE_URL
+  ? "Postgres persistence configured."
+  : "Demo mode: saved protocols are in-memory on this instance and reset on cold start; no database is configured.";

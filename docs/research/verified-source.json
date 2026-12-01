@@ -37,13 +37,8 @@
     "timing": "any time, mixed into food or drink",
     "evidenceGrade": "B",
     "summary": "human RCTs show modest improvements in skin elasticity and hydration and some joint pain outcomes at 2.5-10 g/day",
-    "cautions": [
-      "source is bovine, so avoid with beef restriction",
-      "no well-established drug interaction"
-    ],
-    "interactionRuleIds": [
-      "R018"
-    ],
+    "cautions": ["source is bovine, so avoid with beef restriction", "no well-established drug interaction"],
+    "interactionRuleIds": ["R018"],
     "citations": [
       {
         "label": "PubMed search: Collagen Peptides Powder",
@@ -59,21 +54,13 @@
     "provenance": "https://www.iherb.com/pr/now-foods-collagen-peptides-powder-8-oz-227-g/86319",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "skin elasticity",
-      "joint repair"
-    ],
-    "cofactors": [
-      "vitamin-c"
-    ]
+    "goals": ["skin elasticity", "joint repair"],
+    "cofactors": ["vitamin-c"]
   },
   {
     "slug": "nac",
     "name": "NAC",
-    "aliases": [
-      "NOW Foods, NAC (N-acetyl cysteine), 1,000 mg, 120 tablets",
-      "NAC"
-    ],
+    "aliases": ["NOW Foods, NAC (N-acetyl cysteine), 1,000 mg, 120 tablets", "NAC"],
     "category": "amino acids",
     "mechanism": "Strong mechanistic rationale plus human trials for acetaminophen overdose and some respiratory/mucous outcomes, weaker evidence for general antioxidant use",
     "forms": [
@@ -115,10 +102,7 @@
       "may thin mucus and rarely cause GI upset",
       "caution with anticoagulants and nitroglycerin (unverified interaction magnitude)"
     ],
-    "interactionRuleIds": [
-      "R005",
-      "R014"
-    ],
+    "interactionRuleIds": ["R005", "R014"],
     "citations": [
       {
         "label": "PubMed search: NAC",
@@ -134,18 +118,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-nac-1-000-mg-120-tablets/59157",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity"
-    ]
+    "goals": ["antioxidant defence", "longevity"]
   },
   {
     "slug": "triple-strength-fish-oil",
     "name": "Omega-3 Fish Oil",
-    "aliases": [
-      "NOW Foods, Omega-3 Fish Oil, 1,000 mg, 180 EPA/120 DHA",
-      "Omega-3 Fish Oil"
-    ],
+    "aliases": ["NOW Foods, Omega-3 Fish Oil, 1,000 mg, 180 EPA/120 DHA", "Omega-3 Fish Oil"],
     "category": "fatty acids",
     "mechanism": "Strong human evidence for lowering triglycerides at 2-4 g EPA+DHA/day, more mixed for depression, cognition and general cardiovascular prevention",
     "forms": [
@@ -181,10 +159,7 @@
       "caution before surgery and with anticoagulants/antiplatelets at high doses",
       "fish allergy"
     ],
-    "interactionRuleIds": [
-      "R004",
-      "R025"
-    ],
+    "interactionRuleIds": ["R004", "R025"],
     "citations": [
       {
         "label": "PubMed search: Omega-3 Fish Oil",
@@ -200,17 +175,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-omega-3-fish-oil-180-softgels-1-000-mg-per-softgel/724",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "zinc-picolinate",
     "name": "Zinc Picolinate",
-    "aliases": [
-      "NOW Foods, Zinc Picolinate, 50 mg, 60 veg capsules",
-      "Zinc Picolinate"
-    ],
+    "aliases": ["NOW Foods, Zinc Picolinate, 50 mg, 60 veg capsules", "Zinc Picolinate"],
     "category": "minerals",
     "mechanism": "Human evidence for correcting deficiency and supporting immune function, not for megadosing beyond requirement",
     "forms": [
@@ -246,12 +216,7 @@
       "chronic high doses can cause copper deficiency and GI upset",
       "separate from quinolone/tetracycline antibiotics by 2-4 hours"
     ],
-    "interactionRuleIds": [
-      "R001",
-      "R002",
-      "R003",
-      "R015"
-    ],
+    "interactionRuleIds": ["R001", "R002", "R003", "R015"],
     "citations": [
       {
         "label": "PubMed search: Zinc Picolinate",
@@ -267,17 +232,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-zinc-picolinate-50-mg-60-veg-capsules/117151",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "liposomal-glutathione",
     "name": "Liposomal Glutathione",
-    "aliases": [
-      "NOW Foods, Liposomal Glutathione, 250 mg, 60 veg capsules",
-      "Liposomal Glutathione"
-    ],
+    "aliases": ["NOW Foods, Liposomal Glutathione, 250 mg, 60 veg capsules", "Liposomal Glutathione"],
     "category": "antioxidants",
     "mechanism": "Mechanistic and small human studies show liposomal forms can raise blood glutathione more than plain oral glutathione, but clinical outcome data are limited",
     "forms": [
@@ -314,9 +274,7 @@
       "generally well tolerated",
       "no established drug interaction"
     ],
-    "interactionRuleIds": [
-      "R014"
-    ],
+    "interactionRuleIds": ["R014"],
     "citations": [
       {
         "label": "PubMed search: Liposomal Glutathione",
@@ -332,18 +290,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-liposomal-glutathione-60-veg-capsules-250-mg-per-capsule/162444",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity"
-    ]
+    "goals": ["antioxidant defence", "longevity"]
   },
   {
     "slug": "ghk-cu",
     "name": "GHK-Cu Copper Peptide",
-    "aliases": [
-      "Neurogan Health, GHK-Cu Copper Peptide, 120 mcg, 60 tablets",
-      "GHK-Cu Copper Peptide"
-    ],
+    "aliases": ["Neurogan Health, GHK-Cu Copper Peptide, 120 mcg, 60 tablets", "GHK-Cu Copper Peptide"],
     "category": "skin/hair/nails",
     "mechanism": "Oral GHK-Cu human evidence is very limited (mechanistic and small topical studies mostly); topical copper peptides have more human cosmetic data than oral",
     "forms": [
@@ -379,9 +331,7 @@
       "avoid stacking with high-dose copper without need",
       "topical may sting with acids/retinoids (interaction unverified)"
     ],
-    "interactionRuleIds": [
-      "R015"
-    ],
+    "interactionRuleIds": ["R015"],
     "citations": [
       {
         "label": "PubMed search: GHK-Cu Copper Peptide",
@@ -397,11 +347,7 @@
     "provenance": "https://www.iherb.com/pr/neurogan-health-ghk-cu-copper-peptide-120-mcg-60-tablets/150788",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "skin elasticity",
-      "mitochondrial energy",
-      "longevity"
-    ]
+    "goals": ["skin elasticity", "mitochondrial energy", "longevity"]
   },
   {
     "slug": "gold-c-usp-grade-vitamin-c",
@@ -467,19 +413,12 @@
     "provenance": "https://www.iherb.com/pr/california-gold-nutrition-gold-c-usp-grade-vitamin-c-1-000-mg-60-veggie-capsules/61864",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "antioxidant defence",
-      "longevity"
-    ]
+    "goals": ["nutrient adequacy", "antioxidant defence", "longevity"]
   },
   {
     "slug": "c-1000",
     "name": "C-1000",
-    "aliases": [
-      "NOW Foods, C-1000, 100 tablets",
-      "C-1000"
-    ],
+    "aliases": ["NOW Foods, C-1000, 100 tablets", "C-1000"],
     "category": "vitamins",
     "mechanism": "Same human evidence base as other ascorbic acid products; deficiency correction is well established",
     "forms": [
@@ -511,10 +450,7 @@
     "timing": "with food to reduce stomach upset",
     "evidenceGrade": "A",
     "summary": "same human evidence base as other ascorbic acid products; deficiency correction is well established",
-    "cautions": [
-      "GI intolerance above 2 g/day",
-      "caution with kidney stone history"
-    ],
+    "cautions": ["GI intolerance above 2 g/day", "caution with kidney stone history"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -531,17 +467,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-c-1000-100-tablets/39672",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "c-1000-with-bioflavonoids",
     "name": "C-1000 with Bioflavonoids",
-    "aliases": [
-      "NOW Foods, C-1000 with Bioflavonoids, 250 veg capsules",
-      "C-1000 with Bioflavonoids"
-    ],
+    "aliases": ["NOW Foods, C-1000 with Bioflavonoids, 250 veg capsules", "C-1000 with Bioflavonoids"],
     "category": "vitamins",
     "mechanism": "Human data support vitamin C effect; added bioflavonoids have less independent evidence",
     "forms": [
@@ -561,9 +492,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "human data support vitamin C effect; added bioflavonoids have less independent evidence",
-    "cautions": [
-      "same GI and stone cautions as plain vitamin C"
-    ],
+    "cautions": ["same GI and stone cautions as plain vitamin C"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -580,19 +509,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-c-1000-with-bioflavonoids-250-veg-capsules/475",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "antioxidant defence",
-      "longevity"
-    ]
+    "goals": ["nutrient adequacy", "antioxidant defence", "longevity"]
   },
   {
     "slug": "vitamin-d-3-high-potency",
     "name": "Vitamin D-3 High Potency",
-    "aliases": [
-      "NOW Foods, Vitamin D-3 High Potency, 2,000 IU, 240 softgels",
-      "Vitamin D-3 High Potency"
-    ],
+    "aliases": ["NOW Foods, Vitamin D-3 High Potency, 2,000 IU, 240 softgels", "Vitamin D-3 High Potency"],
     "category": "vitamins",
     "mechanism": "Strong human evidence for bone health and correcting deficiency; beyond sufficiency, outcome benefits are mixed",
     "forms": [
@@ -628,10 +550,7 @@
       "caution with hypercalcemia, sarcoidosis and thiazide diuretics",
       "check blood levels before high doses"
     ],
-    "interactionRuleIds": [
-      "R012",
-      "R029"
-    ],
+    "interactionRuleIds": ["R012", "R029"],
     "citations": [
       {
         "label": "PubMed search: Vitamin D-3 High Potency",
@@ -647,17 +566,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-vitamin-d-3-high-potency-2-000-iu-240-softgels/16272",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "vitamin-d3-and-k2",
     "name": "Vitamin D3 & K2",
-    "aliases": [
-      "NOW Foods, Vitamin D3 & K2, 120 capsules",
-      "Vitamin D3 & K2"
-    ],
+    "aliases": ["NOW Foods, Vitamin D3 & K2, 120 capsules", "Vitamin D3 & K2"],
     "category": "vitamins",
     "mechanism": "D3 has strong bone/deficiency evidence; K2 bone and cardiovascular outcome evidence is promising but still limited in humans",
     "forms": [
@@ -687,10 +601,7 @@
       "K2 can interfere with warfarin and other vitamin K antagonists",
       "do not combine without medical advice"
     ],
-    "interactionRuleIds": [
-      "R012",
-      "R029"
-    ],
+    "interactionRuleIds": ["R012", "R029"],
     "citations": [
       {
         "label": "PubMed search: Vitamin D3 & K2",
@@ -706,18 +617,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "joint repair"
-    ]
+    "goals": ["nutrient adequacy", "joint repair"]
   },
   {
     "slug": "mega-d3-and-mk-7",
     "name": "Mega D3 & MK-7",
-    "aliases": [
-      "NOW Foods, Mega D3 & MK-7, 60 capsules",
-      "Mega D3 & MK-7"
-    ],
+    "aliases": ["NOW Foods, Mega D3 & MK-7, 60 capsules", "Mega D3 & MK-7"],
     "category": "vitamins",
     "mechanism": "Same evidence split as D3 plus K2, with K2 outcome data still limited",
     "forms": [
@@ -737,9 +642,7 @@
     "timing": "with a fatty meal",
     "evidenceGrade": "C",
     "summary": "same evidence split as D3 plus K2, with K2 outcome data still limited",
-    "cautions": [
-      "vitamin K2 caution with warfarin"
-    ],
+    "cautions": ["vitamin K2 caution with warfarin"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -756,17 +659,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-mega-d3-mk-7-60-capsules/79866",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "liquid-d3-and-mk-7",
     "name": "Liquid D3 & MK-7",
-    "aliases": [
-      "NOW Foods, Liquid D3 & MK-7, 1 fl oz",
-      "Liquid D3 & MK-7"
-    ],
+    "aliases": ["NOW Foods, Liquid D3 & MK-7, 1 fl oz", "Liquid D3 & MK-7"],
     "category": "vitamins",
     "mechanism": "D3 well supported; K2 human outcome evidence limited",
     "forms": [
@@ -786,10 +684,7 @@
     "timing": "with food, drops can be taken directly or in liquid",
     "evidenceGrade": "B",
     "summary": "D3 well supported; K2 human outcome evidence limited",
-    "cautions": [
-      "warfarin interaction with K2",
-      "do not exceed labeled dose due to higher D3 potency"
-    ],
+    "cautions": ["warfarin interaction with K2", "do not exceed labeled dose due to higher D3 potency"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -806,9 +701,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-liquid-d3-mk-7-natural-mint-1-fl-oz-30-ml/91613",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "vitamin-d3-k2-as-mk-7",
@@ -836,14 +729,8 @@
     "timing": "with a fatty meal",
     "evidenceGrade": "C",
     "summary": "D3 strong for deficiency; K2 cardiovascular and bone outcome trials ongoing and mixed",
-    "cautions": [
-      "warfarin interaction",
-      "higher D3 dose needs blood-level monitoring"
-    ],
-    "interactionRuleIds": [
-      "R012",
-      "R029"
-    ],
+    "cautions": ["warfarin interaction", "higher D3 dose needs blood-level monitoring"],
+    "interactionRuleIds": ["R012", "R029"],
     "citations": [
       {
         "label": "PubMed search: Vitamin D3 + K2 as MK-7",
@@ -859,17 +746,12 @@
     "provenance": "https://www.iherb.com/pr/california-gold-nutrition-vitamin-d3-k2-as-mk-7-180-veggie-capsules/124745",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "methyl-b-12",
     "name": "Methyl B-12",
-    "aliases": [
-      "NOW Foods, Methyl B-12, 1,000 mcg, 100 lozenges",
-      "Methyl B-12"
-    ],
+    "aliases": ["NOW Foods, Methyl B-12, 1,000 mcg, 100 lozenges", "Methyl B-12"],
     "category": "vitamins",
     "mechanism": "Human evidence strong for correcting B12 deficiency, especially with methylcobalamin; high dose without deficiency has limited benefit",
     "forms": [
@@ -921,17 +803,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-methyl-b-12-1-000-mcg-100-lozenges/449",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "methyl-b-12-2",
     "name": "Methyl B-12",
-    "aliases": [
-      "NOW Foods, Methyl B-12, 5,000 mcg, 60 lozenges",
-      "Methyl B-12"
-    ],
+    "aliases": ["NOW Foods, Methyl B-12, 5,000 mcg, 60 lozenges", "Methyl B-12"],
     "category": "vitamins",
     "mechanism": "Same deficiency-correction evidence; no proven extra benefit of 5,000 mcg in nondeficient adults",
     "forms": [
@@ -951,9 +828,7 @@
     "timing": "sublingually",
     "evidenceGrade": "D",
     "summary": "same deficiency-correction evidence; no proven extra benefit of 5,000 mcg in nondeficient adults",
-    "cautions": [
-      "same caution as lower-dose B12"
-    ],
+    "cautions": ["same caution as lower-dose B12"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -970,17 +845,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-methyl-b-12-60-lozenges/448",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "folic-acid",
     "name": "Folic Acid",
-    "aliases": [
-      "NOW Foods, Folic Acid, 800 mcg, 250 tablets",
-      "Folic Acid"
-    ],
+    "aliases": ["NOW Foods, Folic Acid, 800 mcg, 250 tablets", "Folic Acid"],
     "category": "vitamins",
     "mechanism": "Strong human evidence for preventing neural tube defects and correcting folate deficiency",
     "forms": [
@@ -1026,17 +896,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-folic-acid-250-tablets/601",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "co-enzyme-b-complex",
     "name": "Co-Enzyme B-Complex",
-    "aliases": [
-      "NOW Foods, Co-Enzyme B-Complex, 60 veg capsules",
-      "Co-Enzyme B-Complex"
-    ],
+    "aliases": ["NOW Foods, Co-Enzyme B-Complex, 60 veg capsules", "Co-Enzyme B-Complex"],
     "category": "vitamins",
     "mechanism": "Human evidence supports correcting multiple B vitamin deficiencies; high-dose B-complex benefits in well-nourished adults are less certain",
     "forms": [
@@ -1083,9 +948,7 @@
     "provenance": "https://fi.iherb.com/pr/now-foods-co-enzyme-b-complex-60-veg-capsules/71698",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "bioactive-complete-b-complex",
@@ -1113,10 +976,7 @@
     "timing": "morning with food",
     "evidenceGrade": "D",
     "summary": "same evidence pattern; methylated and coenzyme forms have better absorption in some people",
-    "cautions": [
-      "check label for high B6/niacin",
-      "avoid doubling with other B complexes"
-    ],
+    "cautions": ["check label for high B6/niacin", "avoid doubling with other B complexes"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -1133,17 +993,12 @@
     "provenance": "https://www.iherb.com/pr/life-extension-bioactive-complete-b-complex-60-vegetarian-capsules/67051",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "basic-nutrients-2-day",
     "name": "Basic Nutrients 2/Day",
-    "aliases": [
-      "Thorne, Basic Nutrients 2/Day, 60 capsules",
-      "Basic Nutrients 2/Day"
-    ],
+    "aliases": ["Thorne, Basic Nutrients 2/Day, 60 capsules", "Basic Nutrients 2/Day"],
     "category": "vitamins",
     "mechanism": "Human evidence for filling broad micronutrient gaps, not for treating disease in well-nourished people",
     "forms": [
@@ -1183,9 +1038,7 @@
     "provenance": "https://www.iherb.com/pr/thorne-basic-nutrients-2-day-60-capsules/85476",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "e-400-with-mixed-tocopherols",
@@ -1219,10 +1072,7 @@
     "timing": "with a fat-containing meal",
     "evidenceGrade": "B",
     "summary": "human evidence for correcting vitamin E deficiency; supplementation for cardiovascular or cancer prevention is not supported and high dose may be harmful",
-    "cautions": [
-      "high doses may increase bleeding risk with anticoagulants",
-      "caution before surgery"
-    ],
+    "cautions": ["high doses may increase bleeding risk with anticoagulants", "caution before surgery"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -1239,19 +1089,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-e-400-with-mixed-tocopherols-268-mg-400-iu-250-softgels/304",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "antioxidant defence",
-      "longevity"
-    ]
+    "goals": ["nutrient adequacy", "antioxidant defence", "longevity"]
   },
   {
     "slug": "adam-superior-men-s-multi",
     "name": "ADAM Superior Men's Multi",
-    "aliases": [
-      "NOW Foods, ADAM Superior Men's Multi, 90 softgels",
-      "ADAM Superior Men's Multi"
-    ],
+    "aliases": ["NOW Foods, ADAM Superior Men's Multi, 90 softgels", "ADAM Superior Men's Multi"],
     "category": "vitamins",
     "mechanism": "Multivitamin human evidence supports correcting shortfalls, not disease prevention in well-nourished men",
     "forms": [
@@ -1283,10 +1126,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "multivitamin human evidence supports correcting shortfalls, not disease prevention in well-nourished men",
-    "cautions": [
-      "contains vitamin K and iron",
-      "caution with warfarin and with separate iron supplements"
-    ],
+    "cautions": ["contains vitamin K and iron", "caution with warfarin and with separate iron supplements"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -1303,17 +1143,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-adam-superior-men-s-multi-90-softgels/76072",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "magnesium-glycinate",
     "name": "Magnesium Glycinate",
-    "aliases": [
-      "NOW Foods, Magnesium Glycinate, 100 mg per tablet, 180 tablets",
-      "Magnesium Glycinate"
-    ],
+    "aliases": ["NOW Foods, Magnesium Glycinate, 100 mg per tablet, 180 tablets", "Magnesium Glycinate"],
     "category": "minerals",
     "mechanism": "Human evidence for correcting deficiency and modest sleep/muscle relaxation benefits; glycine chelate is well absorbed",
     "forms": [
@@ -1350,10 +1185,7 @@
       "caution in kidney impairment",
       "separate from thyroid meds and bisphosphonates by 4 hours"
     ],
-    "interactionRuleIds": [
-      "R012",
-      "R013"
-    ],
+    "interactionRuleIds": ["R012", "R013"],
     "citations": [
       {
         "label": "PubMed search: Magnesium Glycinate",
@@ -1369,18 +1201,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets-100-mg-per-tablet/88819",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "sleep quality"
-    ]
+    "goals": ["nutrient adequacy", "sleep quality"]
   },
   {
     "slug": "magnesium-citrate",
     "name": "Magnesium Citrate",
-    "aliases": [
-      "NOW Foods, Magnesium Citrate, 133 mg per capsule, 240 veg capsules",
-      "Magnesium Citrate"
-    ],
+    "aliases": ["NOW Foods, Magnesium Citrate, 133 mg per capsule, 240 veg capsules", "Magnesium Citrate"],
     "category": "minerals",
     "mechanism": "Human evidence for deficiency correction; constipation relief is a well-accepted use of citrate",
     "forms": [
@@ -1423,10 +1249,7 @@
       "caution in kidney disease",
       "separate from levothyroxine and antibiotics by 2-4 hours"
     ],
-    "interactionRuleIds": [
-      "R012",
-      "R013"
-    ],
+    "interactionRuleIds": ["R012", "R013"],
     "citations": [
       {
         "label": "PubMed search: Magnesium Citrate",
@@ -1442,17 +1265,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-magnesium-citrate-240-veg-capsules-133-mg-per-capsule/78201",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "iron",
     "name": "Iron",
-    "aliases": [
-      "NOW Foods, Iron (Ferrochel bisglycinate), 18 mg, 120 veg capsules",
-      "Iron"
-    ],
+    "aliases": ["NOW Foods, Iron (Ferrochel bisglycinate), 18 mg, 120 veg capsules", "Iron"],
     "category": "minerals",
     "mechanism": "Strong human evidence for iron-deficiency anemia; bisglycinate is better tolerated than ferrous sulfate",
     "forms": [
@@ -1489,10 +1307,7 @@
       "keep away from children (overdose risk)",
       "separate from thyroid meds, calcium and zinc"
     ],
-    "interactionRuleIds": [
-      "R002",
-      "R016"
-    ],
+    "interactionRuleIds": ["R002", "R016"],
     "citations": [
       {
         "label": "PubMed search: Iron",
@@ -1508,17 +1323,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-iron-18-mg-120-veg-capsules/10481",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "zinc",
     "name": "Zinc",
-    "aliases": [
-      "NOW Foods, Zinc, 50 mg, 100 tablets",
-      "Zinc"
-    ],
+    "aliases": ["NOW Foods, Zinc, 50 mg, 100 tablets", "Zinc"],
     "category": "minerals",
     "mechanism": "Human evidence for deficiency correction and immune support",
     "forms": [
@@ -1554,12 +1364,7 @@
       "chronic high dose causes copper depletion",
       "interferes with quinolone and tetracycline antibiotics"
     ],
-    "interactionRuleIds": [
-      "R001",
-      "R002",
-      "R003",
-      "R015"
-    ],
+    "interactionRuleIds": ["R001", "R002", "R003", "R015"],
     "citations": [
       {
         "label": "PubMed search: Zinc",
@@ -1575,17 +1380,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-zinc-50-mg-100-tablets/116598",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "kelp",
     "name": "Kelp",
-    "aliases": [
-      "NOW Foods, Kelp, 325 mcg iodine, 250 veg capsules",
-      "Kelp"
-    ],
+    "aliases": ["NOW Foods, Kelp, 325 mcg iodine, 250 veg capsules", "Kelp"],
     "category": "minerals",
     "mechanism": "Iodine is essential for thyroid hormone synthesis; kelp iodine content varies, so evidence is stronger for defined iodine doses than for whole kelp",
     "forms": [
@@ -1621,9 +1421,7 @@
       "excess iodine can trigger hypo- or hyperthyroidism",
       "caution with thyroid medication and amiodarone"
     ],
-    "interactionRuleIds": [
-      "R010"
-    ],
+    "interactionRuleIds": ["R010"],
     "citations": [
       {
         "label": "PubMed search: Kelp",
@@ -1639,18 +1437,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-kelp-325-mcg-250-veg-capsules/15892",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "traditional support"
-    ]
+    "goals": ["nutrient adequacy", "traditional support"]
   },
   {
     "slug": "thyroid-energy",
     "name": "Thyroid Energy",
-    "aliases": [
-      "NOW Foods, Thyroid Energy, 90 veg capsules",
-      "Thyroid Energy"
-    ],
+    "aliases": ["NOW Foods, Thyroid Energy, 90 veg capsules", "Thyroid Energy"],
     "category": "minerals",
     "mechanism": "Ingredient-level evidence for iodine and tyrosine adequacy; herbal blend outcome evidence in humans is limited",
     "forms": [
@@ -1674,9 +1466,7 @@
       "contains iodine and tyrosine",
       "caution with thyroid drugs, amiodarone and iodine sensitivity"
     ],
-    "interactionRuleIds": [
-      "R010"
-    ],
+    "interactionRuleIds": ["R010"],
     "citations": [
       {
         "label": "PubMed search: Thyroid Energy",
@@ -1692,18 +1482,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-thyroid-energy-90-veg-capsules/843",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "traditional support"
-    ]
+    "goals": ["nutrient adequacy", "traditional support"]
   },
   {
     "slug": "calcium-and-magnesium",
     "name": "Calcium & Magnesium",
-    "aliases": [
-      "NOW Foods, Calcium & Magnesium, 250 tablets",
-      "Calcium & Magnesium"
-    ],
+    "aliases": ["NOW Foods, Calcium & Magnesium, 250 tablets", "Calcium & Magnesium"],
     "category": "minerals",
     "mechanism": "Human evidence supports adequate calcium plus vitamin D for bone health, not megadosing",
     "forms": [
@@ -1739,13 +1523,7 @@
       "calcium carbonate needs acid and can cause constipation",
       "separate from levothyroxine, iron, zinc and bisphosphonates"
     ],
-    "interactionRuleIds": [
-      "R012",
-      "R013",
-      "R003",
-      "R016",
-      "R029"
-    ],
+    "interactionRuleIds": ["R012", "R013", "R003", "R016", "R029"],
     "citations": [
       {
         "label": "PubMed search: Calcium & Magnesium",
@@ -1761,18 +1539,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-calcium-magnesium-250-tablets/453",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "joint repair"
-    ]
+    "goals": ["nutrient adequacy", "joint repair"]
   },
   {
     "slug": "boron",
     "name": "Boron",
-    "aliases": [
-      "NOW Foods, Boron, 3 mg, 250 veg capsules",
-      "Boron"
-    ],
+    "aliases": ["NOW Foods, Boron, 3 mg, 250 veg capsules", "Boron"],
     "category": "minerals",
     "mechanism": "Small human studies suggest boron may support bone mineralization and reduce urinary calcium loss, evidence limited",
     "forms": [
@@ -1792,10 +1564,7 @@
     "timing": "any time with food",
     "evidenceGrade": "B",
     "summary": "small human studies suggest boron may support bone mineralization and reduce urinary calcium loss, evidence limited",
-    "cautions": [
-      "no well-established interaction",
-      "avoid exceeding label without medical advice"
-    ],
+    "cautions": ["no well-established interaction", "avoid exceeding label without medical advice"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -1812,18 +1581,12 @@
     "provenance": "https://www.iherb.com/c/now-foods",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "joint repair"
-    ]
+    "goals": ["nutrient adequacy", "joint repair"]
   },
   {
     "slug": "potassium-citrate",
     "name": "Potassium Citrate",
-    "aliases": [
-      "NOW Foods, Potassium Citrate, 99 mg, 180 veg capsules",
-      "Potassium Citrate"
-    ],
+    "aliases": ["NOW Foods, Potassium Citrate, 99 mg, 180 veg capsules", "Potassium Citrate"],
     "category": "minerals",
     "mechanism": "Human evidence for potassium adequacy lowering blood pressure in deficient people; supplement outcome data limited",
     "forms": [
@@ -1874,18 +1637,12 @@
     "provenance": "https://www.iherb.com/c/now-foods",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "cardiovascular support"
-    ]
+    "goals": ["nutrient adequacy", "cardiovascular support"]
   },
   {
     "slug": "glycine-pure-powder",
     "name": "Glycine Pure Powder",
-    "aliases": [
-      "NOW Foods, Glycine Pure Powder, 1 lb",
-      "Glycine Pure Powder"
-    ],
+    "aliases": ["NOW Foods, Glycine Pure Powder, 1 lb", "Glycine Pure Powder"],
     "category": "amino acids",
     "mechanism": "Small human trials suggest glycine before bed may improve sleep quality and daytime performance; broader claims are mechanistic",
     "forms": [
@@ -1911,10 +1668,7 @@
     "timing": "30-60 minutes before sleep for sleep use",
     "evidenceGrade": "B",
     "summary": "small human trials suggest glycine before bed may improve sleep quality and daytime performance; broader claims are mechanistic",
-    "cautions": [
-      "generally well tolerated",
-      "no established drug interaction (unverified)"
-    ],
+    "cautions": ["generally well tolerated", "no established drug interaction (unverified)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -1931,18 +1685,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-glycine-pure-powder-1-lb-454-g/615",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "sleep quality"
-    ]
+    "goals": ["antioxidant defence", "sleep quality"]
   },
   {
     "slug": "glycine",
     "name": "Glycine",
-    "aliases": [
-      "NOW Foods, Glycine, 1,000 mg, 100 veg capsules",
-      "Glycine"
-    ],
+    "aliases": ["NOW Foods, Glycine, 1,000 mg, 100 veg capsules", "Glycine"],
     "category": "amino acids",
     "mechanism": "Same limited but real human sleep data",
     "forms": [
@@ -1968,9 +1716,7 @@
     "timing": "evening for sleep",
     "evidenceGrade": "B",
     "summary": "same limited but real human sleep data",
-    "cautions": [
-      "same as glycine powder"
-    ],
+    "cautions": ["same as glycine powder"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -1987,18 +1733,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-glycine-100-veg-capsules-1-000-mg-per-capsule/18106",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "sleep quality"
-    ]
+    "goals": ["antioxidant defence", "sleep quality"]
   },
   {
     "slug": "l-theanine",
     "name": "L-Theanine",
-    "aliases": [
-      "NOW Foods, L-Theanine, 200 mg, 120 veg capsules",
-      "L-Theanine"
-    ],
+    "aliases": ["NOW Foods, L-Theanine, 200 mg, 120 veg capsules", "L-Theanine"],
     "category": "amino acids",
     "mechanism": "Human trials show relaxation and attention effects, often with caffeine; standalone anxiety evidence is modest",
     "forms": [
@@ -2034,10 +1774,7 @@
       "can add to sedative effects of drugs",
       "caution with very low blood pressure (unverified interaction magnitude)"
     ],
-    "interactionRuleIds": [
-      "R017",
-      "R026"
-    ],
+    "interactionRuleIds": ["R017", "R026"],
     "citations": [
       {
         "label": "PubMed search: L-Theanine",
@@ -2053,19 +1790,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-l-theanine-120-veg-capsules/54096",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "cognitive support",
-      "sleep quality"
-    ]
+    "goals": ["antioxidant defence", "cognitive support", "sleep quality"]
   },
   {
     "slug": "l-arginine",
     "name": "L-Arginine",
-    "aliases": [
-      "NOW Foods, L-Arginine, 1,000 mg, 120 tablets",
-      "L-Arginine"
-    ],
+    "aliases": ["NOW Foods, L-Arginine, 1,000 mg, 120 tablets", "L-Arginine"],
     "category": "amino acids",
     "mechanism": "Human studies show modest blood-pressure and endothelial effects; evidence for exercise performance is mixed",
     "forms": [
@@ -2118,18 +1848,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-l-arginine-1-000-mg-120-tablets/411",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "cardiovascular support"
-    ]
+    "goals": ["antioxidant defence", "cardiovascular support"]
   },
   {
     "slug": "sports-bcaa-powder",
     "name": "Sports BCAA Powder",
-    "aliases": [
-      "NOW Foods, Sports BCAA Powder, 12 oz",
-      "Sports BCAA Powder"
-    ],
+    "aliases": ["NOW Foods, Sports BCAA Powder, 12 oz", "Sports BCAA Powder"],
     "category": "amino acids",
     "mechanism": "Human evidence supports muscle protein synthesis when total protein intake is adequate; BCAA alone is less effective than complete protein",
     "forms": [
@@ -2181,9 +1905,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-sports-branched-chain-amino-acid-powder-12-oz-340-g/3321",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence"
-    ]
+    "goals": ["antioxidant defence"]
   },
   {
     "slug": "sport-pure-creatine-monohydrate",
@@ -2228,9 +1950,7 @@
       "weight gain from water retention is expected",
       "separate from nephrotoxic drugs only with medical advice"
     ],
-    "interactionRuleIds": [
-      "R023"
-    ],
+    "interactionRuleIds": ["R023"],
     "citations": [
       {
         "label": "PubMed search: Sport Pure Creatine Monohydrate",
@@ -2246,17 +1966,12 @@
     "provenance": "https://www.iherb.com/pr/california-gold-nutrition-sport-pure-creatine-monohydrate-unflavored-1-lb-454-g/71026",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence"
-    ]
+    "goals": ["antioxidant defence"]
   },
   {
     "slug": "creatine",
     "name": "Creatine",
-    "aliases": [
-      "Thorne, Creatine, 450 g",
-      "Creatine"
-    ],
+    "aliases": ["Thorne, Creatine, 450 g", "Creatine"],
     "category": "amino acids",
     "mechanism": "Same strong human strength/performance evidence as other creatine monohydrate products",
     "forms": [
@@ -2276,12 +1991,8 @@
     "timing": "daily, post-workout is convenient",
     "evidenceGrade": "A",
     "summary": "same strong human strength/performance evidence as other creatine monohydrate products",
-    "cautions": [
-      "same kidney caution and water-weight note"
-    ],
-    "interactionRuleIds": [
-      "R023"
-    ],
+    "cautions": ["same kidney caution and water-weight note"],
+    "interactionRuleIds": ["R023"],
     "citations": [
       {
         "label": "PubMed search: Creatine",
@@ -2297,17 +2008,12 @@
     "provenance": "https://www.iherb.com/pr/thorne-creatine-16-oz-450-g/70006",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence"
-    ]
+    "goals": ["antioxidant defence"]
   },
   {
     "slug": "sports-amino-complete",
     "name": "Sports Amino Complete",
-    "aliases": [
-      "NOW Foods, Sports Amino Complete, 360 capsules",
-      "Sports Amino Complete"
-    ],
+    "aliases": ["NOW Foods, Sports Amino Complete, 360 capsules", "Sports Amino Complete"],
     "category": "amino acids",
     "mechanism": "Blend of free amino acids and protein; evidence applies more to adequate protein intake than to the blend itself",
     "forms": [
@@ -2333,10 +2039,7 @@
     "timing": "with meals or around exercise",
     "evidenceGrade": "D",
     "summary": "blend of free amino acids and protein; evidence applies more to adequate protein intake than to the blend itself",
-    "cautions": [
-      "caution with kidney disease",
-      "avoid doubling with other amino acid formulas"
-    ],
+    "cautions": ["caution with kidney disease", "avoid doubling with other amino acid formulas"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -2353,17 +2056,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-sports-amino-complete-360-capsules/5421",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence"
-    ]
+    "goals": ["antioxidant defence"]
   },
   {
     "slug": "l-phenylalanine",
     "name": "L-Phenylalanine",
-    "aliases": [
-      "NOW Foods, L-Phenylalanine, 500 mg, 120 veg capsules",
-      "L-Phenylalanine"
-    ],
+    "aliases": ["NOW Foods, L-Phenylalanine, 500 mg, 120 veg capsules", "L-Phenylalanine"],
     "category": "amino acids",
     "mechanism": "Human evidence for mood is weak; phenylalanine is an essential amino acid and precursor to dopamine and norepinephrine",
     "forms": [
@@ -2409,17 +2107,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-l-phenylalanine-500-mg-120-veg-capsules/736",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence"
-    ]
+    "goals": ["antioxidant defence"]
   },
   {
     "slug": "5-htp",
     "name": "5-HTP",
-    "aliases": [
-      "NOW Foods, 5-HTP, 100 mg, 120 veg capsules",
-      "5-HTP"
-    ],
+    "aliases": ["NOW Foods, 5-HTP, 100 mg, 120 veg capsules", "5-HTP"],
     "category": "amino acids",
     "mechanism": "Small human trials suggest possible mood and sleep benefits, but evidence quality is low and inconsistent",
     "forms": [
@@ -2449,10 +2142,7 @@
       "do not combine with SSRIs, SNRIs, MAOIs or tramadol due to serotonin syndrome risk",
       "caution before surgery"
     ],
-    "interactionRuleIds": [
-      "R007",
-      "R008"
-    ],
+    "interactionRuleIds": ["R007", "R008"],
     "citations": [
       {
         "label": "PubMed search: 5-HTP",
@@ -2468,18 +2158,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-5-htp-100-mg-120-veg-capsules/306",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "sleep quality"
-    ]
+    "goals": ["antioxidant defence", "sleep quality"]
   },
   {
     "slug": "taurine",
     "name": "Taurine",
-    "aliases": [
-      "NOW Foods, Taurine, 1,000 mg, 100 veg capsules",
-      "Taurine"
-    ],
+    "aliases": ["NOW Foods, Taurine, 1,000 mg, 100 veg capsules", "Taurine"],
     "category": "amino acids",
     "mechanism": "Human evidence for bile acid conjugation and some cardiovascular markers; exercise-performance data are mixed",
     "forms": [
@@ -2505,10 +2189,7 @@
     "timing": "any time with food",
     "evidenceGrade": "B",
     "summary": "human evidence for bile acid conjugation and some cardiovascular markers; exercise-performance data are mixed",
-    "cautions": [
-      "no established drug interaction",
-      "caution in severe liver disease (unverified)"
-    ],
+    "cautions": ["no established drug interaction", "caution in severe liver disease (unverified)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -2525,18 +2206,12 @@
     "provenance": "https://www.iherb.com/c/now-foods/amino-acids",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "cardiovascular support"
-    ]
+    "goals": ["antioxidant defence", "cardiovascular support"]
   },
   {
     "slug": "omega-3-fish-oil",
     "name": "Omega-3 Fish Oil",
-    "aliases": [
-      "NOW Foods, Omega-3 Fish Oil, 1,000 mg, 200 softgels",
-      "Omega-3 Fish Oil"
-    ],
+    "aliases": ["NOW Foods, Omega-3 Fish Oil, 1,000 mg, 200 softgels", "Omega-3 Fish Oil"],
     "category": "fatty acids",
     "mechanism": "Strong evidence for triglyceride lowering at higher EPA+DHA doses",
     "forms": [
@@ -2573,10 +2248,7 @@
       "fish allergy",
       "check total vitamin A if combined with cod liver oil"
     ],
-    "interactionRuleIds": [
-      "R004",
-      "R025"
-    ],
+    "interactionRuleIds": ["R004", "R025"],
     "citations": [
       {
         "label": "PubMed search: Omega-3 Fish Oil",
@@ -2592,17 +2264,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-omega-3-fish-oil-1-000-mg-200-softgels/323",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "tri-3d-omega",
     "name": "Tri-3D Omega",
-    "aliases": [
-      "NOW Foods, Tri-3D Omega, 330 EPA/220 DHA with vitamin D3, 90 softgels",
-      "Tri-3D Omega"
-    ],
+    "aliases": ["NOW Foods, Tri-3D Omega, 330 EPA/220 DHA with vitamin D3, 90 softgels", "Tri-3D Omega"],
     "category": "fatty acids",
     "mechanism": "Omega-3 evidence for triglycerides plus vitamin D deficiency correction; cardiovascular outcome claims remain mixed",
     "forms": [
@@ -2626,12 +2293,7 @@
       "contains vitamin D and fish gelatin",
       "caution with anticoagulants at high doses and with other vitamin D products"
     ],
-    "interactionRuleIds": [
-      "R004",
-      "R025",
-      "R012",
-      "R029"
-    ],
+    "interactionRuleIds": ["R004", "R025", "R012", "R029"],
     "citations": [
       {
         "label": "PubMed search: Tri-3D Omega",
@@ -2647,9 +2309,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-tri-3d-omega-330-epa-220-dha-90-softgels/39952",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "omega-3-fish-oil-triple-strength",
@@ -2677,14 +2337,8 @@
     "timing": "with meals",
     "evidenceGrade": "D",
     "summary": "same EPA/DHA evidence base, higher per-softgel dose makes triglyceride-range dosing easier",
-    "cautions": [
-      "anticoagulant and surgery caution",
-      "fish allergy"
-    ],
-    "interactionRuleIds": [
-      "R004",
-      "R025"
-    ],
+    "cautions": ["anticoagulant and surgery caution", "fish allergy"],
+    "interactionRuleIds": ["R004", "R025"],
     "citations": [
       {
         "label": "PubMed search: Omega-3 Fish Oil Triple Strength",
@@ -2700,17 +2354,12 @@
     "provenance": "https://www.iherb.com/pr/sports-research-omega-3-fish-oil-triple-strength-120-softgels/109322",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "krill-oil",
     "name": "Krill Oil",
-    "aliases": [
-      "NOW Foods, Krill Oil, 500 mg, 60 softgels",
-      "Krill Oil"
-    ],
+    "aliases": ["NOW Foods, Krill Oil, 500 mg, 60 softgels", "Krill Oil"],
     "category": "fatty acids",
     "mechanism": "Human evidence suggests krill oil omega-3s are bioavailable; clinical outcome evidence is smaller than for fish oil",
     "forms": [
@@ -2730,14 +2379,8 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "human evidence suggests krill oil omega-3s are bioavailable; clinical outcome evidence is smaller than for fish oil",
-    "cautions": [
-      "shellfish/crustacean allergy",
-      "caution with anticoagulants"
-    ],
-    "interactionRuleIds": [
-      "R004",
-      "R025"
-    ],
+    "cautions": ["shellfish/crustacean allergy", "caution with anticoagulants"],
+    "interactionRuleIds": ["R004", "R025"],
     "citations": [
       {
         "label": "PubMed search: Krill Oil",
@@ -2753,17 +2396,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-krill-oil-500-mg-60-softgels/14424",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "krill-1000",
     "name": "Krill 1000",
-    "aliases": [
-      "NOW Foods, Krill 1000, 1,000 mg, 120 softgels",
-      "Krill 1000"
-    ],
+    "aliases": ["NOW Foods, Krill 1000, 1,000 mg, 120 softgels", "Krill 1000"],
     "category": "fatty acids",
     "mechanism": "Same phospholipid omega-3 rationale; outcome evidence limited relative to fish oil",
     "forms": [
@@ -2783,14 +2421,8 @@
     "timing": "with meals",
     "evidenceGrade": "C",
     "summary": "same phospholipid omega-3 rationale; outcome evidence limited relative to fish oil",
-    "cautions": [
-      "shellfish allergy",
-      "anticoagulant caution"
-    ],
-    "interactionRuleIds": [
-      "R004",
-      "R025"
-    ],
+    "cautions": ["shellfish allergy", "anticoagulant caution"],
+    "interactionRuleIds": ["R004", "R025"],
     "citations": [
       {
         "label": "PubMed search: Krill 1000",
@@ -2806,17 +2438,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-krill-1000-120-softgels/73263",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "cod-liver-oil",
     "name": "Cod Liver Oil",
-    "aliases": [
-      "NOW Foods, Cod Liver Oil, 1,000 mg, 180 softgels",
-      "Cod Liver Oil"
-    ],
+    "aliases": ["NOW Foods, Cod Liver Oil, 1,000 mg, 180 softgels", "Cod Liver Oil"],
     "category": "fatty acids",
     "mechanism": "Long traditional use plus omega-3 and vitamin A/D content; human outcome evidence is weaker than purified fish oil",
     "forms": [
@@ -2845,11 +2472,7 @@
     "cautions": [
       "contains retinol vitamin A, avoid in pregnancy above recommended intake and avoid stacking with other vitamin A"
     ],
-    "interactionRuleIds": [
-      "R004",
-      "R025",
-      "R011"
-    ],
+    "interactionRuleIds": ["R004", "R025", "R011"],
     "citations": [
       {
         "label": "PubMed search: Cod Liver Oil",
@@ -2865,17 +2488,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-cod-liver-oil-1-000-mg-180-softgels/53978",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "flax-oil",
     "name": "Flax Oil",
-    "aliases": [
-      "NOW Foods, Flax Oil, 1,000 mg, 100 softgels",
-      "Flax Oil"
-    ],
+    "aliases": ["NOW Foods, Flax Oil, 1,000 mg, 100 softgels", "Flax Oil"],
     "category": "fatty acids",
     "mechanism": "ALA is essential and human data support substitution for saturated fat; conversion to EPA/DHA is low, so it is not equivalent to fish oil",
     "forms": [
@@ -2921,17 +2539,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-flax-oil-1-000-mg-100-softgels-1-000-mg-per-softgel/117488",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "omega-800",
     "name": "Omega-800",
-    "aliases": [
-      "California Gold Nutrition, Omega-800, 1,000 mg, 30 fish gelatin softgels",
-      "Omega-800"
-    ],
+    "aliases": ["California Gold Nutrition, Omega-800, 1,000 mg, 30 fish gelatin softgels", "Omega-800"],
     "category": "fatty acids",
     "mechanism": "Omega-3 EPA/DHA evidence applies; dose per softgel must be checked on label",
     "forms": [
@@ -2951,14 +2564,8 @@
     "timing": "with meals",
     "evidenceGrade": "D",
     "summary": "omega-3 EPA/DHA evidence applies; dose per softgel must be checked on label",
-    "cautions": [
-      "fish allergy",
-      "anticoagulant caution"
-    ],
-    "interactionRuleIds": [
-      "R004",
-      "R025"
-    ],
+    "cautions": ["fish allergy", "anticoagulant caution"],
+    "interactionRuleIds": ["R004", "R025"],
     "citations": [
       {
         "label": "PubMed search: Omega-800",
@@ -2974,9 +2581,7 @@
     "provenance": "https://www.iherb.com/pr/california-gold-nutrition-omega-800-30-fish-gelatin-softgels-1-000-mg-per-softgel/82845",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "ultimate-omega-lemon",
@@ -3010,14 +2615,8 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "human evidence for EPA/DHA repletion and triglyceride lowering at sufficient dose",
-    "cautions": [
-      "fish allergy",
-      "anticoagulant caution at high dose"
-    ],
-    "interactionRuleIds": [
-      "R004",
-      "R025"
-    ],
+    "cautions": ["fish allergy", "anticoagulant caution at high dose"],
+    "interactionRuleIds": ["R004", "R025"],
     "citations": [
       {
         "label": "PubMed search: Ultimate Omega Lemon",
@@ -3033,17 +2632,12 @@
     "provenance": "https://www.iherb.com/pr/nordic-naturals-ultimate-omega-lemon-60-soft-gels-640-mg-per-soft-gel/43654",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cardiovascular support"
-    ]
+    "goals": ["cardiovascular support"]
   },
   {
     "slug": "coq10",
     "name": "CoQ10",
-    "aliases": [
-      "NOW Foods, CoQ10, 100 mg, 50 softgels",
-      "CoQ10"
-    ],
+    "aliases": ["NOW Foods, CoQ10, 100 mg, 50 softgels", "CoQ10"],
     "category": "antioxidants",
     "mechanism": "Human evidence for statin-associated muscle symptoms is mixed but favorable in some trials; heart-failure evidence exists for ubiquinol forms",
     "forms": [
@@ -3095,19 +2689,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-coq10-100-mg-50-softgels/120076",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity",
-      "cardiovascular support"
-    ]
+    "goals": ["antioxidant defence", "longevity", "cardiovascular support"]
   },
   {
     "slug": "coq10-with-hawthorn-berry",
     "name": "CoQ10 with Hawthorn Berry",
-    "aliases": [
-      "NOW Foods, CoQ10 with Hawthorn Berry, 100 mg, 90 veg capsules",
-      "CoQ10 with Hawthorn Berry"
-    ],
+    "aliases": ["NOW Foods, CoQ10 with Hawthorn Berry, 100 mg, 90 veg capsules", "CoQ10 with Hawthorn Berry"],
     "category": "antioxidants",
     "mechanism": "CoQ10 has mixed but plausible human data; hawthorn has some heart-failure trial data but product-level evidence is not established",
     "forms": [
@@ -3147,19 +2734,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-coq10-with-hawthorn-berry-100-mg-90-veg-capsules/37834",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity",
-      "cardiovascular support"
-    ]
+    "goals": ["antioxidant defence", "longevity", "cardiovascular support"]
   },
   {
     "slug": "alpha-lipoic-acid",
     "name": "Alpha Lipoic Acid",
-    "aliases": [
-      "NOW Foods, Alpha Lipoic Acid, 100 mg, 120 veg capsules",
-      "Alpha Lipoic Acid"
-    ],
+    "aliases": ["NOW Foods, Alpha Lipoic Acid, 100 mg, 120 veg capsules", "Alpha Lipoic Acid"],
     "category": "antioxidants",
     "mechanism": "Human evidence for diabetic neuropathy symptoms at 600 mg/day; general antioxidant claims are weaker",
     "forms": [
@@ -3211,19 +2791,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-alpha-lipoic-acid-100-mg-120-veg-capsules/311",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity",
-      "metabolic health"
-    ]
+    "goals": ["antioxidant defence", "longevity", "metabolic health"]
   },
   {
     "slug": "astaxanthin",
     "name": "Astaxanthin",
-    "aliases": [
-      "NOW Foods, Astaxanthin, 10 mg, 60 softgels",
-      "Astaxanthin"
-    ],
+    "aliases": ["NOW Foods, Astaxanthin, 10 mg, 60 softgels", "Astaxanthin"],
     "category": "antioxidants",
     "mechanism": "Human trials suggest modest skin and eye benefits and antioxidant effects; larger clinical claims remain unverified",
     "forms": [
@@ -3243,10 +2816,7 @@
     "timing": "with meals containing fat",
     "evidenceGrade": "B",
     "summary": "human trials suggest modest skin and eye benefits and antioxidant effects; larger clinical claims remain unverified",
-    "cautions": [
-      "no established drug interaction",
-      "can change stool color (unverified)"
-    ],
+    "cautions": ["no established drug interaction", "can change stool color (unverified)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -3263,19 +2833,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-astaxanthin-10-mg-60-softgels/38292",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity",
-      "skin elasticity"
-    ]
+    "goals": ["antioxidant defence", "longevity", "skin elasticity"]
   },
   {
     "slug": "lutein-and-zeaxanthin",
     "name": "Lutein & Zeaxanthin",
-    "aliases": [
-      "NOW Foods, Lutein & Zeaxanthin, 25 mg + 5 mg, 60 softgels",
-      "Lutein & Zeaxanthin"
-    ],
+    "aliases": ["NOW Foods, Lutein & Zeaxanthin, 25 mg + 5 mg, 60 softgels", "Lutein & Zeaxanthin"],
     "category": "antioxidants",
     "mechanism": "Human trials support increased macular pigment density and some visual-function outcomes",
     "forms": [
@@ -3327,19 +2890,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-lutein-zeaxanthin-60-softgels/70960",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity",
-      "cognitive support"
-    ]
+    "goals": ["antioxidant defence", "longevity", "cognitive support"]
   },
   {
     "slug": "lutein",
     "name": "Lutein",
-    "aliases": [
-      "NOW Foods, Lutein, 10 mg, 120 softgels",
-      "Lutein"
-    ],
+    "aliases": ["NOW Foods, Lutein, 10 mg, 120 softgels", "Lutein"],
     "category": "antioxidants",
     "mechanism": "Macular pigment evidence is human and consistent for lutein/zeaxanthin combinations",
     "forms": [
@@ -3359,9 +2915,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "macular pigment evidence is human and consistent for lutein/zeaxanthin combinations",
-    "cautions": [
-      "same as other carotenoids"
-    ],
+    "cautions": ["same as other carotenoids"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -3378,18 +2932,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-lutein-10-mg-120-softgels/331",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity"
-    ]
+    "goals": ["antioxidant defence", "longevity"]
   },
   {
     "slug": "turmeric-curcumin",
     "name": "Turmeric Curcumin",
-    "aliases": [
-      "NOW Foods, Turmeric Curcumin, 665 mg per capsule, 120 veg capsules",
-      "Turmeric Curcumin"
-    ],
+    "aliases": ["NOW Foods, Turmeric Curcumin, 665 mg per capsule, 120 veg capsules", "Turmeric Curcumin"],
     "category": "antioxidants",
     "mechanism": "Human RCTs support modest knee osteoarthritis pain reduction and some anti-inflammatory marker effects; bioavailability varies by formulation",
     "forms": [
@@ -3425,9 +2973,7 @@
       "anticoagulant/antiplatelet caution, gallbladder disease caution, and it can reduce iron absorption",
       "stop before surgery per clinician advice"
     ],
-    "interactionRuleIds": [
-      "R027"
-    ],
+    "interactionRuleIds": ["R027"],
     "citations": [
       {
         "label": "PubMed search: Turmeric Curcumin",
@@ -3443,20 +2989,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-turmeric-curcumin-120-veg-capsules-665-mg-per-capsule/13441",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity",
-      "traditional support",
-      "joint repair"
-    ]
+    "goals": ["antioxidant defence", "longevity", "traditional support", "joint repair"]
   },
   {
     "slug": "super-antioxidants",
     "name": "Super Antioxidants",
-    "aliases": [
-      "NOW Foods, Super Antioxidants, 120 veg capsules",
-      "Super Antioxidants"
-    ],
+    "aliases": ["NOW Foods, Super Antioxidants, 120 veg capsules", "Super Antioxidants"],
     "category": "antioxidants",
     "mechanism": "Blend of green tea, curcumin and quercetin; ingredient-level antioxidant evidence, blend outcome evidence limited",
     "forms": [
@@ -3495,10 +3033,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-super-antioxidants-120-veg-capsules/860",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "antioxidant defence",
-      "longevity"
-    ]
+    "goals": ["antioxidant defence", "longevity"]
   },
   {
     "slug": "nad-cell-regenerator-and-resveratrol-elite",
@@ -3546,11 +3081,7 @@
     "provenance": "https://www.iherb.com/pr/life-extension-nad-cell-regenerator-and-resveratrol-elite-30-vegetarian-capsules/105828",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "mitochondrial energy",
-      "longevity",
-      "antioxidant defence"
-    ]
+    "goals": ["mitochondrial energy", "longevity", "antioxidant defence"]
   },
   {
     "slug": "ashwagandha-standardized-extract",
@@ -3595,10 +3126,7 @@
       "avoid in pregnancy",
       "rare liver injury reported"
     ],
-    "interactionRuleIds": [
-      "R010",
-      "R026"
-    ],
+    "interactionRuleIds": ["R010", "R026"],
     "citations": [
       {
         "label": "PubMed search: Ashwagandha Standardized Extract",
@@ -3614,18 +3142,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-ashwagandha-standardized-extract-450-mg-90-veg-capsules/310",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience",
-      "sleep quality"
-    ]
+    "goals": ["stress resilience", "sleep quality"]
   },
   {
     "slug": "rhodiola",
     "name": "Rhodiola",
-    "aliases": [
-      "NOW Foods, Rhodiola, 500 mg, 120 veg capsules",
-      "Rhodiola"
-    ],
+    "aliases": ["NOW Foods, Rhodiola, 500 mg, 120 veg capsules", "Rhodiola"],
     "category": "adaptogens",
     "mechanism": "Human trials suggest reduced fatigue and improved stress resilience, evidence mixed and small",
     "forms": [
@@ -3677,17 +3199,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-rhodiola-500-mg-120-veg-capsules/123463",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience"
-    ]
+    "goals": ["stress resilience"]
   },
   {
     "slug": "panax-ginseng",
     "name": "Panax Ginseng",
-    "aliases": [
-      "NOW Foods, Panax Ginseng, 500 mg, 100 veg capsules",
-      "Panax Ginseng"
-    ],
+    "aliases": ["NOW Foods, Panax Ginseng, 500 mg, 100 veg capsules", "Panax Ginseng"],
     "category": "adaptogens",
     "mechanism": "Some human evidence for fatigue and cognitive performance, effect sizes small and trials heterogeneous",
     "forms": [
@@ -3733,18 +3250,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-panax-ginseng-500-mg-100-veg-capsules/117531",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience",
-      "cognitive support"
-    ]
+    "goals": ["stress resilience", "cognitive support"]
   },
   {
     "slug": "bacopa-extract",
     "name": "Bacopa Extract",
-    "aliases": [
-      "NOW Foods, Bacopa Extract, 450 mg, 90 veg capsules",
-      "Bacopa Extract"
-    ],
+    "aliases": ["NOW Foods, Bacopa Extract, 450 mg, 90 veg capsules", "Bacopa Extract"],
     "category": "adaptogens",
     "mechanism": "Human trials suggest modest memory benefit after 8-12 weeks, not acute",
     "forms": [
@@ -3784,18 +3295,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-bacopa-extract-450-mg-90-veg-capsules/89694",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience",
-      "cognitive support"
-    ]
+    "goals": ["stress resilience", "cognitive support"]
   },
   {
     "slug": "lion-s-mane",
     "name": "Lion's Mane",
-    "aliases": [
-      "NOW Foods, Lion's Mane, 500 mg, 60 veg capsules",
-      "Lion's Mane"
-    ],
+    "aliases": ["NOW Foods, Lion's Mane, 500 mg, 60 veg capsules", "Lion's Mane"],
     "category": "adaptogens",
     "mechanism": "Small human trials suggest cognitive benefits, but evidence is preliminary and mushroom preparations differ",
     "forms": [
@@ -3821,10 +3326,7 @@
     "timing": "morning or with meals",
     "evidenceGrade": "B",
     "summary": "small human trials suggest cognitive benefits, but evidence is preliminary and mushroom preparations differ",
-    "cautions": [
-      "mushroom allergy caution",
-      "no established drug interaction (unverified)"
-    ],
+    "cautions": ["mushroom allergy caution", "no established drug interaction (unverified)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -3841,18 +3343,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-lion-s-mane-500-mg-60-veg-capsules/113978",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience",
-      "cognitive support"
-    ]
+    "goals": ["stress resilience", "cognitive support"]
   },
   {
     "slug": "maca",
     "name": "Maca",
-    "aliases": [
-      "NOW Foods, Maca, 500 mg, 100 veg capsules",
-      "Maca"
-    ],
+    "aliases": ["NOW Foods, Maca, 500 mg, 100 veg capsules", "Maca"],
     "category": "adaptogens",
     "mechanism": "Human evidence for sexual function and mood is limited; traditional use is the main basis",
     "forms": [
@@ -3884,9 +3380,7 @@
     "timing": "morning with food",
     "evidenceGrade": "B",
     "summary": "human evidence for sexual function and mood is limited; traditional use is the main basis",
-    "cautions": [
-      "caution with thyroid disease due to glucosinolates (unverified interaction)"
-    ],
+    "cautions": ["caution with thyroid disease due to glucosinolates (unverified interaction)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -3903,17 +3397,12 @@
     "provenance": "https://www.iherb.com/c/maca",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience"
-    ]
+    "goals": ["stress resilience"]
   },
   {
     "slug": "reishi-mushroom",
     "name": "Reishi Mushroom",
-    "aliases": [
-      "NOW Foods, Reishi Mushroom",
-      "Reishi Mushroom"
-    ],
+    "aliases": ["NOW Foods, Reishi Mushroom", "Reishi Mushroom"],
     "category": "adaptogens",
     "mechanism": "Human evidence is limited and mostly immune-marker or fatigue outcomes; traditional use dominates",
     "forms": [
@@ -3945,9 +3434,7 @@
     "timing": "evening or with meals",
     "evidenceGrade": "B",
     "summary": "human evidence is limited and mostly immune-marker or fatigue outcomes; traditional use dominates",
-    "cautions": [
-      "caution with anticoagulants and immunosuppressants (unverified interaction magnitude)"
-    ],
+    "cautions": ["caution with anticoagulants and immunosuppressants (unverified interaction magnitude)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -3964,17 +3451,12 @@
     "provenance": "https://www.iherb.com/c/reishi",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience"
-    ]
+    "goals": ["stress resilience"]
   },
   {
     "slug": "cordyceps-mushroom",
     "name": "Cordyceps Mushroom",
-    "aliases": [
-      "NOW Foods, Cordyceps Mushroom",
-      "Cordyceps Mushroom"
-    ],
+    "aliases": ["NOW Foods, Cordyceps Mushroom", "Cordyceps Mushroom"],
     "category": "adaptogens",
     "mechanism": "Small human exercise studies show mixed endurance results; traditional use is primary",
     "forms": [
@@ -4000,9 +3482,7 @@
     "timing": "morning or pre-workout",
     "evidenceGrade": "B",
     "summary": "small human exercise studies show mixed endurance results; traditional use is primary",
-    "cautions": [
-      "caution with anticoagulants and autoimmune conditions (unverified)"
-    ],
+    "cautions": ["caution with anticoagulants and autoimmune conditions (unverified)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -4019,9 +3499,7 @@
     "provenance": "https://www.iherb.com/c/mushrooms",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience"
-    ]
+    "goals": ["stress resilience"]
   },
   {
     "slug": "mem-boost-with-alpha-gpc-lion-s-mane-coffee-fruit-and-phosphatidylserine",
@@ -4069,10 +3547,7 @@
     "provenance": "https://www.iherb.com/pr/california-gold-nutrition-mem-boost-memory-cognitive-support-with-alpha-gpc-lion-s-mane-extract-coffee-fruit-extract-and-phosphatidylserine-60-veggie-capsules/114149",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cognitive support",
-      "stress resilience"
-    ]
+    "goals": ["cognitive support", "stress resilience"]
   },
   {
     "slug": "ginkgo-biloba-with-eleuthero-root",
@@ -4126,18 +3601,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-ginkgo-biloba-with-eleuthero-root-50-veg-capsules/102327",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cognitive support",
-      "traditional support"
-    ]
+    "goals": ["cognitive support", "traditional support"]
   },
   {
     "slug": "psyllium-husk-caps",
     "name": "Psyllium Husk Caps",
-    "aliases": [
-      "NOW Foods, Psyllium Husk Caps, 0.5 g per capsule, 200 veg capsules",
-      "Psyllium Husk Caps"
-    ],
+    "aliases": ["NOW Foods, Psyllium Husk Caps, 0.5 g per capsule, 200 veg capsules", "Psyllium Husk Caps"],
     "category": "gut/digestive",
     "mechanism": "Strong human evidence for constipation relief and LDL-cholesterol lowering with soluble fiber",
     "forms": [
@@ -4183,17 +3652,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-psyllium-husk-caps-200-veg-capsules-0-5-g-per-capsule/117539",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "digestive comfort"
-    ]
+    "goals": ["digestive comfort"]
   },
   {
     "slug": "whole-psyllium-husks",
     "name": "Whole Psyllium Husks",
-    "aliases": [
-      "NOW Foods, Whole Psyllium Husks, 12 oz",
-      "Whole Psyllium Husks"
-    ],
+    "aliases": ["NOW Foods, Whole Psyllium Husks, 12 oz", "Whole Psyllium Husks"],
     "category": "gut/digestive",
     "mechanism": "Same strong soluble-fiber evidence for bowel regularity and LDL lowering",
     "forms": [
@@ -4213,9 +3677,7 @@
     "timing": "with water before or with meals",
     "evidenceGrade": "D",
     "summary": "same strong soluble-fiber evidence for bowel regularity and LDL lowering",
-    "cautions": [
-      "same water and medication-separation caution"
-    ],
+    "cautions": ["same water and medication-separation caution"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -4232,17 +3694,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-whole-psyllium-husks-12-oz-340-g/874",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "digestive comfort"
-    ]
+    "goals": ["digestive comfort"]
   },
   {
     "slug": "super-enzymes",
     "name": "Super Enzymes",
-    "aliases": [
-      "NOW Foods, Super Enzymes, 90 tablets",
-      "Super Enzymes"
-    ],
+    "aliases": ["NOW Foods, Super Enzymes, 90 tablets", "Super Enzymes"],
     "category": "enzymes",
     "mechanism": "Enzyme blends have some human evidence for post-meal bloating, particularly with pancreatin and ox bile; effects are meal-dependent",
     "forms": [
@@ -4289,17 +3746,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-super-enzymes-90-tablets/51070",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "digestive comfort"
-    ]
+    "goals": ["digestive comfort"]
   },
   {
     "slug": "plant-enzymes",
     "name": "Plant Enzymes",
-    "aliases": [
-      "NOW Foods, Plant Enzymes, 240 veg capsules",
-      "Plant Enzymes"
-    ],
+    "aliases": ["NOW Foods, Plant Enzymes, 240 veg capsules", "Plant Enzymes"],
     "category": "enzymes",
     "mechanism": "Plant enzyme blends have limited human outcome data; lactase for lactose intolerance has strong evidence but dose here varies",
     "forms": [
@@ -4339,17 +3791,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-plant-enzymes-240-veg-capsules/726",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "digestive comfort"
-    ]
+    "goals": ["digestive comfort"]
   },
   {
     "slug": "saccharomyces-boulardii",
     "name": "Saccharomyces Boulardii",
-    "aliases": [
-      "NOW Foods, Saccharomyces Boulardii, 500 mg, 60 veg capsules",
-      "Saccharomyces Boulardii"
-    ],
+    "aliases": ["NOW Foods, Saccharomyces Boulardii, 500 mg, 60 veg capsules", "Saccharomyces Boulardii"],
     "category": "probiotics",
     "mechanism": "Human evidence supports probiotic yeast for antibiotic-associated and traveler's diarrhea prevention",
     "forms": [
@@ -4379,9 +3826,7 @@
       "avoid in immunocompromised or critically ill patients and with central venous catheters",
       "separate from antifungal drugs"
     ],
-    "interactionRuleIds": [
-      "R024"
-    ],
+    "interactionRuleIds": ["R024"],
     "citations": [
       {
         "label": "PubMed search: Saccharomyces Boulardii",
@@ -4397,18 +3842,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-saccharomyces-boulardii-60-veg-capsules-500-mg-per-capsule/37505",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "gut balance",
-      "digestive comfort"
-    ]
+    "goals": ["gut balance", "digestive comfort"]
   },
   {
     "slug": "probiotic-10",
     "name": "Probiotic-10",
-    "aliases": [
-      "NOW Foods, Probiotic-10, 25 Billion CFU, 30 veg capsules",
-      "Probiotic-10"
-    ],
+    "aliases": ["NOW Foods, Probiotic-10, 25 Billion CFU, 30 veg capsules", "Probiotic-10"],
     "category": "probiotics",
     "mechanism": "Strain-specific human evidence for general gut balance; outcomes for specific strains vary",
     "forms": [
@@ -4432,9 +3871,7 @@
       "caution in severely ill or immunocompromised people",
       "separate from antibiotics by 2 hours if possible"
     ],
-    "interactionRuleIds": [
-      "R024"
-    ],
+    "interactionRuleIds": ["R024"],
     "citations": [
       {
         "label": "PubMed search: Probiotic-10",
@@ -4450,18 +3887,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-probiotic-10-25-billion-cfu-30-veg-capsules/162442",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "gut balance",
-      "digestive comfort"
-    ]
+    "goals": ["gut balance", "digestive comfort"]
   },
   {
     "slug": "probiotic-defense",
     "name": "Probiotic Defense",
-    "aliases": [
-      "NOW Foods, Probiotic Defense, 90 veg capsules",
-      "Probiotic Defense"
-    ],
+    "aliases": ["NOW Foods, Probiotic Defense, 90 veg capsules", "Probiotic Defense"],
     "category": "probiotics",
     "mechanism": "13-strain blend with FOS; human evidence is strain-specific rather than for the blend",
     "forms": [
@@ -4481,13 +3912,8 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "13-strain blend with FOS; human evidence is strain-specific rather than for the blend",
-    "cautions": [
-      "same probiotic caution in immunocompromise",
-      "FOS can cause gas"
-    ],
-    "interactionRuleIds": [
-      "R024"
-    ],
+    "cautions": ["same probiotic caution in immunocompromise", "FOS can cause gas"],
+    "interactionRuleIds": ["R024"],
     "citations": [
       {
         "label": "PubMed search: Probiotic Defense",
@@ -4503,18 +3929,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-probiotic-defense-90-veg-capsules/6105",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "gut balance",
-      "digestive comfort"
-    ]
+    "goals": ["gut balance", "digestive comfort"]
   },
   {
     "slug": "apple-cider-vinegar",
     "name": "Apple Cider Vinegar",
-    "aliases": [
-      "NOW Foods, Apple Cider Vinegar, 450 mg, 180 veg capsules",
-      "Apple Cider Vinegar"
-    ],
+    "aliases": ["NOW Foods, Apple Cider Vinegar, 450 mg, 180 veg capsules", "Apple Cider Vinegar"],
     "category": "metabolic",
     "mechanism": "Small human trials suggest modest post-meal glucose effects, evidence limited",
     "forms": [
@@ -4560,18 +3980,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-apple-cider-vinegar-450-mg-180-veg-capsules/358",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "metabolic health",
-      "digestive comfort"
-    ]
+    "goals": ["metabolic health", "digestive comfort"]
   },
   {
     "slug": "inositol-powder",
     "name": "Inositol Powder",
-    "aliases": [
-      "NOW Foods, Inositol Powder, 4 oz",
-      "Inositol Powder"
-    ],
+    "aliases": ["NOW Foods, Inositol Powder, 4 oz", "Inositol Powder"],
     "category": "metabolic",
     "mechanism": "Human evidence for myo-inositol in gestational diabetes prevention and some mood outcomes, evidence moderate and dose-dependent",
     "forms": [
@@ -4617,17 +4031,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-inositol-powder-4-oz-113-g/678",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "metabolic health"
-    ]
+    "goals": ["metabolic health"]
   },
   {
     "slug": "candida-support",
     "name": "Candida Support",
-    "aliases": [
-      "NOW Foods, Candida Support, 90 veg capsules",
-      "Candida Support"
-    ],
+    "aliases": ["NOW Foods, Candida Support, 90 veg capsules", "Candida Support"],
     "category": "gut/digestive",
     "mechanism": "Ingredient-level traditional use for gut microbial balance, limited human outcome evidence",
     "forms": [
@@ -4667,10 +4076,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-candida-support-90-veg-capsules/462",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "digestive comfort",
-      "traditional support"
-    ]
+    "goals": ["digestive comfort", "traditional support"]
   },
   {
     "slug": "glucosamine-and-chondroitin-with-msm",
@@ -4736,9 +4142,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-glucosamine-chondroitin-with-msm-180-capsules/581",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "joint repair"
-    ]
+    "goals": ["joint repair"]
   },
   {
     "slug": "uc-ii-joint-health-with-undenatured-type-ii-collagen",
@@ -4766,13 +4170,8 @@
     "timing": "on an empty stomach at bedtime per common label practice (unverified for this product)",
     "evidenceGrade": "B",
     "summary": "small human RCTs support 40 mg/day UC-II for joint comfort and flexibility",
-    "cautions": [
-      "chicken cartilage source",
-      "no major drug interaction established"
-    ],
-    "interactionRuleIds": [
-      "R018"
-    ],
+    "cautions": ["chicken cartilage source", "no major drug interaction established"],
+    "interactionRuleIds": ["R018"],
     "citations": [
       {
         "label": "PubMed search: UC-II Joint Health with Undenatured Type II Collagen",
@@ -4788,17 +4187,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-uc-ii-joint-health-with-undenatured-type-ii-collagen-120-capsules/64318",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "joint repair"
-    ]
+    "goals": ["joint repair"]
   },
   {
     "slug": "advanced-uc-ii-joint-relief",
     "name": "Advanced UC-II Joint Relief",
-    "aliases": [
-      "NOW Foods, Advanced UC-II Joint Relief, 60 capsules",
-      "Advanced UC-II Joint Relief"
-    ],
+    "aliases": ["NOW Foods, Advanced UC-II Joint Relief, 60 capsules", "Advanced UC-II Joint Relief"],
     "category": "joint/bone",
     "mechanism": "UC-II human data support joint comfort; added ingredients have their own limited evidence",
     "forms": [
@@ -4818,10 +4212,7 @@
     "timing": "bedtime or empty stomach",
     "evidenceGrade": "B",
     "summary": "UC-II human data support joint comfort; added ingredients have their own limited evidence",
-    "cautions": [
-      "same as UC-II",
-      "avoid stacking multiple joint formulas"
-    ],
+    "cautions": ["same as UC-II", "avoid stacking multiple joint formulas"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -4838,9 +4229,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-advanced-uc-ii-joint-relief-60-capsules/84735",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "joint repair"
-    ]
+    "goals": ["joint repair"]
   },
   {
     "slug": "biocell-collagen-hydrolyzed-type-ii",
@@ -4868,13 +4257,8 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "proprietary hydrolyzed type II collagen has small human trials for joint comfort and skin hydration",
-    "cautions": [
-      "chicken sternal cartilage source",
-      "no established major interaction"
-    ],
-    "interactionRuleIds": [
-      "R018"
-    ],
+    "cautions": ["chicken sternal cartilage source", "no established major interaction"],
+    "interactionRuleIds": ["R018"],
     "citations": [
       {
         "label": "PubMed search: BioCell Collagen Hydrolyzed Type II",
@@ -4890,18 +4274,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-biocell-collagen-hydrolyzed-type-ii-120-capsules/85315",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "joint repair",
-      "skin elasticity"
-    ]
+    "goals": ["joint repair", "skin elasticity"]
   },
   {
     "slug": "collagen-joint-support-powder",
     "name": "Collagen Joint Support Powder",
-    "aliases": [
-      "NOW Foods, Collagen Joint Support Powder, 11 oz",
-      "Collagen Joint Support Powder"
-    ],
+    "aliases": ["NOW Foods, Collagen Joint Support Powder, 11 oz", "Collagen Joint Support Powder"],
     "category": "joint/bone",
     "mechanism": "Hydrolyzed collagen has human evidence for joint pain at 2.5-10 g/day; MSM evidence is modest",
     "forms": [
@@ -4921,13 +4299,8 @@
     "timing": "mixed into food or drink any time",
     "evidenceGrade": "B",
     "summary": "hydrolyzed collagen has human evidence for joint pain at 2.5-10 g/day; MSM evidence is modest",
-    "cautions": [
-      "bovine source caution",
-      "generally no major drug interaction"
-    ],
-    "interactionRuleIds": [
-      "R018"
-    ],
+    "cautions": ["bovine source caution", "generally no major drug interaction"],
+    "interactionRuleIds": ["R018"],
     "citations": [
       {
         "label": "PubMed search: Collagen Joint Support Powder",
@@ -4943,17 +4316,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-collagen-joint-support-powder-11-oz-312-g/660",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "joint repair"
-    ]
+    "goals": ["joint repair"]
   },
   {
     "slug": "celadrin-and-msm",
     "name": "Celadrin & MSM",
-    "aliases": [
-      "NOW Foods, Celadrin & MSM, 120 capsules",
-      "Celadrin & MSM"
-    ],
+    "aliases": ["NOW Foods, Celadrin & MSM, 120 capsules", "Celadrin & MSM"],
     "category": "joint/bone",
     "mechanism": "Small human studies of Celadrin show joint comfort benefits, evidence limited",
     "forms": [
@@ -4973,10 +4341,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "small human studies of Celadrin show joint comfort benefits, evidence limited",
-    "cautions": [
-      "no established major interaction",
-      "caution with anticoagulants for MSM (unverified)"
-    ],
+    "cautions": ["no established major interaction", "caution with anticoagulants for MSM (unverified)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -4993,17 +4358,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-celadrin-msm-120-capsules/3318",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "joint repair"
-    ]
+    "goals": ["joint repair"]
   },
   {
     "slug": "hyaluronic-acid",
     "name": "Hyaluronic Acid",
-    "aliases": [
-      "NOW Foods, Hyaluronic Acid, 50 mg, 120 veg capsules",
-      "Hyaluronic Acid"
-    ],
+    "aliases": ["NOW Foods, Hyaluronic Acid, 50 mg, 120 veg capsules", "Hyaluronic Acid"],
     "category": "joint/bone",
     "mechanism": "Oral hyaluronic acid has small human trials for skin moisture and joint comfort",
     "forms": [
@@ -5029,10 +4389,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "oral hyaluronic acid has small human trials for skin moisture and joint comfort",
-    "cautions": [
-      "no established drug interaction",
-      "caution in pregnancy (insufficient data)"
-    ],
+    "cautions": ["no established drug interaction", "caution in pregnancy (insufficient data)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -5049,18 +4406,12 @@
     "provenance": "https://www.iherb.com/c/now-foods/hair-skin-nails",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "joint repair",
-      "skin elasticity"
-    ]
+    "goals": ["joint repair", "skin elasticity"]
   },
   {
     "slug": "brain-elevate",
     "name": "Brain Elevate",
-    "aliases": [
-      "NOW Foods, Brain Elevate, 120 veg capsules",
-      "Brain Elevate"
-    ],
+    "aliases": ["NOW Foods, Brain Elevate, 120 veg capsules", "Brain Elevate"],
     "category": "cognitive",
     "mechanism": "Contains Alpha-GPC, huperzine, phosphatidylserine and lion's mane; ingredient-level evidence, blend-level evidence limited",
     "forms": [
@@ -5100,17 +4451,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-brain-elevate-120-veg-capsules/435",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cognitive support"
-    ]
+    "goals": ["cognitive support"]
   },
   {
     "slug": "brain-elevate-2",
     "name": "Brain Elevate",
-    "aliases": [
-      "NOW Foods, Brain Elevate, 60 veg capsules",
-      "Brain Elevate"
-    ],
+    "aliases": ["NOW Foods, Brain Elevate, 60 veg capsules", "Brain Elevate"],
     "category": "cognitive",
     "mechanism": "Same formula in smaller count, evidence as above",
     "forms": [
@@ -5130,9 +4476,7 @@
     "timing": "morning with food",
     "evidenceGrade": "D",
     "summary": "same formula in smaller count, evidence as above",
-    "cautions": [
-      "same cholinergic caution"
-    ],
+    "cautions": ["same cholinergic caution"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -5149,17 +4493,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-brain-elevate-60-veg-capsules/94999",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cognitive support"
-    ]
+    "goals": ["cognitive support"]
   },
   {
     "slug": "melatonin",
     "name": "Melatonin",
-    "aliases": [
-      "NOW Foods, Melatonin, 3 mg, 60 veg capsules",
-      "Melatonin"
-    ],
+    "aliases": ["NOW Foods, Melatonin, 3 mg, 60 veg capsules", "Melatonin"],
     "category": "sleep/mood",
     "mechanism": "Human evidence is strongest for jet lag and reducing sleep onset latency, less for chronic insomnia",
     "forms": [
@@ -5201,10 +4540,7 @@
       "next-day drowsiness",
       "caution with sedatives, alcohol and anticoagulants (unverified interaction magnitude)"
     ],
-    "interactionRuleIds": [
-      "R017",
-      "R026"
-    ],
+    "interactionRuleIds": ["R017", "R026"],
     "citations": [
       {
         "label": "PubMed search: Melatonin",
@@ -5220,17 +4556,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-melatonin-3-mg-60-veg-capsules/14810",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "sleep quality"
-    ]
+    "goals": ["sleep quality"]
   },
   {
     "slug": "sleep-regimen-3-in-1",
     "name": "Sleep Regimen 3-in-1",
-    "aliases": [
-      "NOW Foods, Sleep Regimen 3-in-1, 90 veg capsules",
-      "Sleep Regimen 3-in-1"
-    ],
+    "aliases": ["NOW Foods, Sleep Regimen 3-in-1, 90 veg capsules", "Sleep Regimen 3-in-1"],
     "category": "sleep/mood",
     "mechanism": "Ingredient-level sleep evidence; combination outcome data not established",
     "forms": [
@@ -5250,10 +4581,7 @@
     "timing": "before bed",
     "evidenceGrade": "D",
     "summary": "ingredient-level sleep evidence; combination outcome data not established",
-    "cautions": [
-      "do not combine with SSRIs/SNRIs/MAOIs due to 5-HTP",
-      "avoid alcohol and sedatives"
-    ],
+    "cautions": ["do not combine with SSRIs/SNRIs/MAOIs due to 5-HTP", "avoid alcohol and sedatives"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -5270,17 +4598,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-sleep-regimen-3-in-1-90-veg-capsules/101878",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "sleep quality"
-    ]
+    "goals": ["sleep quality"]
   },
   {
     "slug": "sleep",
     "name": "Sleep",
-    "aliases": [
-      "NOW Foods, Sleep, 90 veg capsules",
-      "Sleep"
-    ],
+    "aliases": ["NOW Foods, Sleep, 90 veg capsules", "Sleep"],
     "category": "sleep/mood",
     "mechanism": "Valerian, 5-HTP and GABA blend; valerian human evidence is weak and inconsistent",
     "forms": [
@@ -5320,9 +4643,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-sleep-90-veg-capsules/39374",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "sleep quality"
-    ]
+    "goals": ["sleep quality"]
   },
   {
     "slug": "5-htp-with-glycine-taurine-and-inositol",
@@ -5350,13 +4671,8 @@
     "timing": "before bed",
     "evidenceGrade": "B",
     "summary": "glycine has small human sleep data; 5-HTP evidence is low quality",
-    "cautions": [
-      "same serotonin-syndrome caution with serotonergic drugs"
-    ],
-    "interactionRuleIds": [
-      "R007",
-      "R008"
-    ],
+    "cautions": ["same serotonin-syndrome caution with serotonergic drugs"],
+    "interactionRuleIds": ["R007", "R008"],
     "citations": [
       {
         "label": "PubMed search: 5-HTP with Glycine, Taurine & Inositol",
@@ -5372,17 +4688,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-5-htp-with-glycine-taurine-inositol-60-veg-capsules/593",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "sleep quality"
-    ]
+    "goals": ["sleep quality"]
   },
   {
     "slug": "berberine-hcl",
     "name": "Berberine HCl",
-    "aliases": [
-      "NOW Foods, Berberine HCl, 500 mg, 90 veg capsules",
-      "Berberine HCl"
-    ],
+    "aliases": ["NOW Foods, Berberine HCl, 500 mg, 90 veg capsules", "Berberine HCl"],
     "category": "metabolic",
     "mechanism": "Human meta-analyses show modest fasting glucose and lipid improvements, but trials vary in quality",
     "forms": [
@@ -5413,9 +4724,7 @@
       "caution with diabetes medications due to hypoglycemia",
       "avoid in pregnancy"
     ],
-    "interactionRuleIds": [
-      "R009"
-    ],
+    "interactionRuleIds": ["R009"],
     "citations": [
       {
         "label": "PubMed search: Berberine HCl",
@@ -5431,18 +4740,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-berberine-hcl-500-mg-90-veg-capsules/148551",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "metabolic health",
-      "cardiovascular support"
-    ]
+    "goals": ["metabolic health", "cardiovascular support"]
   },
   {
     "slug": "chromium-picolinate",
     "name": "Chromium Picolinate",
-    "aliases": [
-      "NOW Foods, Chromium Picolinate, 200 mcg, 250 veg capsules",
-      "Chromium Picolinate"
-    ],
+    "aliases": ["NOW Foods, Chromium Picolinate, 200 mcg, 250 veg capsules", "Chromium Picolinate"],
     "category": "metabolic",
     "mechanism": "Human evidence for glucose metabolism is modest and most evident in chromium-deficient people",
     "forms": [
@@ -5488,17 +4791,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-chromium-picolinate-200-mcg-250-veg-capsules/508",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "metabolic health"
-    ]
+    "goals": ["metabolic health"]
   },
   {
     "slug": "berberine-glucose-support",
     "name": "Berberine Glucose Support",
-    "aliases": [
-      "NOW Foods, Berberine Glucose Support, 60 softgels",
-      "Berberine Glucose Support"
-    ],
+    "aliases": ["NOW Foods, Berberine Glucose Support, 60 softgels", "Berberine Glucose Support"],
     "category": "metabolic",
     "mechanism": "Berberine ingredient-level evidence applies; blend outcome data limited",
     "forms": [
@@ -5518,12 +4816,8 @@
     "timing": "with meals",
     "evidenceGrade": "C",
     "summary": "berberine ingredient-level evidence applies; blend outcome data limited",
-    "cautions": [
-      "same berberine CYP and glucose-lowering cautions"
-    ],
-    "interactionRuleIds": [
-      "R009"
-    ],
+    "cautions": ["same berberine CYP and glucose-lowering cautions"],
+    "interactionRuleIds": ["R009"],
     "citations": [
       {
         "label": "PubMed search: Berberine Glucose Support",
@@ -5539,17 +4833,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-berberine-glucose-support-60-softgels/151146",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "metabolic health"
-    ]
+    "goals": ["metabolic health"]
   },
   {
     "slug": "glucose-metabolic-support",
     "name": "Glucose Metabolic Support",
-    "aliases": [
-      "NOW Foods, Glucose Metabolic Support, 90 veg capsules",
-      "Glucose Metabolic Support"
-    ],
+    "aliases": ["NOW Foods, Glucose Metabolic Support, 90 veg capsules", "Glucose Metabolic Support"],
     "category": "metabolic",
     "mechanism": "Ingredient-level evidence only; product-specific human data not established",
     "forms": [
@@ -5569,10 +4858,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "ingredient-level evidence only; product-specific human data not established",
-    "cautions": [
-      "caution with diabetes drugs",
-      "check label for multiple glucose-active ingredients"
-    ],
+    "cautions": ["caution with diabetes drugs", "check label for multiple glucose-active ingredients"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -5589,9 +4875,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-glucose-metabolic-support-90-veg-capsules/628",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "metabolic health"
-    ]
+    "goals": ["metabolic health"]
   },
   {
     "slug": "clinically-advanced-hair-skin-and-nails",
@@ -5645,17 +4929,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-solutions-clinically-advanced-hair-skin-nails-90-veg-capsules/53196",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "skin elasticity"
-    ]
+    "goals": ["skin elasticity"]
   },
   {
     "slug": "vegan-hair-skin-and-nails",
     "name": "Vegan Hair Skin & Nails",
-    "aliases": [
-      "NOW Foods Solutions, Vegan Hair Skin & Nails, 90 veg capsules",
-      "Vegan Hair Skin & Nails"
-    ],
+    "aliases": ["NOW Foods Solutions, Vegan Hair Skin & Nails, 90 veg capsules", "Vegan Hair Skin & Nails"],
     "category": "skin/hair/nails",
     "mechanism": "Vegan formula with biotin, vitamin C and E; biotin deficiency correction is evidence-based, cosmetic effects in nondeficient people are not",
     "forms": [
@@ -5675,9 +4954,7 @@
     "timing": "with meals",
     "evidenceGrade": "D",
     "summary": "vegan formula with biotin, vitamin C and E; biotin deficiency correction is evidence-based, cosmetic effects in nondeficient people are not",
-    "cautions": [
-      "biotin lab assay interference as above"
-    ],
+    "cautions": ["biotin lab assay interference as above"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -5694,17 +4971,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-solutions-vegan-hair-skin-nails-90-veg-capsules/86316",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "skin elasticity"
-    ]
+    "goals": ["skin elasticity"]
   },
   {
     "slug": "liquid-hyaluronic-acid-berry",
     "name": "Liquid Hyaluronic Acid Berry",
-    "aliases": [
-      "NOW Foods, Liquid Hyaluronic Acid Berry, 100 mg, 16 fl oz",
-      "Liquid Hyaluronic Acid Berry"
-    ],
+    "aliases": ["NOW Foods, Liquid Hyaluronic Acid Berry, 100 mg, 16 fl oz", "Liquid Hyaluronic Acid Berry"],
     "category": "skin/hair/nails",
     "mechanism": "Small human trials support skin hydration with oral hyaluronic acid",
     "forms": [
@@ -5724,10 +4996,7 @@
     "timing": "any time, can be taken straight or in water",
     "evidenceGrade": "B",
     "summary": "small human trials support skin hydration with oral hyaluronic acid",
-    "cautions": [
-      "no established drug interaction",
-      "caution in pregnancy (insufficient data)"
-    ],
+    "cautions": ["no established drug interaction", "caution in pregnancy (insufficient data)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -5744,10 +5013,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-liquid-hyaluronic-acid-berry-100-mg-16-fl-oz-473-ml/39054",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "skin elasticity",
-      "joint repair"
-    ]
+    "goals": ["skin elasticity", "joint repair"]
   },
   {
     "slug": "biotin-with-hyaluronic-acid",
@@ -5795,17 +5061,12 @@
     "provenance": "https://www.iherb.com/pr/micro-ingredients-biotin-with-hyaluronic-acid-365-softgels/146522",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "skin elasticity"
-    ]
+    "goals": ["skin elasticity"]
   },
   {
     "slug": "nmn",
     "name": "NMN",
-    "aliases": [
-      "Micro Ingredients, NMN, 100 mg per capsule, 120 vegetarian capsules",
-      "NMN"
-    ],
+    "aliases": ["Micro Ingredients, NMN, 100 mg per capsule, 120 vegetarian capsules", "NMN"],
     "category": "longevity/NAD",
     "mechanism": "NMN raises blood NAD+ in humans (pharmacodynamic), clinical disease outcomes remain unproven",
     "forms": [
@@ -5831,13 +5092,8 @@
     "timing": "morning with food",
     "evidenceGrade": "B",
     "summary": "NMN raises blood NAD+ in humans (pharmacodynamic), clinical disease outcomes remain unproven",
-    "cautions": [
-      "no established drug interaction",
-      "avoid combining multiple NAD precursors without need"
-    ],
-    "interactionRuleIds": [
-      "R030"
-    ],
+    "cautions": ["no established drug interaction", "avoid combining multiple NAD precursors without need"],
+    "interactionRuleIds": ["R030"],
     "citations": [
       {
         "label": "PubMed search: NMN",
@@ -5853,18 +5109,12 @@
     "provenance": "https://www.iherb.com/pr/micro-ingredients-nmn-120-vegetarian-capsules-100-mg-per-capsule/152169",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "mitochondrial energy",
-      "longevity"
-    ]
+    "goals": ["mitochondrial energy", "longevity"]
   },
   {
     "slug": "nmn-optimized-nad",
     "name": "NMN Optimized NAD+",
-    "aliases": [
-      "Life Extension, NMN Optimized NAD+, 90 vegetarian capsules",
-      "NMN Optimized NAD+"
-    ],
+    "aliases": ["Life Extension, NMN Optimized NAD+, 90 vegetarian capsules", "NMN Optimized NAD+"],
     "category": "longevity/NAD",
     "mechanism": "NAD+ precursor pharmacodynamics are human-supported, health-span outcomes are not",
     "forms": [
@@ -5888,9 +5138,7 @@
       "resveratrol/quercetin CYP interaction theoretical",
       "anticoagulant caution (unverified significance)"
     ],
-    "interactionRuleIds": [
-      "R030"
-    ],
+    "interactionRuleIds": ["R030"],
     "citations": [
       {
         "label": "PubMed search: NMN Optimized NAD+",
@@ -5906,10 +5154,7 @@
     "provenance": "https://www.iherb.com/pr/life-extension-nmn-optimized-nad-90-vegetarian-capsules/162458",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "mitochondrial energy",
-      "longevity"
-    ]
+    "goals": ["mitochondrial energy", "longevity"]
   },
   {
     "slug": "nmn-complex-with-trans-resveratrol-and-quercetin",
@@ -5937,12 +5182,8 @@
     "timing": "morning with food",
     "evidenceGrade": "D",
     "summary": "ingredient-level NAD+ and antioxidant rationale; combination outcomes not established",
-    "cautions": [
-      "resveratrol and quercetin drug-metabolism interactions (unverified clinical significance)"
-    ],
-    "interactionRuleIds": [
-      "R030"
-    ],
+    "cautions": ["resveratrol and quercetin drug-metabolism interactions (unverified clinical significance)"],
+    "interactionRuleIds": ["R030"],
     "citations": [
       {
         "label": "PubMed search: NMN Complex with trans-Resveratrol and Quercetin",
@@ -5958,10 +5199,7 @@
     "provenance": "https://www.iherb.com/pr/california-gold-nutrition-nmn-complex-with-trans-resveratrol-quercetin-phytosome-complex-apigenin-and-luteolin-60-veggie-capsules/137778",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "mitochondrial energy",
-      "longevity"
-    ]
+    "goals": ["mitochondrial energy", "longevity"]
   },
   {
     "slug": "nmn-nad-cell-support-90-vegetarian-capsules-with-resveratrol-quercetin-and-fisetin",
@@ -5989,12 +5227,8 @@
     "timing": "morning with food",
     "evidenceGrade": "B",
     "summary": "NAD+ precursor effect on blood NAD+ is human evidence, disease prevention is not",
-    "cautions": [
-      "same polyphenol interaction cautions"
-    ],
-    "interactionRuleIds": [
-      "R030"
-    ],
+    "cautions": ["same polyphenol interaction cautions"],
+    "interactionRuleIds": ["R030"],
     "citations": [
       {
         "label": "PubMed search: NMN NAD+ Cell Support, 90 vegetarian capsules with resveratrol, quercetin and fisetin",
@@ -6010,18 +5244,12 @@
     "provenance": "https://www.iherb.com/pr/life-extension-nmn-nad-cell-support-90-vegetarian-capsules-300-mg-per-capsule/162457",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "mitochondrial energy",
-      "longevity"
-    ]
+    "goals": ["mitochondrial energy", "longevity"]
   },
   {
     "slug": "certified-organic-spirulina",
     "name": "Certified Organic Spirulina",
-    "aliases": [
-      "NOW Foods, Certified Organic Spirulina, 500 mg, 500 tablets",
-      "Certified Organic Spirulina"
-    ],
+    "aliases": ["NOW Foods, Certified Organic Spirulina, 500 mg, 500 tablets", "Certified Organic Spirulina"],
     "category": "greens/superfoods",
     "mechanism": "Whole-food nutrient source; human evidence for specific health outcomes is limited and not equivalent to a multivitamin",
     "forms": [
@@ -6067,17 +5295,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-certified-organic-spirulina-500-mg-500-tablets/783",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "certified-organic-spirulina-powder",
     "name": "Certified Organic Spirulina Powder",
-    "aliases": [
-      "NOW Foods, Certified Organic Spirulina Powder, 1 lb",
-      "Certified Organic Spirulina Powder"
-    ],
+    "aliases": ["NOW Foods, Certified Organic Spirulina Powder, 1 lb", "Certified Organic Spirulina Powder"],
     "category": "greens/superfoods",
     "mechanism": "Same whole-food evidence profile as tablets",
     "forms": [
@@ -6097,9 +5320,7 @@
     "timing": "any time",
     "evidenceGrade": "D",
     "summary": "same whole-food evidence profile as tablets",
-    "cautions": [
-      "same autoimmune/PKU caution"
-    ],
+    "cautions": ["same autoimmune/PKU caution"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -6116,9 +5337,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-certified-organic-spirulina-powder-1-lb-454-g/7262",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "certified-organic-chlorella-pure-powder",
@@ -6152,10 +5371,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "small human studies suggest chlorella may support lipid markers, evidence limited",
-    "cautions": [
-      "can cause GI upset",
-      "caution with iodine-containing thyroid protocols (unverified)"
-    ],
+    "cautions": ["can cause GI upset", "caution with iodine-containing thyroid protocols (unverified)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -6172,9 +5388,7 @@
     "provenance": "https://www.iherb.com/c/algae",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "super-greens-with-spirulina-chlorella-kelp-and-apple-pectin",
@@ -6202,13 +5416,8 @@
     "timing": "morning in water or smoothie",
     "evidenceGrade": "C",
     "summary": "greens blends have limited outcome evidence, primarily nutrient intake support",
-    "cautions": [
-      "contains kelp iodine",
-      "caution with thyroid medication and iodine excess"
-    ],
-    "interactionRuleIds": [
-      "R010"
-    ],
+    "cautions": ["contains kelp iodine", "caution with thyroid medication and iodine excess"],
+    "interactionRuleIds": ["R010"],
     "citations": [
       {
         "label": "PubMed search: Super Greens with Spirulina, Chlorella, Kelp and Apple Pectin",
@@ -6224,9 +5433,7 @@
     "provenance": "https://www.iherb.com/pr/california-gold-nutrition-super-greens-with-spirulina-chlorella-kelp-and-apple-pectin-8-8-oz-250-g/137942",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "kyo-green-powdered-drink-mix-greens-blend",
@@ -6254,10 +5461,7 @@
     "timing": "morning",
     "evidenceGrade": "B",
     "summary": "whole-food greens blend, human outcome evidence limited",
-    "cautions": [
-      "no established drug interaction",
-      "check sodium/potassium if on renal diet"
-    ],
+    "cautions": ["no established drug interaction", "check sodium/potassium if on renal diet"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -6274,17 +5478,12 @@
     "provenance": "https://www.iherb.com/pr/kyolic-kyo-green-powdered-drink-mix-greens-blend-10-oz-0-63-lb/3945",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "super-enzymes-2",
     "name": "Super Enzymes",
-    "aliases": [
-      "NOW Foods, Super Enzymes, 180 tablets",
-      "Super Enzymes"
-    ],
+    "aliases": ["NOW Foods, Super Enzymes, 180 tablets", "Super Enzymes"],
     "category": "enzymes",
     "mechanism": "Same meal-dependent digestive enzyme evidence",
     "forms": [
@@ -6304,10 +5503,7 @@
     "timing": "with food",
     "evidenceGrade": "D",
     "summary": "same meal-dependent digestive enzyme evidence",
-    "cautions": [
-      "contains ox bile",
-      "gallbladder caution"
-    ],
+    "cautions": ["contains ox bile", "gallbladder caution"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -6324,17 +5520,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-super-enzymes-180-tablets/856",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "digestive comfort"
-    ]
+    "goals": ["digestive comfort"]
   },
   {
     "slug": "bromelain",
     "name": "Bromelain",
-    "aliases": [
-      "NOW Foods, Bromelain",
-      "Bromelain"
-    ],
+    "aliases": ["NOW Foods, Bromelain", "Bromelain"],
     "category": "enzymes",
     "mechanism": "Human evidence for post-surgical swelling and osteoarthritis is modest",
     "forms": [
@@ -6360,10 +5551,7 @@
     "timing": "between meals if used systemically, with meals if used for digestion",
     "evidenceGrade": "B",
     "summary": "human evidence for post-surgical swelling and osteoarthritis is modest",
-    "cautions": [
-      "anticoagulant and antiplatelet caution",
-      "caution before surgery"
-    ],
+    "cautions": ["anticoagulant and antiplatelet caution", "caution before surgery"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -6380,18 +5568,12 @@
     "provenance": "https://www.iherb.com/c/digestive-enzymes",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "digestive comfort",
-      "joint repair"
-    ]
+    "goals": ["digestive comfort", "joint repair"]
   },
   {
     "slug": "papain",
     "name": "Papain",
-    "aliases": [
-      "NOW Foods, Papain",
-      "Papain"
-    ],
+    "aliases": ["NOW Foods, Papain", "Papain"],
     "category": "enzymes",
     "mechanism": "Enzyme-assisted digestion evidence is limited",
     "forms": [
@@ -6423,10 +5605,7 @@
     "timing": "with meals",
     "evidenceGrade": "C",
     "summary": "enzyme-assisted digestion evidence is limited",
-    "cautions": [
-      "can irritate GI mucosa at high dose",
-      "anticoagulant caution (unverified)"
-    ],
+    "cautions": ["can irritate GI mucosa at high dose", "anticoagulant caution (unverified)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -6443,9 +5622,7 @@
     "provenance": "https://www.iherb.com/c/digestive-enzymes",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "digestive comfort"
-    ]
+    "goals": ["digestive comfort"]
   },
   {
     "slug": "milk-thistle-extract-with-artichoke-and-dandelion",
@@ -6504,9 +5681,7 @@
     "provenance": "https://www.iherb.com/pr/now-foods-milk-thistle-extract-with-artichoke-dandelion-200-veg-capsules/13870",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support"
-    ]
+    "goals": ["traditional support"]
   },
   {
     "slug": "milk-thistle-extract-with-turmeric",
@@ -6534,12 +5709,8 @@
     "timing": "with meals",
     "evidenceGrade": "D",
     "summary": "ingredient-level evidence as above, blend outcome data not established",
-    "cautions": [
-      "silymarin may affect CYP enzymes and curcumin adds anticoagulant caution"
-    ],
-    "interactionRuleIds": [
-      "R027"
-    ],
+    "cautions": ["silymarin may affect CYP enzymes and curcumin adds anticoagulant caution"],
+    "interactionRuleIds": ["R027"],
     "citations": [
       {
         "label": "PubMed search: Milk Thistle Extract with Turmeric",
@@ -6555,17 +5726,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-milk-thistle-extract-with-turmeric-120-veg-capsules/794",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support"
-    ]
+    "goals": ["traditional support"]
   },
   {
     "slug": "oregano-oil",
     "name": "Oregano Oil",
-    "aliases": [
-      "NOW Foods, Oregano Oil, 90 softgels",
-      "Oregano Oil"
-    ],
+    "aliases": ["NOW Foods, Oregano Oil, 90 softgels", "Oregano Oil"],
     "category": "herbals",
     "mechanism": "Traditional use and in vitro antimicrobial activity; human outcome evidence is limited",
     "forms": [
@@ -6612,17 +5778,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-oregano-oil-90-softgels/731",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support"
-    ]
+    "goals": ["traditional support"]
   },
   {
     "slug": "allibiotic-cf",
     "name": "AlliBiotic CF",
-    "aliases": [
-      "NOW Foods, AlliBiotic CF, 60 softgels",
-      "AlliBiotic CF"
-    ],
+    "aliases": ["NOW Foods, AlliBiotic CF, 60 softgels", "AlliBiotic CF"],
     "category": "herbals",
     "mechanism": "Blend of garlic, elderberry, olive leaf and oregano; traditional immune use, limited human outcome data",
     "forms": [
@@ -6642,10 +5803,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "blend of garlic, elderberry, olive leaf and oregano; traditional immune use, limited human outcome data",
-    "cautions": [
-      "garlic and oregano can add to anticoagulant effects",
-      "caution before surgery"
-    ],
+    "cautions": ["garlic and oregano can add to anticoagulant effects", "caution before surgery"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -6662,17 +5820,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-allibiotic-cf-60-softgels/3322",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support"
-    ]
+    "goals": ["traditional support"]
   },
   {
     "slug": "saw-palmetto-extract",
     "name": "Saw Palmetto Extract",
-    "aliases": [
-      "NOW Foods, Saw Palmetto Extract, 90 veg softgels",
-      "Saw Palmetto Extract"
-    ],
+    "aliases": ["NOW Foods, Saw Palmetto Extract, 90 veg softgels", "Saw Palmetto Extract"],
     "category": "herbals",
     "mechanism": "Human trials for benign prostate symptoms show modest effects at best, mixed overall",
     "forms": [
@@ -6698,10 +5851,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "human trials for benign prostate symptoms show modest effects at best, mixed overall",
-    "cautions": [
-      "can interact with hormone therapies and anticoagulants (unverified)",
-      "may cause GI upset"
-    ],
+    "cautions": ["can interact with hormone therapies and anticoagulants (unverified)", "may cause GI upset"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -6718,17 +5868,12 @@
     "provenance": "https://www.iherb.com/c/now-foods/herbs",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support"
-    ]
+    "goals": ["traditional support"]
   },
   {
     "slug": "echinacea",
     "name": "Echinacea",
-    "aliases": [
-      "NOW Foods, Echinacea",
-      "Echinacea"
-    ],
+    "aliases": ["NOW Foods, Echinacea", "Echinacea"],
     "category": "herbals",
     "mechanism": "Human evidence for common cold prevention/treatment is inconsistent",
     "forms": [
@@ -6770,10 +5915,7 @@
       "avoid in autoimmune disease and with immunosuppressants (unverified interaction)",
       "allergy to Asteraceae"
     ],
-    "interactionRuleIds": [
-      "R005",
-      "R014"
-    ],
+    "interactionRuleIds": ["R005", "R014"],
     "citations": [
       {
         "label": "PubMed search: Echinacea",
@@ -6789,17 +5931,12 @@
     "provenance": "https://www.iherb.com/c/herbs",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support"
-    ]
+    "goals": ["traditional support"]
   },
   {
     "slug": "elderberry",
     "name": "Elderberry",
-    "aliases": [
-      "NOW Foods, Elderberry (Sambucus)",
-      "Elderberry"
-    ],
+    "aliases": ["NOW Foods, Elderberry (Sambucus)", "Elderberry"],
     "category": "herbals",
     "mechanism": "Small human trials suggest reduced cold/flu symptom duration, evidence quality limited",
     "forms": [
@@ -6851,17 +5988,12 @@
     "provenance": "https://www.iherb.com/c/elderberry-sambucus",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support"
-    ]
+    "goals": ["traditional support"]
   },
   {
     "slug": "ginger-root",
     "name": "Ginger Root",
-    "aliases": [
-      "NOW Foods, Ginger Root",
-      "Ginger Root"
-    ],
+    "aliases": ["NOW Foods, Ginger Root", "Ginger Root"],
     "category": "herbals",
     "mechanism": "Human evidence supports ginger for nausea including pregnancy and motion sickness",
     "forms": [
@@ -6899,10 +6031,7 @@
     "timing": "with meals or before travel for nausea",
     "evidenceGrade": "B",
     "summary": "human evidence supports ginger for nausea including pregnancy and motion sickness",
-    "cautions": [
-      "anticoagulant caution at high doses",
-      "may worsen reflux in some people"
-    ],
+    "cautions": ["anticoagulant caution at high doses", "may worsen reflux in some people"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -6919,18 +6048,12 @@
     "provenance": "https://www.iherb.com/c/herbs",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support",
-      "digestive comfort"
-    ]
+    "goals": ["traditional support", "digestive comfort"]
   },
   {
     "slug": "nettle-leaf",
     "name": "Nettle Leaf",
-    "aliases": [
-      "NOW Foods, Nettle Leaf",
-      "Nettle Leaf"
-    ],
+    "aliases": ["NOW Foods, Nettle Leaf", "Nettle Leaf"],
     "category": "herbals",
     "mechanism": "Traditional use for allergies and urinary health; limited human outcome evidence",
     "forms": [
@@ -6982,17 +6105,12 @@
     "provenance": "https://www.iherb.com/c/herbs",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support"
-    ]
+    "goals": ["traditional support"]
   },
   {
     "slug": "dandelion-root",
     "name": "Dandelion Root",
-    "aliases": [
-      "NOW Foods, Dandelion Root",
-      "Dandelion Root"
-    ],
+    "aliases": ["NOW Foods, Dandelion Root", "Dandelion Root"],
     "category": "herbals",
     "mechanism": "Traditional digestive and liver support use, limited human evidence",
     "forms": [
@@ -7049,18 +6167,12 @@
     "provenance": "https://www.iherb.com/c/herbs",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support",
-      "digestive comfort"
-    ]
+    "goals": ["traditional support", "digestive comfort"]
   },
   {
     "slug": "artichoke-extract",
     "name": "Artichoke Extract",
-    "aliases": [
-      "NOW Foods, Artichoke Extract",
-      "Artichoke Extract"
-    ],
+    "aliases": ["NOW Foods, Artichoke Extract", "Artichoke Extract"],
     "category": "herbals",
     "mechanism": "Small human studies suggest LDL-lowering effects, evidence modest",
     "forms": [
@@ -7086,9 +6198,7 @@
     "timing": "with meals",
     "evidenceGrade": "B",
     "summary": "small human studies suggest LDL-lowering effects, evidence modest",
-    "cautions": [
-      "caution with Asteraceae allergy and gallbladder disease"
-    ],
+    "cautions": ["caution with Asteraceae allergy and gallbladder disease"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -7105,18 +6215,12 @@
     "provenance": "https://www.iherb.com/c/herbs",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "traditional support",
-      "metabolic health"
-    ]
+    "goals": ["traditional support", "metabolic health"]
   },
   {
     "slug": "holy-basil",
     "name": "Holy Basil",
-    "aliases": [
-      "NOW Foods, Holy Basil (Tulsi)",
-      "Holy Basil"
-    ],
+    "aliases": ["NOW Foods, Holy Basil (Tulsi)", "Holy Basil"],
     "category": "adaptogens",
     "mechanism": "Small human stress/anxiety studies exist; evidence is limited",
     "forms": [
@@ -7154,9 +6258,7 @@
     "timing": "morning or with meals",
     "evidenceGrade": "B",
     "summary": "small human stress/anxiety studies exist; evidence is limited",
-    "cautions": [
-      "may lower blood glucose and add to sedatives (unverified interaction)"
-    ],
+    "cautions": ["may lower blood glucose and add to sedatives (unverified interaction)"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -7173,18 +6275,12 @@
     "provenance": "https://www.iherb.com/c/adaptogens",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience",
-      "traditional support"
-    ]
+    "goals": ["stress resilience", "traditional support"]
   },
   {
     "slug": "schisandra",
     "name": "Schisandra",
-    "aliases": [
-      "NOW Foods, Schisandra",
-      "Schisandra"
-    ],
+    "aliases": ["NOW Foods, Schisandra", "Schisandra"],
     "category": "adaptogens",
     "mechanism": "Traditional adaptogen use, limited human outcome evidence",
     "forms": [
@@ -7210,9 +6306,7 @@
     "timing": "morning with food",
     "evidenceGrade": "B",
     "summary": "traditional adaptogen use, limited human outcome evidence",
-    "cautions": [
-      "caution with warfarin (unverified interaction) and pregnancy"
-    ],
+    "cautions": ["caution with warfarin (unverified interaction) and pregnancy"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -7229,10 +6323,7 @@
     "provenance": "https://www.iherb.com/c/adaptogens",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "stress resilience",
-      "traditional support"
-    ]
+    "goals": ["stress resilience", "traditional support"]
   },
   {
     "slug": "saccharomyces-boulardii-2",
@@ -7260,12 +6351,8 @@
     "timing": "any time",
     "evidenceGrade": "D",
     "summary": "same probiotic-yeast evidence for diarrhea prevention",
-    "cautions": [
-      "same immunocompromise and antifungal caution"
-    ],
-    "interactionRuleIds": [
-      "R024"
-    ],
+    "cautions": ["same immunocompromise and antifungal caution"],
+    "interactionRuleIds": ["R024"],
     "citations": [
       {
         "label": "PubMed search: Saccharomyces Boulardii",
@@ -7281,17 +6368,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-saccharomyces-boulardii-120-veg-capsules-500-mg-per-capsule/96628",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "gut balance"
-    ]
+    "goals": ["gut balance"]
   },
   {
     "slug": "probiotic-10-2",
     "name": "Probiotic-10",
-    "aliases": [
-      "NOW Foods, Probiotic-10, 100 Billion, 60 veg capsules",
-      "Probiotic-10"
-    ],
+    "aliases": ["NOW Foods, Probiotic-10, 100 Billion, 60 veg capsules", "Probiotic-10"],
     "category": "probiotics",
     "mechanism": "Strain-specific human evidence, higher CFU not automatically better",
     "forms": [
@@ -7311,13 +6393,8 @@
     "timing": "any time, with food if sensitive",
     "evidenceGrade": "B",
     "summary": "strain-specific human evidence, higher CFU not automatically better",
-    "cautions": [
-      "caution in immunocompromise",
-      "separate from antibiotics"
-    ],
-    "interactionRuleIds": [
-      "R024"
-    ],
+    "cautions": ["caution in immunocompromise", "separate from antibiotics"],
+    "interactionRuleIds": ["R024"],
     "citations": [
       {
         "label": "PubMed search: Probiotic-10",
@@ -7333,17 +6410,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-probiotic-10-100-billion-60-veg-capsules/83679",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "gut balance"
-    ]
+    "goals": ["gut balance"]
   },
   {
     "slug": "probiotic-10-3",
     "name": "Probiotic-10",
-    "aliases": [
-      "NOW Foods, Probiotic-10, 30 veg capsules",
-      "Probiotic-10"
-    ],
+    "aliases": ["NOW Foods, Probiotic-10, 30 veg capsules", "Probiotic-10"],
     "category": "probiotics",
     "mechanism": "Same strain-specific evidence caveat",
     "forms": [
@@ -7363,12 +6435,8 @@
     "timing": "any time",
     "evidenceGrade": "D",
     "summary": "same strain-specific evidence caveat",
-    "cautions": [
-      "same probiotic cautions"
-    ],
-    "interactionRuleIds": [
-      "R024"
-    ],
+    "cautions": ["same probiotic cautions"],
+    "interactionRuleIds": ["R024"],
     "citations": [
       {
         "label": "PubMed search: Probiotic-10",
@@ -7384,17 +6452,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-probiotic-10-30-veg-capsules/64465",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "gut balance"
-    ]
+    "goals": ["gut balance"]
   },
   {
     "slug": "alpha-gpc",
     "name": "Alpha GPC",
-    "aliases": [
-      "Micro Ingredients, Alpha GPC, 240 softgels",
-      "Alpha GPC"
-    ],
+    "aliases": ["Micro Ingredients, Alpha GPC, 240 softgels", "Alpha GPC"],
     "category": "cognitive",
     "mechanism": "Human evidence for choline precursor effects on attention is modest and often in combination formulas",
     "forms": [
@@ -7446,17 +6509,12 @@
     "provenance": "https://www.iherb.com/c/lions-mane",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "cognitive support"
-    ]
+    "goals": ["cognitive support"]
   },
   {
     "slug": "copper-glycinate",
     "name": "Copper Glycinate",
-    "aliases": [
-      "NOW Foods, Copper Glycinate, 120 tablets",
-      "Copper Glycinate"
-    ],
+    "aliases": ["NOW Foods, Copper Glycinate, 120 tablets", "Copper Glycinate"],
     "category": "minerals",
     "mechanism": "Human evidence supports correcting copper deficiency, excess copper is harmful and supplementation beyond need is not supported",
     "forms": [
@@ -7482,9 +6540,7 @@
     "timing": "with a meal",
     "evidenceGrade": "B",
     "summary": "human evidence supports correcting copper deficiency, excess copper is harmful and supplementation beyond need is not supported",
-    "cautions": [
-      "do not combine with long-term high-dose zinc without review, Wilson disease caution"
-    ],
+    "cautions": ["do not combine with long-term high-dose zinc without review, Wilson disease caution"],
     "interactionRuleIds": [],
     "citations": [
       {
@@ -7501,17 +6557,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-copper-glycinate-120-tablets/116012",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "selenium",
     "name": "Selenium",
-    "aliases": [
-      "NOW Foods, Selenium, 200 mcg, 180 veg capsules",
-      "Selenium"
-    ],
+    "aliases": ["NOW Foods, Selenium, 200 mcg, 180 veg capsules", "Selenium"],
     "category": "minerals",
     "mechanism": "Selenium is essential and human evidence is strongest for deficiency correction, supplementation beyond adequacy has mixed outcome data",
     "forms": [
@@ -7537,12 +6588,8 @@
     "timing": "with meals",
     "evidenceGrade": "A",
     "summary": "selenium is essential and human evidence is strongest for deficiency correction, supplementation beyond adequacy has mixed outcome data",
-    "cautions": [
-      "upper limit 400 mcg per day, check all sources before stacking"
-    ],
-    "interactionRuleIds": [
-      "R021"
-    ],
+    "cautions": ["upper limit 400 mcg per day, check all sources before stacking"],
+    "interactionRuleIds": ["R021"],
     "citations": [
       {
         "label": "PubMed search: Selenium",
@@ -7558,17 +6605,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-selenium-200-mcg-180-veg-capsules/818",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "niacin",
     "name": "Niacin",
-    "aliases": [
-      "NOW Foods, Niacin, 500 mg, 100 veg capsules",
-      "Niacin"
-    ],
+    "aliases": ["NOW Foods, Niacin, 500 mg, 100 veg capsules", "Niacin"],
     "category": "vitamins",
     "mechanism": "Human evidence supports correcting niacin deficiency, lipid effects at higher doses require medical supervision",
     "forms": [
@@ -7594,14 +6636,8 @@
     "timing": "with meals to reduce flushing",
     "evidenceGrade": "B",
     "summary": "human evidence supports correcting niacin deficiency, lipid effects at higher doses require medical supervision",
-    "cautions": [
-      "flushing is common, caution with liver disease and gout"
-    ],
-    "interactionRuleIds": [
-      "R019",
-      "R022",
-      "R030"
-    ],
+    "cautions": ["flushing is common, caution with liver disease and gout"],
+    "interactionRuleIds": ["R019", "R022", "R030"],
     "citations": [
       {
         "label": "PubMed search: Niacin",
@@ -7617,17 +6653,12 @@
     "provenance": "https://www.iherb.com/pr/now-foods-niacin-500-mg-100-veg-capsules/30566",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy"
-    ]
+    "goals": ["nutrient adequacy"]
   },
   {
     "slug": "mk-7-vitamin-k-2",
     "name": "MK-7 Vitamin K-2",
-    "aliases": [
-      "NOW Foods, MK-7 Vitamin K-2, 300 mcg, 60 veg capsules",
-      "MK-7 Vitamin K-2"
-    ],
+    "aliases": ["NOW Foods, MK-7 Vitamin K-2, 300 mcg, 60 veg capsules", "MK-7 Vitamin K-2"],
     "category": "vitamins",
     "mechanism": "Vitamin K2 raises circulating MK-7 in humans, outcome evidence for bone and cardiovascular endpoints remains limited",
     "forms": [
@@ -7653,12 +6684,8 @@
     "timing": "with a fat-containing meal",
     "evidenceGrade": "B",
     "summary": "vitamin K2 raises circulating MK-7 in humans, outcome evidence for bone and cardiovascular endpoints remains limited",
-    "cautions": [
-      "direct conflict with warfarin and other vitamin K antagonists"
-    ],
-    "interactionRuleIds": [
-      "R006"
-    ],
+    "cautions": ["direct conflict with warfarin and other vitamin K antagonists"],
+    "interactionRuleIds": ["R006"],
     "citations": [
       {
         "label": "PubMed search: MK-7 Vitamin K-2",
@@ -7674,9 +6701,6 @@
     "provenance": "https://www.iherb.com/pr/now-foods-mk-7-vitamin-k-2-300-mcg-60-veg-capsules/100203",
     "lastReviewed": "2026-11-26",
     "reviewer": "DM",
-    "goals": [
-      "nutrient adequacy",
-      "joint repair"
-    ]
+    "goals": ["nutrient adequacy", "joint repair"]
   }
 ]

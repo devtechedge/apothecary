@@ -29,7 +29,8 @@ export const RULES: Rule[] = [
     severity: "caution",
     targets: [],
     categoryOnly: false,
-    message: "Source lists an allergen consideration (for example soy, fish, shellfish, dairy, egg, gluten, or bovine).",
+    message:
+      "Source lists an allergen consideration (for example soy, fish, shellfish, dairy, egg, gluten, or bovine).",
     rationale: "Allergies are individual; verify the label.",
     disclosed: false,
   },
@@ -59,7 +60,8 @@ export const RULES: Rule[] = [
     severity: "caution",
     targets: [],
     categoryOnly: true,
-    message: "Two items in the protocol contain the same active ingredient or slug; combined dose may exceed intent.",
+    message:
+      "Two items in the protocol contain the same active ingredient or slug; combined dose may exceed intent.",
     rationale: "Duplicate slugs or aliases can silently double a nutrient.",
     disclosed: true,
   },
@@ -69,7 +71,8 @@ export const RULES: Rule[] = [
     severity: "info",
     targets: [],
     categoryOnly: true,
-    message: "Some items absorb better when separated in time (for example minerals, antibiotics, or thyroid medicine).",
+    message:
+      "Some items absorb better when separated in time (for example minerals, antibiotics, or thyroid medicine).",
     rationale: "Timing separation reduces competition for absorption.",
     disclosed: true,
   },
